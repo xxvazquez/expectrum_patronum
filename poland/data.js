@@ -422,6 +422,7 @@ window.country = {
       town: "Ełk",
       region: "Warmińsko-Mazurskie",
       info: "Parents’ association: family support, therapy and activities. Contact by email",
+      ages: ["Children", "Adults"],
       url: "http://impuls.elk.pl/o-nas",
       source: "website",
       checked: "2026-12-26",
