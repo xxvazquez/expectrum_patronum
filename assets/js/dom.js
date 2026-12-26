@@ -8,8 +8,20 @@ const create = (tag, className = "", ...children) => {
   return element;
 };
 
-const createLink = (href, text) => {
-  const link = create("a", "", text);
+const createLink = (href, ...children) => {
+  const link = create("a", "", ...children);
   link.href = href;
   return link;
 };
+
+// Lets "swiadczenie" match "świadczenie".
+const plain = (text) =>
+  text
+    .toLowerCase()
+    .replace(/ł/g, "l")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+
+const placeId = (place) => `place-${plain(`${place.name} ${place.town}`).replace(/ /g, "-")}`;

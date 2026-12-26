@@ -20,15 +20,16 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 | `poland/index.html` | Text and structure of the Poland page |
 | `poland/data.js` | Step finder answers and directory entries for Poland |
 | `assets/css/` | Shared styles: `tokens`, `base`, `layout`, `components`, `home` |
-| `assets/js/` | Shared scripts: navigation, step finder, directory filters, dot chart |
-| `assets/fonts/`, `assets/img/` | Typeface, logo and painting |
+| `assets/js/` | Shared scripts: search, navigation, step finder, directory filters, dot chart |
+| `assets/fonts/`, `assets/img/` | Typeface, logo and paintings |
 | `licenses/` | Licences of third-party assets |
 
 ## Update the content
 
 - **Text, amounts and sources:** edit `poland/index.html`, and update the date under "About this page" and in the table above.
 - **Directory entries and next steps:** edit `poland/data.js`.
-- **Colours, spacing and type sizes:** edit `assets/css/tokens.css`.
+- **Search:** it reads the page and the directory, so new sections and entries appear by themselves. A new section needs an `id` on its block. Extra search words for a topic go in its `data-search`.
+- **Colours, spacing and type sizes:** edit `assets/css/tokens.css`. Each topic has one hue there, and one hue is kept for warnings and deadlines.
 
 ## Known gaps
 
@@ -44,4 +45,4 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 | Text and directory | [CC BY 4.0](LICENSE-CONTENT.txt): reuse and translate it with credit to expectrumnum |
 | Logo symbol and icons, [Phosphor](https://phosphoricons.com/) | [MIT](licenses/phosphor-MIT.txt) |
 | Typeface, [Figtree](https://github.com/erikdkennedy/figtree) | [SIL Open Font License 1.1](licenses/figtree-OFL.txt) |
-| Painting, [Tatra Mountain Lake by Lajos Csordák](https://www.rawpixel.com/image/8898352/tatra-mountain-lake-lajos-csordak) | Public domain (CC0) |
+| Paintings, listed with links in the page footer | Public domain |

@@ -18,33 +18,53 @@
 
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#f8f1e1,#102a2e);
-  --card: light-dark(#fffcf5,#183a3f);
+  --bg: light-dark(#fffdf8,#10262a);
+  --panel: light-dark(#f4eee0,#183439);
   --ink: light-dark(#17363b,#f4ecd9);
   --soft: light-dark(#4b6265,#bccbc6);
   --act: light-dark(#1c5f68,#f0c976);
   --onact: light-dark(#fff,#17363b);
-  --line: light-dark(#e2d6bb,#2f565b);
+  --line: light-dark(#d9cfb8,#34565b);
+  --alert: light-dark(#97330f,#ffb693);
+  --alert-bg: light-dark(#fdeadb,#472a1d);
   --deep: #17474e;
   --ondeep: #fdf6e6;
-  --ondeep2:#d5e3dc;
-  --sky: light-dark(#c9e0dc,#1f5058);
-  --gold: light-dark(#f3d98f,#5c4d1d);
-  --peach: light-dark(#f6cfb2,#633f2c);
-  --sage: light-dark(#d8dfae,#3f4f2b);
-  --shadow: 0 1px 2px rgb(23 54 59/.05),0 10px 30px rgb(23 54 59/.07);
-  --gap: clamp(10px,1.4vw,16px);
-  --pad: clamp(16px,2.2vw,26px);
+  --ondeep2: #d5e3dc;
+  --accent: #f3d98f;
+  --gap: clamp(28px,3vw,40px);
+  --pad: clamp(18px,2.2vw,28px);
   --side: clamp(20px,4vw,40px);
-  --section: clamp(28px,3.4vw,44px);
-  --r: 20px;
-  --ctl: 40px;
-  --bar: 64px;
+  --section: clamp(40px,5vw,64px);
+  --r: 6px;
+  --ctl: 46px;
+  --bar: 0px;
   --t-s: 15px;
   --t-m: 17px;
-  --t-l: 20px;
-  --t-xl: clamp(24px,2.6vw,32px);
-  --t-xxl: clamp(28px,4vw,48px);
+  --t-l: 21px;
+  --t-xl: clamp(26px,2.8vw,34px);
+  --t-xxl: clamp(30px,3.6vw,46px);
+}
+
+/* Each topic has one hue, used wherever the topic appears. Hue 40 is kept for alerts. */
+[data-topic] {
+  --tone: light-dark(oklch(.45 .095 var(--hue)),oklch(.84 .085 var(--hue)));
+  --tint: light-dark(oklch(.94 .032 var(--hue)),oklch(.33 .045 var(--hue)));
+}
+
+[data-topic=assessment] { --hue: 245; }
+[data-topic=school] { --hue: 80; }
+[data-topic=disability] { --hue: 312; }
+[data-topic=money] { --hue: 150; }
+[data-topic=therapists] { --hue: 350; }
+[data-topic=dogs] { --hue: 112; }
+[data-topic=activities] { --hue: 182; }
+[data-topic=places] { --hue: 215; }
+[data-topic=research] { --hue: 280; }
+
+@media(min-width:900px) {
+  :root {
+    --bar: 124px;
+  }
 }
 
 :root[data-theme=light] {

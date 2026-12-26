@@ -6,10 +6,6 @@
   const count = byId("count");
   const list = byId("list");
 
-  // Lets "lodz" match "Łódź".
-  const plain = (text) =>
-    text.toLowerCase().replace(/ł/g, "l").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-
   const fill = (select, allLabel, values) =>
     select.append(new Option(allLabel, ""), ...values.map((value) => new Option(value, value)));
 
@@ -19,7 +15,7 @@
   };
 
   const render = () => {
-    const words = plain(query.value.trim());
+    const words = plain(query.value);
     const matches = country.places.filter(
       (place) =>
         (!type.value || place.type === type.value) &&
@@ -28,15 +24,17 @@
     );
     count.textContent = summary(matches.length);
     list.replaceChildren(
-      ...matches.map((place) =>
-        create(
+      ...matches.map((place) => {
+        const entry = create(
           "li",
-          "card item",
-          create("b", "", createLink(place.url, place.name)),
+          "block entry",
+          create("h3", "", createLink(place.url, place.name)),
           create("span", "", `${place.town}, ${place.region} · ${place.type}`),
-          create("div", "", place.info),
-        ),
-      ),
+          create("p", "", place.info),
+        );
+        entry.id = placeId(place);
+        return entry;
+      }),
     );
   };
 
@@ -55,8 +53,9 @@
   region.addEventListener("change", render);
   query.addEventListener("input", render);
   byId("reset").addEventListener("click", () => setType(""));
-  document.querySelectorAll("[data-place-type]").forEach((link) => {
-    link.addEventListener("click", () => setType(link.dataset.placeType));
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest("[data-place-type]");
+    if (link) setType(link.dataset.placeType);
   });
   render();
 })();

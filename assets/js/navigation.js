@@ -2,8 +2,12 @@
 (() => {
   const menu = byId("menu");
   const links = byId("links");
+  const main = byId("main");
   const topicLinks = [...links.querySelectorAll("a")];
   const views = [...document.querySelectorAll(".view")];
+  const homeTitle = document.title;
+  const positions = new Map();
+  let followedLink = true;
 
   const setMenu = (open) => {
     links.classList.toggle("open", open);
@@ -11,34 +15,47 @@
     menu.textContent = open ? "Close" : "Menu";
   };
 
-  const showTopic = () => {
-    const current = views.find((view) => `#${view.id}` === location.hash);
+  const showView = (current) => {
     views.forEach((view) => view.classList.toggle("on", view === current));
     document.documentElement.classList.toggle("topic", Boolean(current));
+    document.title = current ? `${current.querySelector("h2").textContent} | expectrumnum` : homeTitle;
     topicLinks.forEach((link) => {
       if (current && link.hash === `#${current.id}`) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
     });
-    setMenu(false);
-    return current;
   };
 
-  const openTopic = () => {
-    const current = showTopic();
-    scrollTo(0, 0);
-    current?.querySelector("h2").focus({ preventScroll: true });
+  // A followed link opens at its target; going back returns to the earlier position.
+  const openHash = () => {
+    const target = byId(location.hash.slice(1));
+    if (target && (target === main || !main.contains(target))) return;
+    const view = target?.closest(".view");
+    const isScreen = !target || target === view || target.id === "start";
+    showView(view);
+    if (!followedLink) scrollTo(0, positions.get(location.hash) ?? 0);
+    else if (isScreen) scrollTo(0, 0);
+    else target.scrollIntoView();
+    followedLink = false;
+    const focus = isScreen ? view?.querySelector("h2") : target;
+    if (!focus) return;
+    focus.tabIndex = -1;
+    focus.focus({ preventScroll: true });
   };
 
   menu.addEventListener("click", () => setMenu(!links.classList.contains("open")));
-  links.addEventListener("click", (event) => {
-    if (event.target.closest("a")) setMenu(false);
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link) return;
+    positions.set(location.hash, scrollY);
+    followedLink = link.hash !== location.hash;
+    setMenu(false);
   });
   addEventListener("keydown", (event) => {
     if (event.key !== "Escape" || !links.classList.contains("open")) return;
     setMenu(false);
     menu.focus();
   });
-  addEventListener("hashchange", openTopic);
+  addEventListener("hashchange", openHash);
 
-  if (showTopic()) openTopic();
+  openHash();
 })();
