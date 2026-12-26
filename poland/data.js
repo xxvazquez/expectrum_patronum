@@ -69,6 +69,14 @@ window.country = {
   // Leave "ages" out when the source doesn't state them.
   ages: ["Children", "Adults"],
 
+  sources: {
+    website: "the organization’s website",
+    nfz: "National Health Fund",
+    dogs: "Family ministry register",
+    network: "Porozumienie Autyzm-Polska directory",
+  },
+
+  // "checked" is the day the entry was confirmed against its source. Leave it out if it wasn't.
   // "maps" is a Google Maps search that finds a private clinic's reviews.
   places: [
     {
@@ -79,6 +87,8 @@ window.country = {
       info: "Children and adults. Phone 22 825 87 30",
       ages: ["Children", "Adults"],
       url: "https://synapsis.org.pl/kontakt/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Advice and helplines",
@@ -87,6 +97,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Free legal, psychological and educational advice by phone and email",
       url: "https://synapsis.org.pl/kontakt/telefony-poradnicze/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Adult support",
@@ -95,7 +107,9 @@ window.country = {
       region: "Mazowieckie",
       info: "Training home and work for autistic adults. Phone 512 345 163",
       ages: ["Adults"],
-      url: "https://synapsis.org.pl/kontakt/",
+      url: "https://synapsis.org.pl/struktura-organizacyjna/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -105,6 +119,8 @@ window.country = {
       info: "Assessment and therapy, children and adults. Ask about fees",
       ages: ["Children", "Adults"],
       url: "https://klinika.jim.org/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -114,6 +130,8 @@ window.country = {
       info: "Assessment and therapy, children and adults. Ask about fees",
       ages: ["Children", "Adults"],
       url: "https://klinika.jim.org/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -123,6 +141,8 @@ window.country = {
       info: "School for neurodivergent children and teenagers. No tuition fee",
       ages: ["Children"],
       url: "https://jim.org/szkola-lodz/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -132,6 +152,8 @@ window.country = {
       info: "School for neurodivergent children and teenagers. No tuition fee",
       ages: ["Children"],
       url: "https://jim.org/szkola-jim-warszawa/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -141,6 +163,8 @@ window.country = {
       info: "Therapeutic preschool, open all year",
       ages: ["Children"],
       url: "https://jim.org/przedszkole-jim-lodz/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -150,6 +174,8 @@ window.country = {
       info: "Therapeutic preschool",
       ages: ["Children"],
       url: "https://jim.org/przedszkole-jim-warszawa/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Advice and helplines",
@@ -158,6 +184,8 @@ window.country = {
       region: "Łódzkie",
       info: "Phone 789 288 996, Monday to Friday, 9:00 to 15:00",
       url: "https://jim.org/kontakt/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -167,6 +195,8 @@ window.country = {
       info: "Publicly funded children’s clinic, referral needed. Phone 12 357 40 51",
       ages: ["Children"],
       url: "https://autyzm.krakow.pl/oferta/poradnia-dla-dzieci-z-autyzmem/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -176,6 +206,8 @@ window.country = {
       info: "Publicly funded children’s autism clinic, referral needed. Phone 42 652 96 39",
       ages: ["Children"],
       url: "https://www.nfz-lodz.pl/rzecznik-prasowy/komunikaty-prasowe/10029-nowe-poradnie-dla-dzieci-z-autyzmem",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Adult support",
@@ -185,6 +217,8 @@ window.country = {
       info: "Adult psychotherapy, courses for parents, private assessments. Phone 71 726 66 99",
       ages: ["Adults"],
       url: "https://prodeste.pl/kontakt/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -194,6 +228,8 @@ window.country = {
       info: "Team assessments, psychiatric consultations and therapy. Phone 500 605 661",
       ages: ["Children", "Adults"],
       url: "https://www.autyzmlublin.pl/kontakt/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -203,6 +239,8 @@ window.country = {
       info: "Assessment and therapy for children and teenagers. Phone 509 846 511",
       ages: ["Children"],
       url: "https://wspolnyswiat.org/osrodek-terapii-i-diagnostyki/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -212,6 +250,8 @@ window.country = {
       info: "Special preschool for autistic children",
       ages: ["Children"],
       url: "https://wspolnyswiat.org/przedszkole/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -221,6 +261,8 @@ window.country = {
       info: "Special primary school, classes of 3 or 4 pupils",
       ages: ["Children"],
       url: "https://wspolnyswiat.org/szkola-podstawowa/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -229,6 +271,8 @@ window.country = {
       region: "Lubuskie",
       info: "Assessment, therapy and psychological tests. Book on the website",
       url: "https://dalejrazem.pl/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -238,6 +282,8 @@ window.country = {
       info: "Preschool with groups for autistic children, and early support. Phone 503 789 765",
       ages: ["Children"],
       url: "https://przedszkole.dalejrazem.pl/kontakt/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -247,6 +293,8 @@ window.country = {
       info: "Primary school for autistic children, classes of 3 to 6 pupils. Phone 503 789 765",
       ages: ["Children"],
       url: "https://szkola.dalejrazem.pl/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -256,6 +304,7 @@ window.country = {
       info: "Therapy for autistic children. Phone 691 587 945",
       ages: ["Children"],
       url: "https://solisradius.pl/kontakt/",
+      source: "website",
     },
     {
       type: "Preschool or school",
@@ -265,6 +314,7 @@ window.country = {
       info: "Special preschool. Phone 505 805 884",
       ages: ["Children"],
       url: "https://solisradius.pl/kontakt/",
+      source: "website",
     },
     {
       type: "Preschool or school",
@@ -274,6 +324,7 @@ window.country = {
       info: "Special primary school. Phone 572 381 791",
       ages: ["Children"],
       url: "https://solisradius.pl/kontakt/",
+      source: "website",
     },
     {
       type: "Assessment and therapy",
@@ -283,6 +334,8 @@ window.country = {
       info: "Assessment of children, teenagers and adults, and therapy. Phone 85 719 48 91",
       ages: ["Children", "Adults"],
       url: "https://kta.bialystok.pl/kontakt/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -292,6 +345,8 @@ window.country = {
       info: "Preschool, primary school and work-preparation school for autistic pupils",
       ages: ["Children"],
       url: "https://kta.bialystok.pl/osto/informacje-ogolne/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Adult support",
@@ -301,6 +356,8 @@ window.country = {
       info: "Day centre for autistic adults, and therapy for all ages",
       ages: ["Children", "Adults"],
       url: "https://oswoicswiat.pl/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -310,6 +367,7 @@ window.country = {
       info: "Publicly funded assessments, with a waiting list. Phone 508 318 661",
       ages: ["Children", "Adults"],
       url: "https://ktakielce.pl/rejestracja",
+      source: "website",
     },
     {
       type: "Preschool or school",
@@ -319,6 +377,7 @@ window.country = {
       info: "Słowicza Ferajna preschool and Droga do sukcesu primary school. Phone 41 366 08 56",
       ages: ["Children"],
       url: "https://ktakielce.pl/o-nas",
+      source: "website",
     },
     {
       type: "Adult support",
@@ -328,6 +387,7 @@ window.country = {
       info: "Weekday centre and supported housing for autistic adults. Phone 41 366 08 56",
       ages: ["Adults"],
       url: "https://ktakielce.pl/o-nas",
+      source: "website",
     },
     {
       type: "Assessment and therapy",
@@ -337,6 +397,8 @@ window.country = {
       info: "Publicly funded children’s autism centre. Phone 89 539 32 32",
       ages: ["Children"],
       url: "https://www.wssd.olsztyn.pl/poradnia-diagnozy-i-terapii-autyzmu/",
+      source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Advice and helplines",
@@ -345,6 +407,7 @@ window.country = {
       region: "Warmińsko-Mazurskie",
       info: "Support for autistic people, families and carers. Phone 668 745 046",
       url: "https://autyzmpolska.org.pl/organizacje/spoa-olsztyn/",
+      source: "network",
     },
     {
       type: "Advice and helplines",
@@ -353,6 +416,7 @@ window.country = {
       region: "Warmińsko-Mazurskie",
       info: "Parents’ association: family support, therapy and activities. Contact by email",
       url: "http://impuls.elk.pl/o-nas",
+      source: "website",
     },
     {
       type: "Assessment and therapy",
@@ -361,6 +425,8 @@ window.country = {
       region: "Dolnośląskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 75 649 47 06",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -369,6 +435,8 @@ window.country = {
       region: "Dolnośląskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 75 643 57 33",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -377,6 +445,8 @@ window.country = {
       region: "Dolnośląskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 71 383 10 99",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -385,6 +455,8 @@ window.country = {
       region: "Dolnośląskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 71 395 81 00",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -393,6 +465,8 @@ window.country = {
       region: "Dolnośląskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 71 350 17 80",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -401,6 +475,8 @@ window.country = {
       region: "Dolnośląskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 71 355 65 18",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -410,6 +486,8 @@ window.country = {
       info: "Publicly funded children’s autism clinic. Phone 76 866 06 86",
       ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -418,6 +496,8 @@ window.country = {
       region: "Kujawsko-Pomorskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 52 567 07 82",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -426,6 +506,8 @@ window.country = {
       region: "Lubelskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 81 747 19 99, extension 2",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -434,6 +516,8 @@ window.country = {
       region: "Lubelskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 82 563 90 74",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -442,6 +526,8 @@ window.country = {
       region: "Lubelskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 790 373 305",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -450,6 +536,8 @@ window.country = {
       region: "Lubelskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 83 378 25 35",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -458,6 +546,8 @@ window.country = {
       region: "Lubuskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 786 810 610",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -466,6 +556,8 @@ window.country = {
       region: "Lubuskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 68 452 21 52",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -474,6 +566,8 @@ window.country = {
       region: "Łódzkie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 519 477 299",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -482,6 +576,8 @@ window.country = {
       region: "Łódzkie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 668 647 000",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -490,6 +586,8 @@ window.country = {
       region: "Łódzkie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 537 915 760",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -499,6 +597,8 @@ window.country = {
       info: "Publicly funded children’s autism clinic. Phone 501 664 258",
       ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -507,6 +607,8 @@ window.country = {
       region: "Łódzkie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 42 611 83 45",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -515,6 +617,8 @@ window.country = {
       region: "Małopolskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 513 422 001",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -523,6 +627,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 24 235 04 17",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -532,6 +638,8 @@ window.country = {
       info: "Publicly funded autism clinic for adults. Phone 22 825 87 42",
       ages: ["Adults"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -540,6 +648,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 534 211 711",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -548,6 +658,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 23 662 45 06",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -556,6 +668,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 22 468 25 99",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -564,6 +678,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 22 468 25 01",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -572,6 +688,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 22 727 70 63, extension 6",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -580,6 +698,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 22 727 70 63, extension 6",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -589,6 +709,8 @@ window.country = {
       info: "Publicly funded children’s autism clinic. Phone 22 458 26 11",
       ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -597,6 +719,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 504 285 841",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -605,6 +729,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 48 331 19 19",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -613,6 +739,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 22 844 02 66",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -621,6 +749,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 23 674 35 32",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -629,6 +759,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 506 754 402",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -637,6 +769,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 24 365 36 55",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -645,6 +779,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 48 668 64 70",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -653,6 +789,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 22 460 80 00",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -662,6 +800,8 @@ window.country = {
       info: "Publicly funded children’s autism clinic. Phone 22 884 43 30",
       ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -670,6 +810,8 @@ window.country = {
       region: "Podkarpackie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 531 977 074",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -678,6 +820,8 @@ window.country = {
       region: "Podkarpackie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 13 436 46 35",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -686,6 +830,8 @@ window.country = {
       region: "Podkarpackie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 17 585 29 58",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -694,6 +840,8 @@ window.country = {
       region: "Podkarpackie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 15 842 10 17",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -702,6 +850,8 @@ window.country = {
       region: "Podkarpackie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 781 088 426",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -710,6 +860,8 @@ window.country = {
       region: "Podkarpackie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 609 213 711",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -718,6 +870,8 @@ window.country = {
       region: "Podkarpackie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 669 056 479",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -727,6 +881,8 @@ window.country = {
       info: "Publicly funded children’s autism clinic. Phone 17 853 52 81",
       ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -736,6 +892,8 @@ window.country = {
       info: "Publicly funded children’s autism clinic. Phone 791 261 171",
       ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -744,6 +902,8 @@ window.country = {
       region: "Podlaskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 792 335 199",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -752,6 +912,8 @@ window.country = {
       region: "Podlaskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 85 743 88 63",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -760,6 +922,8 @@ window.country = {
       region: "Pomorskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 59 842 31 44",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -768,6 +932,8 @@ window.country = {
       region: "Pomorskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 58 520 38 30",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -776,6 +942,8 @@ window.country = {
       region: "Śląskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 576 349 838",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -784,6 +952,8 @@ window.country = {
       region: "Śląskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 32 793 90 25",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -792,6 +962,8 @@ window.country = {
       region: "Śląskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 32 793 90 25",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -800,6 +972,8 @@ window.country = {
       region: "Śląskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 516 287 483",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -808,6 +982,8 @@ window.country = {
       region: "Śląskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 516 287 483",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -817,6 +993,8 @@ window.country = {
       info: "Publicly funded children’s autism clinic. Phone 41 341 52 57",
       ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -826,6 +1004,8 @@ window.country = {
       info: "Publicly funded children’s autism clinic. Phone 55 232 74 50",
       ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -834,6 +1014,8 @@ window.country = {
       region: "Wielkopolskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 730 750 993",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -842,6 +1024,8 @@ window.country = {
       region: "Wielkopolskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 61 895 26 36",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -850,6 +1034,8 @@ window.country = {
       region: "Wielkopolskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 62 766 49 66",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -858,6 +1044,8 @@ window.country = {
       region: "Zachodniopomorskie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 690 453 131",
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
+      source: "nfz",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -867,6 +1055,8 @@ window.country = {
       info: "Private autism tests for children and adults, for a psychiatrist to use. Phone 535 002 917",
       ages: ["Children", "Adults"],
       url: "https://www.kta.szczecin.pl/nasza-placowka/cennik/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Krajowe Towarzystwo Autyzmu, Montwiłła 2, Szczecin",
     },
     {
@@ -877,6 +1067,8 @@ window.country = {
       info: "Autism assessments for adults. Ask about fees. Phone 61 250 48 06",
       ages: ["Adults"],
       url: "https://poradniapraxis.pl/diagnoza-spektrum-autyzmu-u-doroslych/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Poradnia Praxis, Sczanieckiej 5, Poznań",
     },
     {
@@ -887,6 +1079,8 @@ window.country = {
       info: "Autism assessments for adults, teenagers and children. Ask about fees. Phone 730 617 622",
       ages: ["Children", "Adults"],
       url: "https://poradniafocus.pl/diagnoza-autyzmu-u-doroslych-katowice/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Poradnia FOCUS, Wincentego Pola 9, Katowice",
     },
     {
@@ -897,6 +1091,8 @@ window.country = {
       info: "Autism assessments for adults. Ask about fees. Phone 790 219 220",
       ages: ["Adults"],
       url: "https://pro-psyche.pl/diagnoza-spektrum-autyzmu-u-doroslych",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Centrum Medyczne Propsyche, Lenartowicza 33, Bydgoszcz",
     },
     {
@@ -907,6 +1103,8 @@ window.country = {
       info: "Autism assessments for children, teenagers and adults. Ask about fees. Phone 77 446 19 10",
       ages: ["Children", "Adults"],
       url: "https://miedzymyslami.opole.pl/diagnoza/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "między myślami, Opole",
     },
     {
@@ -917,6 +1115,8 @@ window.country = {
       info: "Autism assessments for adults. Ask about fees. Phone 58 341 44 41",
       ages: ["Adults"],
       url: "https://poradnia.iwrd.pl/diagnoza-autyzmu-u-doroslych/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Instytut Wspomagania Rozwoju Dziecka, Gdańsk",
     },
     {
@@ -927,6 +1127,8 @@ window.country = {
       info: "Autism assessments for children, teenagers and adults. Ask about fees. Phone 71 332 36 70",
       ages: ["Children", "Adults"],
       url: "https://dcp.wroclaw.pl/pracownia/77/pracownia-diagnozy-autyzmu",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Dolnośląskie Centrum Psychoterapii, Powstańców Śląskich 28, Wrocław",
     },
     {
@@ -937,6 +1139,8 @@ window.country = {
       info: "Private autism assessments for children, teenagers and adults. Phone 576 081 786",
       ages: ["Children", "Adults"],
       url: "https://wcp.com.pl/diagnostyka-ados-2/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Warmińskie Centrum Psychoterapii, Prosta 38, Olsztyn",
     },
     {
@@ -947,6 +1151,8 @@ window.country = {
       info: "Private autism assessments for children and adults, and psychiatric consultations. Phone 12 357 40 51",
       ages: ["Children", "Adults"],
       url: "https://autyzm.krakow.pl/oferta/poradnia-zdrowia-psychicznego/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Effatha, Olszańska 5, Kraków",
     },
     {
@@ -957,6 +1163,8 @@ window.country = {
       info: "Private autism assessments for children, teenagers and adults, in English too. Psychiatrists see patients elsewhere. Phone 668 407 686",
       ages: ["Children", "Adults"],
       url: "https://cdt-spektrum.pl/en/home",
+      source: "website",
+      checked: "2026-12-26",
       maps: "CDT Spektrum, Skwer Wyszyńskiego 5, Warszawa",
     },
     {
@@ -967,6 +1175,8 @@ window.country = {
       info: "Private autism assessments for children and adults, and psychiatrists. English spoken in Gocław. Phone 501 334 928",
       ages: ["Children", "Adults"],
       url: "https://centrumindygo.pl/en/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Centrum Terapii i Rozwoju Indygo, Ostrobramska 95, Warszawa",
     },
     {
@@ -977,6 +1187,8 @@ window.country = {
       info: "Private autism assessments for adults, ending with a psychiatrist. Phone 797 462 002",
       ages: ["Adults"],
       url: "https://inmed.waw.pl/en/offer/autism-diagnosis-warsaw/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "IN-MED, Pełczyńskiego 5, Warszawa",
     },
     {
@@ -987,6 +1199,8 @@ window.country = {
       info: "Private autism assessments for children, teenagers and adults, in Polish or English. Phone 530 333 112",
       ages: ["Children", "Adults"],
       url: "https://holisens.pl/diagnoza-autyzmu-i-zespolu-aspergera-warszawa/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Holisens, Filtrowa 30, Warszawa",
     },
     {
@@ -997,6 +1211,8 @@ window.country = {
       info: "Private autism assessments for children and adults, with a psychiatrist on the team. Phone 731 003 147",
       ages: ["Children", "Adults"],
       url: "https://centrum-terapii.pl/diagnoza-autyzmu-warszawa/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Centrum Terapii PROMITIS, Garibaldiego 4, Warszawa",
     },
     {
@@ -1007,6 +1223,8 @@ window.country = {
       info: "Private autism assessments for children, also in Warszawa and Piaseczno. Phone 577 585 321",
       ages: ["Children"],
       url: "https://www.kidly-academy.pl/en/diagnozy/autism-spectrum-en/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Kidly Academy, Klimeckiego 1, Kraków",
     },
     {
@@ -1017,6 +1235,8 @@ window.country = {
       info: "Private autism assessments for adults. Phone 793 793 890",
       ages: ["Adults"],
       url: "https://empatia-krakow.com.pl/diagnostyka-w-kierunku-spektrum-autyzmu-dorosli/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Centrum Medyczne Empatia, Szlak 8A, Kraków",
     },
     {
@@ -1027,6 +1247,8 @@ window.country = {
       info: "Private autism assessments for adults and children, and psychiatrists. Phone 12 265 11 71",
       ages: ["Children", "Adults"],
       url: "https://insmind.pl/diagnozy-psychologiczne/diagnoza-ados-2-u-doroslych/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "INSMIND, Wielicka 72, Kraków",
     },
     {
@@ -1037,6 +1259,8 @@ window.country = {
       info: "Private autism assessments for adults and children. Phone 694 777 579",
       ages: ["Children", "Adults"],
       url: "http://ksztaltemocji.pl/diagnoza-autyzmu-u-doroslych",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Kształt Emocji, Janosika 41, Łódź",
     },
     {
@@ -1047,6 +1271,8 @@ window.country = {
       info: "Private autism assessments for children and adults. Phone 609 824 276",
       ages: ["Children", "Adults"],
       url: "https://psychoterapiaserenity.pl/terapia-psychologiczna-dzieci-i-mlodziezy/diagnoza-asd-kielce-profesjonalne-badanie-spektrum-autyzmu/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Serenity Centrum Psychoterapii i Rozwoju, Lotnicza 6, Kielce",
     },
     {
@@ -1057,6 +1283,8 @@ window.country = {
       info: "Private autism assessments for adults. Phone 791 865 180",
       ages: ["Adults"],
       url: "https://niebnakraina.pl/produkt/diagnoza-spektrum-autyzmu-doroslych/",
+      source: "website",
+      checked: "2026-12-26",
       maps: "Niebna Kraina, Górczyńska 21, Gorzów Wielkopolski",
     },
     {
@@ -1066,6 +1294,8 @@ window.country = {
       region: "Dolnośląskie",
       info: "Registered for: guide, motor, deaf, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1074,6 +1304,8 @@ window.country = {
       region: "Śląskie",
       info: "Registered for: guide, motor, deaf, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1082,6 +1314,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: guide, motor, deaf, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1090,6 +1324,8 @@ window.country = {
       region: "Wielkopolskie",
       info: "Registered for: guide, motor, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1098,6 +1334,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: guide. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1106,6 +1344,8 @@ window.country = {
       region: "Pomorskie",
       info: "Registered for: guide, motor, deaf, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1114,6 +1354,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: guide, motor. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1122,6 +1364,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: guide. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1130,6 +1374,8 @@ window.country = {
       region: "Małopolskie",
       info: "Registered for: guide, motor. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1138,6 +1384,8 @@ window.country = {
       region: "Małopolskie",
       info: "Registered for: motor, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1146,6 +1394,8 @@ window.country = {
       region: "Łódzkie",
       info: "Registered for: motor. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1154,6 +1404,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: motor. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1162,6 +1414,8 @@ window.country = {
       region: "Wielkopolskie",
       info: "Registered for: guide. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1170,6 +1424,8 @@ window.country = {
       region: "Śląskie",
       info: "Registered for: motor. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1178,6 +1434,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: motor. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1186,6 +1444,8 @@ window.country = {
       region: "Dolnośląskie",
       info: "Registered for: motor, deaf, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1194,6 +1454,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: guide, motor, deaf, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1202,6 +1464,8 @@ window.country = {
       region: "Opolskie",
       info: "Registered for: motor, deaf, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1210,6 +1474,8 @@ window.country = {
       region: "Małopolskie",
       info: "Registered for: motor. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1218,6 +1484,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: motor, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1226,6 +1494,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1234,6 +1504,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: motor, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1242,6 +1514,8 @@ window.country = {
       region: "Zachodniopomorskie",
       info: "Registered for: illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1250,6 +1524,8 @@ window.country = {
       region: "Kujawsko-Pomorskie",
       info: "Registered for: motor. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1258,6 +1534,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: motor, deaf, illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
     {
       type: "Assistance dogs",
@@ -1266,6 +1544,8 @@ window.country = {
       region: "Mazowieckie",
       info: "Registered for: illness signal. Contact details are in the register",
       url: "https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego",
+      source: "dogs",
+      checked: "2026-12-26",
     },
   ],
 };

@@ -20,6 +20,11 @@
     return `${total} ${total === 1 ? "result" : "results"}${more && `.${more}`}`;
   };
 
+  const checkedOn = (day) =>
+    day
+      ? new Date(day).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+      : "not recorded";
+
   const render = () => {
     const words = plain(query.value);
     const found = country.places.filter(
@@ -52,6 +57,9 @@
           reviews.setAttribute("aria-label", `Google rating and reviews: ${place.name}`);
           about.append(create("p", "", reviews));
         }
+        about.append(
+          create("p", "src", `Source: ${country.sources[place.source]}. Last checked: ${checkedOn(place.checked)}`),
+        );
         const where = create("div", "", place.town, create("span", "", place.region), create("span", "", place.type));
         const entry = create("li", "entry", about, where);
         entry.id = placeId(place);
