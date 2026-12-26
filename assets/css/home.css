@@ -357,7 +357,7 @@ a.tile:hover .cap>b {
   }
 }
 
-@media(min-width:1200px) {
+@media(min-width:1240px) {
   .tiles {
     grid-template-columns: repeat(4,minmax(0,1fr));
   }
