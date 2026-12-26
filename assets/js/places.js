@@ -61,7 +61,7 @@
       const total = country.places.filter((place) => place.region === name).length;
       const shape = make("path", { d: path, "data-region": name, class: total ? "has" : "" });
       const title = make("title", {});
-      title.textContent = total ? `${name}: ${total}` : `${name}: none listed yet`;
+      title.textContent = total ? `${name}: ${total} listed here` : `${name}: none listed yet`;
       shape.append(title);
       svg.append(shape);
     });
