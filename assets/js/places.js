@@ -32,7 +32,7 @@
           "div",
           "",
           create("h3", "", createLink(place.url, place.name)),
-          create("p", "", place.info),
+          create("p", "", place.info.replace(/(\d) (?=\d)/g, "$1\u00a0")),
         );
         const where = create("div", "", place.town, create("span", "", place.region), create("span", "", place.type));
         const entry = create("li", "entry", about, where);
