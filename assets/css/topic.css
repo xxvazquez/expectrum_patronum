@@ -32,6 +32,11 @@
   color: var(--ondeep2);
 }
 
+.title .basis {
+  font-size: var(--t-s);
+  line-height: 1.45;
+}
+
 .facts {
   display: grid;
   gap: 0 32px;
