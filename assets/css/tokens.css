@@ -18,19 +18,20 @@
 
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#fffdf8,#10262a);
-  --panel: light-dark(#f4eee0,#183439);
+  --bg: light-dark(#fcfbf8,#12262a);
+  --panel: light-dark(#f1eee6,#1a3338);
+  --tint: light-dark(#e2ebe8,#24444a);
   --ink: light-dark(#17363b,#f4ecd9);
   --soft: light-dark(#4b6265,#bccbc6);
-  --act: light-dark(#1c5f68,#f0c976);
-  --onact: light-dark(#fff,#17363b);
-  --line: light-dark(#d9cfb8,#34565b);
-  --alert: light-dark(#97330f,#ffb693);
-  --alert-bg: light-dark(#fdeadb,#472a1d);
+  --act: light-dark(#1f5a62,#a9d0cb);
+  --onact: light-dark(#fff,#12262a);
+  --line: light-dark(#dad5c9,#34565b);
+  --alert: light-dark(#8a3b1c,#efb798);
+  --alert-bg: light-dark(#f6e9e0,#3d2c24);
   --deep: #17474e;
   --ondeep: #fdf6e6;
   --ondeep2: #d5e3dc;
-  --accent: #f3d98f;
+  --accent: #ecd9a6;
   --gap: clamp(28px,3vw,40px);
   --pad: clamp(18px,2.2vw,28px);
   --side: clamp(20px,4vw,40px);
@@ -44,22 +45,6 @@
   --t-xl: clamp(26px,2.8vw,34px);
   --t-xxl: clamp(30px,3.6vw,46px);
 }
-
-/* Each topic has one hue, used wherever the topic appears. Hue 40 is kept for alerts. */
-[data-topic] {
-  --tone: light-dark(oklch(.45 .095 var(--hue)),oklch(.84 .085 var(--hue)));
-  --tint: light-dark(oklch(.94 .032 var(--hue)),oklch(.33 .045 var(--hue)));
-}
-
-[data-topic=assessment] { --hue: 245; }
-[data-topic=school] { --hue: 80; }
-[data-topic=disability] { --hue: 312; }
-[data-topic=money] { --hue: 150; }
-[data-topic=therapists] { --hue: 350; }
-[data-topic=dogs] { --hue: 112; }
-[data-topic=activities] { --hue: 182; }
-[data-topic=places] { --hue: 215; }
-[data-topic=research] { --hue: 280; }
 
 @media(min-width:900px) {
   :root {

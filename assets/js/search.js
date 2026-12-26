@@ -7,10 +7,9 @@
   const count = byId("hits-count");
   const list = byId("hits-list");
 
-  const entry = (id, title, topic, label, text, isPlace) => ({
+  const entry = (id, title, label, text, isPlace) => ({
     id,
     title,
-    topic,
     label,
     isPlace,
     heading: ` ${plain(title)}`,
@@ -22,16 +21,16 @@
     const about = view.querySelector(".band p").textContent;
     const parts = [...view.querySelectorAll(":is(.block,.note)[id]:not(.entry)")];
     return [
-      entry(view.id, topic, view.id, about, `${about} ${view.dataset.search}`),
+      entry(view.id, topic, about, `${about} ${view.dataset.search}`),
       ...parts.map((part) =>
-        entry(part.id, part.querySelector("h3").textContent, view.id, topic, part.textContent),
+        entry(part.id, part.querySelector("h3").textContent, topic, part.textContent),
       ),
     ];
   });
   country.places.forEach((place) => {
     const label = `${place.town} · ${place.type}`;
     const text = `${label} ${place.region} ${place.info}`;
-    entries.push(entry(placeId(place), place.name, "places", label, text, true));
+    entries.push(entry(placeId(place), place.name, label, text, true));
   });
 
   const find = (text) => {
@@ -58,7 +57,6 @@
     list.replaceChildren(
       ...found.slice(0, LIMIT).map((item) => {
         const link = createLink(`#${item.id}`, item.title, create("span", "", item.label));
-        link.dataset.topic = item.topic;
         if (item.isPlace) link.dataset.placeType = "";
         return create("li", "", link);
       }),

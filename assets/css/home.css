@@ -36,7 +36,7 @@
 }
 
 .hero figure {
-  height: clamp(190px,46vw,340px);
+  height: clamp(240px,62vw,420px);
   margin-inline: calc(-1*var(--side));
 }
 
@@ -77,36 +77,29 @@
 
 .topics {
   display: grid;
-  gap: 16px;
+  column-gap: var(--gap);
 }
 
 .topic-link {
   display: grid;
-  grid-template-columns: 112px 1fr;
+  grid-template-columns: 36px 1fr;
   gap: 16px;
-  align-items: center;
+  padding-block: 18px;
+  border-top: 1px solid var(--line);
   color: var(--ink);
   text-decoration: none;
 }
 
-.topic-link figure {
-  align-self: stretch;
-  height: 92px;
-  border-bottom: 4px solid var(--tone);
+.topic-link .ico {
+  font-size: 36px;
+  color: var(--act);
 }
 
 .topic-link b {
-  display: flex;
-  align-items: center;
-  gap: 8px;
+  display: block;
   font-size: var(--t-l);
   line-height: 1.2;
-}
-
-.topic-link .ico {
-  flex: none;
-  font-size: 26px;
-  color: var(--tone);
+  color: var(--act);
 }
 
 .topic-link:hover b {
@@ -166,7 +159,7 @@
 }
 
 .ages tbody a {
-  color: var(--tone);
+  color: var(--act);
 }
 
 .ages tbody td {
@@ -179,22 +172,13 @@
 
 .ages .y {
   background: var(--tint);
-  color: var(--tone);
+  color: var(--act);
   font-weight: 600;
 }
 
 @media(min-width:600px) {
   .topics {
-    grid-template-columns: repeat(3,minmax(0,1fr));
-    gap: var(--gap) clamp(16px,3vw,40px);
-  }
-  .topic-link {
-    display: block;
-  }
-  .topic-link figure {
-    height: auto;
-    aspect-ratio: 16/9;
-    margin-bottom: 12px;
+    grid-template-columns: repeat(2,minmax(0,1fr));
   }
   .ages tr {
     grid-template-columns: minmax(0,1.5fr) repeat(4,minmax(0,1fr));
@@ -209,6 +193,9 @@
 }
 
 @media(min-width:900px) {
+  .topics {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
   .hero .in,.finder .in {
     display: grid;
     grid-template-columns: 1fr 1fr;

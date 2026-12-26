@@ -9,9 +9,7 @@
     list.replaceChildren(
       ...keys.map((key) => {
         const { title, text, topic } = country.steps[key];
-        const step = create("li", "", createLink(`#${topic}`, title), create("span", "", text));
-        step.dataset.topic = topic;
-        return step;
+        return create("li", "", createLink(`#${topic}`, title), create("span", "", text));
       }),
     );
   };

@@ -60,6 +60,11 @@ button,select,input {
   color: inherit;
 }
 
+::placeholder {
+  color: var(--soft);
+  opacity: 1;
+}
+
 svg {
   width: 1em;
   height: 1em;

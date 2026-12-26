@@ -121,7 +121,7 @@
 }
 
 #links a:is(:hover,[aria-current]) {
-  color: var(--tone);
+  color: var(--act);
 }
 
 #links .urgent {
@@ -137,25 +137,20 @@
 }
 
 .band {
-  background: var(--tint);
+  background: var(--panel);
+  padding-block: var(--gap);
 }
 
 .band .in {
   display: grid;
-  grid-template-columns: 1fr clamp(104px,34vw,430px);
-  gap: var(--gap);
-}
-
-.band .in>div {
-  align-self: center;
-  padding-block: var(--pad);
+  gap: 24px var(--gap);
 }
 
 .band .ico {
   display: block;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   font-size: 40px;
-  color: var(--tone);
+  color: var(--act);
 }
 
 .band h2 {
@@ -168,13 +163,24 @@
   line-height: 1.4;
 }
 
-.band figure {
-  min-height: clamp(140px,17vw,220px);
-  position: relative;
+.toc {
+  align-self: center;
+  font-size: 16px;
 }
 
-.band img {
-  position: absolute;
+.toc ul {
+  columns: 220px;
+  column-gap: var(--gap);
+  list-style: none;
+  padding: 0;
+  margin-top: 6px;
+}
+
+.toc li {
+  break-inside: avoid;
+  margin: 0;
+  padding-block: 5px;
+  line-height: 1.35;
 }
 
 .pn {
@@ -228,6 +234,9 @@ footer a {
 }
 
 @media(min-width:900px) {
+  .band .in {
+    grid-template-columns: 1fr 1fr;
+  }
   #menu {
     display: none;
   }
@@ -249,12 +258,12 @@ footer a {
   }
   #links a {
     padding: 8px 0 7px;
-    border-bottom: 4px solid var(--tint,transparent);
+    border-bottom: 4px solid transparent;
     font-size: clamp(14px,1.3vw,16px);
     white-space: nowrap;
   }
   #links a:is(:hover,[aria-current]) {
-    border-color: var(--tone,currentcolor);
+    border-color: currentcolor;
   }
 }
 
