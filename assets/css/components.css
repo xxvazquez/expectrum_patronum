@@ -1,4 +1,4 @@
-/* Buttons, fields, choices, search, map and dot chart shared by every screen */
+/* Buttons, fields, choices, search, routes and tables shared by every screen */
 
 .btn {
   display: inline-flex;
@@ -28,7 +28,7 @@
 }
 
 .btn.plain:hover {
-  background: var(--sage);
+  background: var(--tint);
 }
 
 .link {
@@ -62,9 +62,9 @@
   width: 100%;
   height: var(--ctl);
   padding: 0 14px;
-  border: 1px solid var(--soft);
+  border: 1px solid var(--edge);
   border-radius: var(--r);
-  background: var(--surface);
+  background: var(--field);
   font-size: 1rem;
   font-weight: 400;
 }
@@ -118,29 +118,30 @@ legend {
   gap: var(--s1);
 }
 
+/* The radio button itself is invisible; the chosen answer shows by colour, outline and weight. */
 .choice {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  position: relative;
+  display: grid;
+  place-items: center;
   min-height: var(--ctl);
-  padding: 6px 12px;
-  border: 1px solid var(--soft);
+  padding: 8px 12px;
+  border: 1px solid transparent;
   border-radius: var(--r);
-  background: var(--surface);
-  font-size: 1rem;
+  background: var(--wash);
   line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
   cursor: pointer;
 }
 
 .choice:hover {
-  border-color: var(--act);
-  background: var(--sage);
+  background: var(--tint);
 }
 
 .choice:has(:checked) {
   border-color: var(--act);
-  background: var(--sage);
-  box-shadow: inset 0 0 0 1px var(--act);
+  background: var(--tint);
+  color: var(--act);
   font-weight: 600;
 }
 
@@ -150,11 +151,13 @@ legend {
 }
 
 .choice input {
-  flex: none;
-  width: 20px;
-  height: 20px;
-  accent-color: var(--act);
-  outline: 0;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
 }
 
 .search {
@@ -183,8 +186,8 @@ legend {
   padding: var(--s1);
   border: 1px solid var(--line);
   border-radius: var(--r);
-  background: var(--surface);
-  box-shadow: 0 12px 32px rgb(20 40 30/.18);
+  background: var(--field);
+  box-shadow: 0 12px 32px rgb(30 15 22/.16);
 }
 
 .hits p {
@@ -233,7 +236,7 @@ legend {
 }
 
 .hits a:is(:hover,:focus-visible) {
-  background: var(--sage);
+  background: var(--tint);
   text-decoration: none;
   outline-offset: -3px;
 }
@@ -249,52 +252,162 @@ legend {
   padding: var(--s1) 12px;
 }
 
-.map svg {
-  width: 100%;
-  height: auto;
+/* A process: numbered stops joined by a line. "across" lays the stops side by side on wide screens. */
+.route {
+  padding: 0;
+  list-style: none;
+  counter-reset: stop;
 }
 
-.map path {
-  fill: color-mix(in oklab,var(--act) 16%,var(--surface));
-  stroke: var(--map-line,var(--paper));
-  stroke-width: 1.5;
+.route>li {
+  counter-increment: stop;
+  position: relative;
+  margin: 0;
+  padding: 2px 0 20px 44px;
+  line-height: 1.45;
 }
 
-.map .has {
-  fill: color-mix(in oklab,var(--act) 48%,var(--surface));
-  cursor: pointer;
-  transition: fill .15s;
+.route>li:last-child {
+  padding-bottom: 0;
 }
 
-.map .has:hover {
-  fill: var(--act);
-}
-
-.map .has.on {
-  fill: var(--mark);
-}
-
-.map p {
-  min-height: 1.6em;
-  margin-top: var(--s1);
+.route>li::before {
+  content: counter(stop);
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--act);
+  color: var(--onact);
+  font-size: var(--t-s);
+  font-weight: 700;
+  line-height: 28px;
   text-align: center;
+}
+
+.route>li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 13px;
+  border-left: 2px solid var(--act);
+}
+
+.route>li>:is(a,b):has(+span) {
+  display: block;
+  font-size: var(--t-l);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+@media(min-width:47.5em) {
+  .route.across {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0,1fr);
+    column-gap: var(--gap);
+  }
+  .route.across>li {
+    padding: 42px 0 0;
+  }
+  .route.across>li:not(:last-child)::after {
+    top: 13px;
+    right: calc(-1*var(--gap));
+    bottom: auto;
+    left: 0;
+    border-left: 0;
+    border-top: 2px solid var(--act);
+  }
+}
+
+/* Table rows are grids, so columns follow the page grid. On phones each row becomes a labelled group. */
+.compare,.compare :is(thead,tbody,th,td) {
+  display: block;
+  text-align: left;
+  font-weight: inherit;
+}
+
+.compare {
+  line-height: 1.4;
+}
+
+.compare tbody tr {
+  display: grid;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.compare :is(th,td) {
+  padding: 0;
+}
+
+.compare tbody th {
   font-weight: 600;
 }
 
-.dots {
-  display: grid;
-  grid-template-columns: repeat(auto-fill,minmax(13px,1fr));
-  gap: 7px;
+.compare thead {
+  font-size: var(--t-s);
+  font-weight: 600;
+  color: var(--soft);
 }
 
-.dots i {
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: color-mix(in oklab,var(--mark) 30%,var(--tint));
+@media(max-width:47.49em) {
+  .compare {
+    border-top: 1px solid var(--line);
+  }
+  .compare thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .compare tbody tr {
+    gap: 6px;
+  }
+  .compare tbody th {
+    font-size: var(--t-l);
+    line-height: 1.25;
+  }
+  .compare td {
+    position: relative;
+    padding-left: 8.25rem;
+  }
+  .compare td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 0;
+    width: 7.5rem;
+    font-size: var(--t-s);
+    line-height: 1.6;
+    color: var(--soft);
+  }
 }
 
-.dots i.on {
-  background: var(--mark);
-  outline: 2px solid var(--mark);
-  outline-offset: 2px;
+@media(min-width:47.5em) {
+  .compare tr {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr)) minmax(0,2fr);
+    column-gap: var(--s3);
+  }
+  .compare.dates tr {
+    grid-template-columns: calc((100% - var(--gap))/2) 1fr 1fr;
+    column-gap: var(--gap);
+  }
+  .compare thead tr {
+    align-items: end;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--edge);
+  }
+}
+
+@media(min-width:62.5em) {
+  .compare:not(.dates) tr {
+    grid-template-columns: repeat(3,calc((100% - 5*var(--gap))/6)) minmax(0,1fr);
+    column-gap: var(--gap);
+  }
 }

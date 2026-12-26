@@ -19,7 +19,7 @@
 
   const entries = [...document.querySelectorAll(".view")].flatMap((view) => {
     const topic = view.querySelector("h1").textContent;
-    const about = view.querySelector(".title p").textContent;
+    const about = view.querySelector(".about").textContent;
     const parts = [...view.querySelectorAll(":is(.block,.note)[id]")];
     return [
       entry(view.id, topic, about, `${about} ${view.dataset.search}`),

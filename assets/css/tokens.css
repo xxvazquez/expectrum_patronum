@@ -1,5 +1,5 @@
 /* Typefaces, colours, spacing and type scale.
-   Breakpoints are in em, so larger browser text gets the simpler layout: 40, 47.5, 62.5 and 73.75. */
+   Breakpoints are in em, so larger browser text gets the simpler layout: 40, 47.5 and 62.5. */
 
 @font-face {
   font-family: Atkinson;
@@ -37,51 +37,44 @@
   color-scheme: light dark;
 
   /* Page and text */
-  --paper: light-dark(#f8f7f1,#161e1a);
-  --surface: light-dark(#fffefb,#1f2924);
-  --ink: light-dark(#21302a,#ecebe1);
-  --soft: light-dark(#4e5e56,#b5c1b8);
-  --line: light-dark(#d6d9cb,#38453e);
+  --paper: light-dark(#fbfaf7,#1b1819);
+  --field: light-dark(#fff,#242021);
+  --ink: light-dark(#211c1e,#efeae7);
+  --soft: light-dark(#5d5558,#bcb1b3);
+  --line: light-dark(#e2dcd6,#3d3638);
+  --edge: light-dark(#8f8587,#857a7d);
 
-  /* Links, buttons and selected controls */
-  --act: light-dark(#2b5f4b,#a6d0b6);
-  --onact: light-dark(#fffefb,#16211b);
+  /* The one accent: links, buttons, route numbers and chosen items */
+  --act: light-dark(#7a1f4b,#f0a9c6);
+  --onact: light-dark(#fff,#2b0f1c);
+  --tint: color-mix(in oklab,var(--act) 13%,var(--paper));
 
-  /* One tint per group of topics */
-  --sage: light-dark(#dbe6d6,#26372e);
-  --straw: light-dark(#f1e7cb,#38331f);
-  --heather: light-dark(#ebe1ea,#352c37);
+  /* Behind warnings and deadlines */
+  --wash: light-dark(#f1ebe4,#2a2526);
 
-  /* The marked item: chosen region, highlighted dot, step numbers */
-  --mark: light-dark(#83527a,#d9acd0);
-  --alert: light-dark(#8f3f26,#f0b497);
-
-  /* Notes and footer */
-  --deep: light-dark(#264a3d,#223a30);
-  --ondeep: #f6f4e9;
-  --ondeep2: #cfddd2;
-  --glow: #efdca6;
-
-  --serif: Brygada,Georgia,serif;
+  /* The sans carries the English. The serif is only for Polish words. */
   --sans: Atkinson,system-ui,sans-serif;
+  --polish: Brygada,Georgia,serif;
   --t-s: .875rem;
   --t-m: 1rem;
-  --t-l: 1.125rem;
+  --t-l: 1.1875rem;
   --t-h3: 1.1875rem;
-  --t-h2: clamp(1.375rem,1.25rem + .5vw,1.625rem);
-  --t-h1: clamp(1.75rem,1.45rem + 1.2vw,2.375rem);
-  --t-xxl: clamp(2.125rem,1.6rem + 1.9vw,3rem);
+  --t-h2: clamp(1.375rem,1.3rem + .35vw,1.5625rem);
+  --t-h1: clamp(2.125rem,1.6rem + 2.4vw,3.25rem);
 
   --s1: 8px;
   --s2: 16px;
   --s3: 24px;
   --s4: 32px;
-  --s5: clamp(32px,3.4vw,44px);
+  --s5: clamp(40px,4.4vw,60px);
   --side: clamp(20px,3.4vw,40px);
   --wide: 1140px;
-  --aside: 196px;
+
+  /* The page is a grid of thirds: section titles take the first, text the other two. */
   --gap: 48px;
-  --r: 6px;
+  --third: calc((100% - 2*var(--gap))/3);
+  --rule: 1px solid var(--edge);
+  --r: 8px;
   --ctl: 44px;
   --mast: 68px;
   --bar: 46px;
