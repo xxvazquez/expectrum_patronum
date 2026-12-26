@@ -21,7 +21,7 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 | `poland/data.js` | Step finder answers and directory entries for Poland |
 | `assets/css/` | Shared styles: `tokens`, `base`, `layout`, `components`, `home` |
 | `assets/js/` | Shared scripts: search, navigation, step finder, directory filters, dot chart |
-| `assets/fonts/`, `assets/img/` | Typeface, logo and photo |
+| `assets/fonts/`, `assets/img/` | Typeface, logo and photos |
 | `licenses/` | Licences of third-party assets |
 
 ## Update the content
@@ -45,4 +45,4 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 | Text and directory | [CC BY 4.0](LICENSE-CONTENT.txt): reuse and translate it with credit to expectrumnum |
 | Logo symbol and icons, [Phosphor](https://phosphoricons.com/) | [MIT](licenses/phosphor-MIT.txt) |
 | Typeface, [Figtree](https://github.com/erikdkennedy/figtree) | [SIL Open Font License 1.1](licenses/figtree-OFL.txt) |
-| Photo, [Krzysztof Kowalik on Unsplash](https://unsplash.com/photos/person-holding-child-walking-on-pathway-Cc1RmGnf20E) | [Unsplash License](https://unsplash.com/license) |
+| Photos from Unsplash, listed with links in the page footer | [Unsplash License](https://unsplash.com/license) |

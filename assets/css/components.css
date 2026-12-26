@@ -245,10 +245,10 @@
 .dots i {
   aspect-ratio: 1;
   border-radius: 50%;
-  background: color-mix(in oklab,var(--act) 30%,var(--tint));
+  background: var(--dot,color-mix(in oklab,var(--act) 30%,var(--tint)));
 }
 
 .dots i.on {
-  background: var(--act);
-  box-shadow: 0 0 0 3px var(--tint),0 0 0 6px var(--act);
+  background: var(--dot-on,var(--act));
+  box-shadow: 0 0 0 3px var(--dot-gap,var(--tint)),0 0 0 6px var(--dot-on,var(--act));
 }

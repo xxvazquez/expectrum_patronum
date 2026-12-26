@@ -61,76 +61,101 @@
   <main id="main" tabindex="-1">
     <div id="start">
       <div class="hero">
+        <figure><img alt="An adult and a child walk hand in hand down a tree-lined path in autumn" src="../assets/img/autumn-walk.jpg" width="1800" height="1350" fetchpriority="high"></figure>
         <div class="in">
           <div>
             <h1>Autism support in Poland</h1>
             <p>Assessment, school, benefits, therapy and activities, based on Polish law, official registers and published research.</p>
             <div class="acts">
-              <a class="btn needs-js" href="#steps-box">Find the next steps</a>
+              <a class="btn needs-js" href="#steps-box">What should I do next?</a>
               <a class="btn" href="#places">Find an organization</a>
             </div>
           </div>
-          <figure><img alt="An adult and a child walk hand in hand down a tree-lined path in autumn" src="../assets/img/autumn-walk.jpg" width="1400" height="1050" fetchpriority="high"></figure>
         </div>
       </div>
       <div class="finder needs-js" id="steps-box">
         <div class="in">
-          <div class="ask">
-            <h2>Find the next steps</h2>
-            <label class="field" for="age">Age<select id="age">
-              <option value="0">Before school</option>
-              <option value="1">At school, under 16</option>
-              <option value="2">16 or 17</option>
-              <option value="3">18 or older</option>
-            </select></label>
-            <label class="field" for="diagnosis">Is there an autism diagnosis?<select id="diagnosis">
-              <option value="undiagnosed">No, or not yet</option>
-              <option value="diagnosed">Yes</option>
-            </select></label>
+          <h2>What should I do next?</h2>
+          <div class="asks">
+            <fieldset>
+              <legend>How old is the person?</legend>
+              <div class="choices">
+                <label class="choice"><input type="radio" name="age" value="0" checked>Before school</label>
+                <label class="choice"><input type="radio" name="age" value="1">At school, under 16</label>
+                <label class="choice"><input type="radio" name="age" value="2">16 or 17</label>
+                <label class="choice"><input type="radio" name="age" value="3">18 or older</label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Is there an autism diagnosis?</legend>
+              <div class="choices two">
+                <label class="choice"><input type="radio" name="diagnosis" value="undiagnosed" checked>No, or not yet</label>
+                <label class="choice"><input type="radio" name="diagnosis" value="diagnosed">Yes</label>
+              </div>
+            </fieldset>
           </div>
           <ol id="steps" class="steps num" aria-live="polite"></ol>
         </div>
       </div>
       <div class="in stack body">
-        <h2>All topics</h2>
-        <div class="topics">
-          <a class="topic-link" href="#assessment">
+        <h2>First steps</h2>
+        <div class="first">
+          <a class="step-link" href="#assessment">
             <span class="ico"><svg aria-hidden="true"><use href="#icon-assessment"></use></svg></span>
-            <div><b>Assessment</b><span>Referrals, clinics and waiting times</span></div>
+            <b>Assessment</b>
+            <span>How to get a diagnosis</span>
           </a>
-          <a class="topic-link" href="#school">
+          <a class="step-link" href="#school">
             <span class="ico"><svg aria-hidden="true"><use href="#icon-school"></use></svg></span>
-            <div><b>School</b><span>Early support, rulings and help in class</span></div>
+            <b>School</b>
+            <span>Early support and help in class</span>
           </a>
-          <a class="topic-link" href="#disability">
+          <a class="step-link" href="#disability">
             <span class="ico"><svg aria-hidden="true"><use href="#icon-disability"></use></svg></span>
-            <div><b>Disability ruling</b><span>How to apply and how to appeal</span></div>
+            <b>Disability ruling</b>
+            <span>How to apply and how to appeal</span>
           </a>
-          <a class="topic-link" href="#money">
+          <a class="step-link" href="#money">
             <span class="ico"><svg aria-hidden="true"><use href="#icon-money"></use></svg></span>
-            <div><b>Money</b><span>Benefits, amounts and conditions</span></div>
-          </a>
-          <a class="topic-link" href="#therapists">
-            <span class="ico"><svg aria-hidden="true"><use href="#icon-therapists"></use></svg></span>
-            <div><b>Therapists</b><span>Check qualifications and find certified people</span></div>
-          </a>
-          <a class="topic-link" href="#dogs">
-            <span class="ico"><svg aria-hidden="true"><use href="#icon-dogs"></use></svg></span>
-            <div><b>Dogs</b><span>Evidence, access rights and registered trainers</span></div>
-          </a>
-          <a class="topic-link" href="#activities">
-            <span class="ico"><svg aria-hidden="true"><use href="#icon-activities"></use></svg></span>
-            <div><b>Activities</b><span>Sport, quiet hours and supported holidays</span></div>
-          </a>
-          <a class="topic-link" href="#places">
-            <span class="ico"><svg aria-hidden="true"><use href="#icon-places"></use></svg></span>
-            <div><b>Places</b><span>Clinics, schools and organizations by region</span></div>
-          </a>
-          <a class="topic-link" href="#research">
-            <span class="ico"><svg aria-hidden="true"><use href="#icon-research"></use></svg></span>
-            <div><b>Research</b><span>Causes, prevalence, vaccines and early support</span></div>
+            <b>Money</b>
+            <span>Benefits, amounts and conditions</span>
           </a>
         </div>
+        <h2>Everyday support</h2>
+        <div class="photos">
+          <a class="photo-link" href="#therapists">
+            <figure><img alt="" src="../assets/img/therapists.jpg" width="720" height="480" loading="lazy"></figure>
+            <b>Therapists</b>
+            <span>Check qualifications and find certified people</span>
+          </a>
+          <a class="photo-link" href="#dogs">
+            <figure><img alt="" src="../assets/img/dogs.jpg" width="720" height="480" loading="lazy"></figure>
+            <b>Dogs</b>
+            <span>Evidence, access rights and registered trainers</span>
+          </a>
+          <a class="photo-link" href="#activities">
+            <figure><img alt="" src="../assets/img/activities.jpg" width="720" height="480" loading="lazy"></figure>
+            <b>Activities</b>
+            <span>Sport, quiet hours and supported holidays</span>
+          </a>
+          <a class="photo-link" href="#places">
+            <figure><img alt="" src="../assets/img/places.jpg" width="720" height="480" loading="lazy"></figure>
+            <b>Places</b>
+            <span>Clinics, schools and organizations by region</span>
+          </a>
+        </div>
+      </div>
+      <div class="fact">
+        <div class="in">
+          <div class="dots" data-total="127" data-marked="59" role="img" aria-label="127 dots, one of them highlighted"></div>
+          <div>
+            <h2>About 1 in 127 people</h2>
+            <p>worldwide were autistic in 2021, according to a modelled average. See what studies say about causes, vaccines and early support.</p>
+            <a class="btn" href="#research">Read the research</a>
+          </div>
+        </div>
+      </div>
+      <div class="in stack body">
         <h2>What applies at each age</h2>
         <table class="ages" role="table">
           <thead role="rowgroup">
@@ -692,7 +717,7 @@
         <p>Last checked on 26 December 2026. This page gives general information, not medical or legal advice. Rules and amounts change, so confirm them with the office or clinic before you act.</p>
         <p>Benefits and rights come from Polish law and government pages. Research comes from the World Health Organization and peer-reviewed studies, read mainly as abstracts. The page is independent and not connected to any organization named here.</p>
         <p>It has not yet been reviewed by a Polish lawyer, a clinician or autistic people. It doesn't collect any personal data.</p>
-        <p>Text: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Photo: <a href="https://unsplash.com/photos/person-holding-child-walking-on-pathway-Cc1RmGnf20E">Krzysztof Kowalik on Unsplash</a>. Logo symbol and icons: <a href="https://phosphoricons.com/">Phosphor</a> (MIT). Typeface: Figtree (SIL Open Font License).</p>
+        <p>Text: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Photos: <a href="https://unsplash.com/photos/person-holding-child-walking-on-pathway-Cc1RmGnf20E">Krzysztof Kowalik</a>, <a href="https://unsplash.com/photos/person-playing-wooden-stackables-F3JJWKDSrno">Rashid Sadykov</a>, <a href="https://unsplash.com/photos/man-beside-dog-walking-in-pathway-surrounded-by-trees-Z-M1sKVktGM">Julia Vivcharyk</a>, <a href="https://unsplash.com/photos/person-walking-on-a-path-through-green-foliage-At27um37jSo">Erik Cid</a> and <a href="https://unsplash.com/photos/a-row-of-buildings-with-tables-and-umbrellas-in-front-of-them-imhcpjU7GyM">Sergei Gussev</a> on Unsplash. Logo symbol and icons: <a href="https://phosphoricons.com/">Phosphor</a> (MIT). Typeface: Figtree (SIL Open Font License).</p>
       </div>
     </div>
   </footer>

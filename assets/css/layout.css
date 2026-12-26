@@ -137,7 +137,8 @@
 }
 
 .band {
-  background: var(--panel);
+  background: var(--deep);
+  color: var(--ondeep);
   padding-block: var(--gap);
 }
 
@@ -149,8 +150,8 @@
 .band .ico {
   display: block;
   margin-bottom: 12px;
-  font-size: 40px;
-  color: var(--act);
+  font-size: 44px;
+  color: var(--accent);
 }
 
 .band h2 {
@@ -161,6 +162,11 @@
   margin-top: 8px;
   font-size: clamp(17px,1.6vw,20px);
   line-height: 1.4;
+  color: var(--ondeep2);
+}
+
+.toc a {
+  color: var(--ondeep);
 }
 
 .toc {
@@ -210,6 +216,7 @@
 }
 
 footer {
+  border-top: 1px solid var(--line);
   background: var(--deep);
   color: var(--ondeep2);
   padding-block: var(--gap);

@@ -36,14 +36,14 @@
   --pad: clamp(18px,2.2vw,28px);
   --side: clamp(20px,4vw,40px);
   --section: clamp(40px,5vw,64px);
-  --r: 6px;
+  --r: 10px;
   --ctl: 46px;
   --bar: 0px;
   --t-s: 15px;
   --t-m: 17px;
   --t-l: 21px;
   --t-xl: clamp(26px,2.8vw,34px);
-  --t-xxl: clamp(30px,3.6vw,46px);
+  --t-xxl: clamp(30px,3.7vw,54px);
 }
 
 @media(min-width:900px) {

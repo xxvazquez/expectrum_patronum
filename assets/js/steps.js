@@ -1,11 +1,11 @@
 // Lists the next steps for the chosen age and diagnosis.
 (() => {
-  const age = byId("age");
-  const diagnosis = byId("diagnosis");
+  const finder = byId("steps-box");
   const list = byId("steps");
+  const chosen = (name) => finder.querySelector(`[name=${name}]:checked`).value;
 
   const render = () => {
-    const keys = country.plans[age.value][diagnosis.value];
+    const keys = country.plans[chosen("age")][chosen("diagnosis")];
     list.replaceChildren(
       ...keys.map((key) => {
         const { title, text, topic } = country.steps[key];
@@ -14,7 +14,6 @@
     );
   };
 
-  age.addEventListener("change", render);
-  diagnosis.addEventListener("change", render);
+  finder.addEventListener("change", render);
   render();
 })();
