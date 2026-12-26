@@ -60,9 +60,12 @@ li+li {
   margin-top: var(--s1);
 }
 
-/* Explanatory text fills the line on both sides. Titles, labels and directory entries stay left-aligned. */
-:is(.block,.note)>div :is(p,li),.lead {
-  text-align: justify;
+/* Explanatory text fills the line on both sides, except on phones, where short lines would leave wide gaps.
+   Titles, labels and directory entries stay left-aligned. */
+@media(min-width:40em) {
+  :is(.block,.note)>div :is(p,li),.lead {
+    text-align: justify;
+  }
 }
 
 li::marker {
