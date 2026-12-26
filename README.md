@@ -31,7 +31,7 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 - **Directory entries and next steps:** edit `poland/data.js`. Check each place on its own website, in an official register or in the Porozumienie Autyzm-Polska directory.
 - **Search:** it reads the page and the directory, so new sections and entries appear by themselves. A new section needs an `id` on its block and a link under its topic in the menu. Extra search words for a topic go in its `data-search`.
 - **Key facts:** the figures at the top of each topic and on the start page tiles repeat amounts and deadlines from the text, so change them together.
-- **Colours, spacing and type sizes:** edit `assets/css/tokens.css`. Orange-brown is kept for warnings and deadlines.
+- **Colours, spacing and type sizes:** edit `assets/css/tokens.css`. Warnings and deadlines use a deep green panel with a gold heading. Orange-brown is kept for the urgent help link.
 
 ## Known gaps
 

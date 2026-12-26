@@ -112,15 +112,25 @@
 .note {
   margin-inline: calc(-1*var(--pad));
   padding-inline: var(--pad);
-  background: var(--alert-bg);
+  background: var(--deep);
+  color: var(--ondeep);
 }
 
 .note:last-child {
   border-radius: 0 0 var(--r) var(--r);
 }
 
-.note h3 {
-  color: var(--alert);
+.note :is(h3,a) {
+  color: var(--accent);
+}
+
+.note .btn {
+  background: var(--accent);
+  color: var(--deep);
+}
+
+.note li::marker {
+  color: var(--accent);
 }
 
 .note .src {
