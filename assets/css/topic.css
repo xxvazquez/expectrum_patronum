@@ -127,12 +127,6 @@
   color: inherit;
 }
 
-:is(.block,.note):target>h3 {
-  text-decoration: underline;
-  text-decoration-thickness: 3px;
-  text-underline-offset: 6px;
-}
-
 .num {
   list-style: none;
   padding: 0;
@@ -222,7 +216,7 @@
   color: var(--soft);
 }
 
-.entry:target {
+.block:target,.entry:target {
   margin-inline: calc(-1*var(--pad));
   padding-inline: var(--pad);
   background: var(--tint);

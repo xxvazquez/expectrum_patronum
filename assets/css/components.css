@@ -29,12 +29,7 @@
   font-weight: 600;
   line-height: 1.2;
   text-align: center;
-  text-decoration: none;
   cursor: pointer;
-}
-
-.btn:hover {
-  text-decoration: underline;
 }
 
 .link {
@@ -43,9 +38,11 @@
   background: none;
   color: var(--act);
   font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
   cursor: pointer;
+}
+
+.link:hover {
+  text-decoration: underline;
 }
 
 .field {
@@ -191,10 +188,6 @@ legend {
   font-weight: 600;
   line-height: 1.35;
   color: var(--ink);
-}
-
-.hits a:not(:hover) {
-  text-decoration: none;
 }
 
 .hits span {

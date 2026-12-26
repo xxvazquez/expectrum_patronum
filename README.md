@@ -27,9 +27,9 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 
 ## Update the content
 
-- **Text, amounts and sources:** edit `poland/index.html`, and update the date under "About this page" and in the table above.
-- **Directory entries and next steps:** edit `poland/data.js`.
-- **Search:** it reads the page and the directory, so new sections and entries appear by themselves. A new section needs an `id` on its block and a link under its topic in the side menu. Extra search words for a topic go in its `data-search`.
+- **Text, amounts and sources:** edit `poland/index.html`, and update the date at the top of the About page and in the table above.
+- **Directory entries and next steps:** edit `poland/data.js`. Check each place on its own website, in an official register or in the Porozumienie Autyzm-Polska directory.
+- **Search:** it reads the page and the directory, so new sections and entries appear by themselves. A new section needs an `id` on its block and a link under its topic in the menu. Extra search words for a topic go in its `data-search`.
 - **Key facts:** the figures at the top of each topic and on the start page tiles repeat amounts and deadlines from the text, so change them together.
 - **Colours, spacing and type sizes:** edit `assets/css/tokens.css`. Orange-brown is kept for warnings and deadlines.
 
@@ -48,4 +48,4 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 | Logo symbol and icons, [Phosphor](https://phosphoricons.com/) | [MIT](licenses/phosphor-MIT.txt) |
 | Typeface, [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next) | [SIL Open Font License 1.1](licenses/atkinson-OFL.txt) |
 | Region map, simplified from [polska-geojson](https://github.com/ppatrzyk/polska-geojson) | [MIT](licenses/polska-geojson-MIT.txt) |
-| Photos from Unsplash, listed with links in the page footer | [Unsplash License](https://unsplash.com/license) |
+| Photos from Unsplash, listed with links on the About page | [Unsplash License](https://unsplash.com/license) |

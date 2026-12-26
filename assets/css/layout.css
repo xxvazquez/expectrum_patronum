@@ -40,7 +40,6 @@
   font-weight: 700;
   letter-spacing: -.02em;
   color: var(--ink);
-  text-decoration: none;
 }
 
 .brand img {
@@ -63,6 +62,11 @@
   color: var(--alert);
 }
 
+/* Keeps the opened menu in view instead of the content below it. */
+.page {
+  overflow-anchor: none;
+}
+
 #links {
   margin: var(--gap) var(--side) 0;
   padding: 10px;
@@ -83,7 +87,7 @@
   margin: 0;
 }
 
-#links a {
+#links :is(a,summary) {
   display: flex;
   align-items: center;
   gap: 12px;
@@ -92,14 +96,14 @@
   font-weight: 600;
   line-height: 1.25;
   color: var(--ink);
-  text-decoration: none;
 }
 
-#links a:hover {
+#links :is(a,summary):hover {
+  text-decoration: none;
   background: var(--bg);
 }
 
-#links a[aria-current] {
+#links a[aria-current],#links details:has([aria-current])>summary {
   background: var(--tint);
   color: var(--act);
 }
@@ -114,15 +118,31 @@
   padding: 4px 0 8px 38px;
 }
 
+#links summary {
+  list-style: none;
+  cursor: pointer;
+}
+
+#links summary::-webkit-details-marker {
+  display: none;
+}
+
+#links .caret {
+  flex: none;
+  margin-left: auto;
+  font-size: 16px;
+  transition: transform .2s;
+}
+
+#links [open]>summary .caret {
+  transform: rotate(180deg);
+}
+
 #links ul ul a {
   padding: 6px 12px;
   font-size: var(--t-s);
   font-weight: 400;
   color: var(--soft);
-}
-
-.js #links a:not([aria-current])+ul {
-  display: none;
 }
 
 .js .view,.js.topic #start {
@@ -147,10 +167,6 @@ footer h2 {
   color: var(--ondeep);
 }
 
-footer h2:not(:first-child) {
-  margin-top: var(--section);
-}
-
 footer a {
   color: var(--accent);
 }
@@ -159,21 +175,17 @@ footer #urgent+p {
   font-size: var(--t-m);
 }
 
-.about {
-  display: grid;
-  gap: 16px 40px;
+.end {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid color-mix(in oklab,var(--ondeep) 35%,var(--deep));
 }
 
-@media(min-width:600px) {
-  .about {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-@media(min-width:1120px) {
-  .about {
-    grid-template-columns: repeat(4,1fr);
-  }
+.end span {
+  flex-grow: 1;
 }
 
 @media(min-width:900px) {

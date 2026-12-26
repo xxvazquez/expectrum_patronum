@@ -3,8 +3,8 @@
   const menu = byId("menu");
   const links = byId("links");
   const main = byId("main");
-  const topicLinks = [...links.querySelectorAll(":scope > ul > li > a")];
   const views = [...document.querySelectorAll(".view")];
+  const topicLinks = views.map((view) => links.querySelector(`a[href="#${view.id}"]`));
   const homeTitle = document.title;
   const positions = new Map();
   let followedLink = true;
@@ -22,6 +22,8 @@
     topicLinks.forEach((link) => {
       if (current && link.hash === `#${current.id}`) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
+      const dropdown = link.closest("details");
+      if (dropdown) dropdown.open = link.hasAttribute("aria-current");
     });
   };
 

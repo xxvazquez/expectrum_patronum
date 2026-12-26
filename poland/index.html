@@ -32,6 +32,8 @@
     <symbol id="icon-activities" viewBox="0 0 256 256" fill="currentColor"><path d="M248,160a40,40,0,1,1-40-40A40,40,0,0,1,248,160ZM48,120a40,40,0,1,0,40,40A40,40,0,0,0,48,120Z" opacity="0.2"/><path d="M208,112a47.81,47.81,0,0,0-16.93,3.09L165.93,72H192a8,8,0,0,1,8,8,8,8,0,0,0,16,0,24,24,0,0,0-24-24H152a8,8,0,0,0-6.91,12l11.65,20H99.26L82.91,60A8,8,0,0,0,76,56H48a8,8,0,0,0,0,16H71.41L85.12,95.51,69.41,117.06a48.13,48.13,0,1,0,12.92,9.44l11.59-15.9L125.09,164A8,8,0,1,0,138.91,156l-30.32-52h57.48l11.19,19.17A48,48,0,1,0,208,112ZM80,160a32,32,0,1,1-20.21-29.74l-18.25,25a8,8,0,1,0,12.92,9.42l18.25-25A31.88,31.88,0,0,1,80,160Zm128,32a32,32,0,0,1-22.51-54.72L201.09,164A8,8,0,1,0,214.91,156L199.3,129.21A32,32,0,1,1,208,192Z"/></symbol>
     <symbol id="icon-places" viewBox="0 0 256 256" fill="currentColor"><path d="M128,24a80,80,0,0,0-80,80c0,72,80,128,80,128s80-56,80-128A80,80,0,0,0,128,24Zm0,112a32,32,0,1,1,32-32A32,32,0,0,1,128,136Z" opacity="0.2"/><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></symbol>
     <symbol id="icon-research" viewBox="0 0 256 256" fill="currentColor"><path d="M48,72h64V184H48ZM190.64,38.39a8,8,0,0,0-9.5-6.21l-46.81,10a8.07,8.07,0,0,0-6.15,9.57L139.79,107l62.46-13.42Z" opacity="0.2"/><path d="M231.65,194.55,198.46,36.75a16,16,0,0,0-19-12.39L132.65,34.42a16.08,16.08,0,0,0-12.3,19l33.19,157.8A16,16,0,0,0,169.16,224a16.25,16.25,0,0,0,3.38-.36l46.81-10.06A16.09,16.09,0,0,0,231.65,194.55ZM136,50.15c0-.06,0-.09,0-.09l46.8-10,3.33,15.87L139.33,66Zm6.62,31.47,46.82-10.05,3.34,15.9L146,97.53Zm6.64,31.57,46.82-10.06,13.3,63.24-46.82,10.06ZM216,197.94l-46.8,10-3.33-15.87L212.67,182,216,197.85C216,197.91,216,197.94,216,197.94ZM104,32H56A16,16,0,0,0,40,48V208a16,16,0,0,0,16,16h48a16,16,0,0,0,16-16V48A16,16,0,0,0,104,32ZM56,48h48V64H56Zm0,32h48v96H56Zm48,128H56V192h48v16Z"/></symbol>
+    <symbol id="icon-about" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z" opacity="0.2"/><path d="M144,176a8,8,0,0,1-8,8,16,16,0,0,1-16-16V128a8,8,0,0,1,0-16,16,16,0,0,1,16,16v40A8,8,0,0,1,144,176Zm88-48A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128ZM124,96a12,12,0,1,0-12-12A12,12,0,0,0,124,96Z"/></symbol>
+    <symbol id="icon-open" viewBox="0 0 256 256" fill="currentColor"><path d="M216.49,104.49l-80,80a12,12,0,0,1-17,0l-80-80a12,12,0,0,1,17-17L128,159l71.51-71.52a12,12,0,0,1,17,17Z"/></symbol>
     <symbol id="icon-search" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,215.51,185,168a92.12,92.12,0,1,0-17,17l47.53,47.54a12,12,0,0,0,17-17ZM44,112a68,68,0,1,1,68,68A68.07,68.07,0,0,1,44,112Z"/></symbol>
   </svg>
   <header class="top">
@@ -52,75 +54,123 @@
   <div class="page">
     <nav id="links" aria-label="Topics">
       <ul>
-        <li><a href="#assessment"><svg class="ico" aria-hidden="true"><use href="#icon-assessment"></use></svg>Assessment</a>
-          <ul>
-            <li><a href="#assessment-for-a-child">For a child</a></li>
-            <li><a href="#assessment-for-a-teenager-or-adult">For a teenager or adult</a></li>
-          </ul>
+        <li>
+          <details name="topics">
+            <summary><svg class="ico" aria-hidden="true"><use href="#icon-assessment"></use></svg>Assessment<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
+            <ul>
+              <li><a href="#assessment">Whole page</a></li>
+              <li><a href="#assessment-for-a-child">For a child</a></li>
+              <li><a href="#assessment-for-a-teenager-or-adult">For a teenager or adult</a></li>
+            </ul>
+          </details>
         </li>
-        <li><a href="#school"><svg class="ico" aria-hidden="true"><use href="#icon-school"></use></svg>School</a>
-          <ul>
-            <li><a href="#school-before-school-early-support">Before school: early support</a></li>
-            <li><a href="#school-preschool-and-school-special-education">Preschool and school: special education ruling</a></li>
-            <li><a href="#school-what-to-take">What to take</a></li>
-            <li><a href="#school-where-and-how-long">Where and how long</a></li>
-            <li><a href="#school-in-the-classroom">In the classroom</a></li>
-            <li><a href="#school-types-of-preschool-and-school">Types of preschool and school</a></li>
-            <li><a href="#school-if-you-disagree-with-the">If you disagree with the ruling</a></li>
-          </ul>
+        <li>
+          <details name="topics">
+            <summary><svg class="ico" aria-hidden="true"><use href="#icon-school"></use></svg>School<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
+            <ul>
+              <li><a href="#school">Whole page</a></li>
+              <li><a href="#school-before-school-early-support">Before school: early support</a></li>
+              <li><a href="#school-preschool-and-school-special-education">Preschool and school: special education ruling</a></li>
+              <li><a href="#school-what-to-take">What to take</a></li>
+              <li><a href="#school-where-and-how-long">Where and how long</a></li>
+              <li><a href="#school-in-the-classroom">In the classroom</a></li>
+              <li><a href="#school-types-of-preschool-and-school">Types of preschool and school</a></li>
+              <li><a href="#school-if-you-disagree-with-the">If you disagree with the ruling</a></li>
+            </ul>
+          </details>
         </li>
-        <li><a href="#disability"><svg class="ico" aria-hidden="true"><use href="#icon-disability"></use></svg>Disability ruling</a>
-          <ul>
-            <li><a href="#disability-under-16">Under 16</a></li>
-            <li><a href="#disability-from-16">From 16</a></li>
-            <li><a href="#disability-how-to-apply">How to apply</a></li>
-            <li><a href="#disability-the-decision">The decision</a></li>
-            <li><a href="#disability-if-you-disagree-with-the">If you disagree with the ruling</a></li>
-          </ul>
+        <li>
+          <details name="topics">
+            <summary><svg class="ico" aria-hidden="true"><use href="#icon-disability"></use></svg>Disability ruling<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
+            <ul>
+              <li><a href="#disability">Whole page</a></li>
+              <li><a href="#disability-under-16">Under 16</a></li>
+              <li><a href="#disability-from-16">From 16</a></li>
+              <li><a href="#disability-how-to-apply">How to apply</a></li>
+              <li><a href="#disability-the-decision">The decision</a></li>
+              <li><a href="#disability-if-you-disagree-with-the">If you disagree with the ruling</a></li>
+            </ul>
+          </details>
         </li>
-        <li><a href="#money"><svg class="ico" aria-hidden="true"><use href="#icon-money"></use></svg>Money</a>
-          <ul>
-            <li><a href="#money-carer-benefit">Carer benefit: for a child under 18</a></li>
-            <li><a href="#money-care-allowance">Care allowance: for a disabled child or some adults</a></li>
-            <li><a href="#money-support-benefit">Support benefit: for a disabled adult, from 18</a></li>
-            <li><a href="#money-personal-assistance-not-open-yet">Personal assistance: not open yet</a></li>
-            <li><a href="#money-ask-before-you-apply-for">Ask before you apply for more than one</a></li>
-          </ul>
+        <li>
+          <details name="topics">
+            <summary><svg class="ico" aria-hidden="true"><use href="#icon-money"></use></svg>Money<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
+            <ul>
+              <li><a href="#money">Whole page</a></li>
+              <li><a href="#money-carer-benefit">Carer benefit: for a child under 18</a></li>
+              <li><a href="#money-care-allowance">Care allowance: for a disabled child or some adults</a></li>
+              <li><a href="#money-support-benefit">Support benefit: for a disabled adult, from 18</a></li>
+              <li><a href="#money-personal-assistance-not-open-yet">Personal assistance: not open yet</a></li>
+              <li><a href="#money-ask-before-you-apply-for">Ask before you apply for more than one</a></li>
+            </ul>
+          </details>
         </li>
-        <li><a href="#therapists"><svg class="ico" aria-hidden="true"><use href="#icon-therapists"></use></svg>Therapists</a>
-          <ul>
-            <li><a href="#therapists-psychiatrist-or-other-doctor">Psychiatrist or other doctor</a></li>
-            <li><a href="#therapists-psychologist">Psychologist</a></li>
-            <li><a href="#therapists-cognitive-behavioural-therapist">Cognitive behavioural therapist</a></li>
-            <li><a href="#therapists-other-psychotherapists">Other psychotherapists</a></li>
-            <li><a href="#therapists-questions-to-ask">Questions to ask</a></li>
-          </ul>
+        <li>
+          <details name="topics">
+            <summary><svg class="ico" aria-hidden="true"><use href="#icon-therapists"></use></svg>Therapists<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
+            <ul>
+              <li><a href="#therapists">Whole page</a></li>
+              <li><a href="#therapists-psychiatrist-or-other-doctor">Psychiatrist or other doctor</a></li>
+              <li><a href="#therapists-psychologist">Psychologist</a></li>
+              <li><a href="#therapists-cognitive-behavioural-therapist">Cognitive behavioural therapist</a></li>
+              <li><a href="#therapists-other-psychotherapists">Other psychotherapists</a></li>
+              <li><a href="#therapists-questions-to-ask">Questions to ask</a></li>
+            </ul>
+          </details>
         </li>
-        <li><a href="#dogs"><svg class="ico" aria-hidden="true"><use href="#icon-dogs"></use></svg>Dogs</a>
-          <ul>
-            <li><a href="#dogs-what-studies-show">What studies show</a></li>
-            <li><a href="#dogs-certified-assistance-dogs">Certified assistance dogs</a></li>
-            <li><a href="#dogs-autism-is-not-a-separate">Autism is not a separate category</a></li>
-          </ul>
+        <li>
+          <details name="topics">
+            <summary><svg class="ico" aria-hidden="true"><use href="#icon-dogs"></use></svg>Dogs<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
+            <ul>
+              <li><a href="#dogs">Whole page</a></li>
+              <li><a href="#dogs-what-studies-show">What studies show</a></li>
+              <li><a href="#dogs-certified-assistance-dogs">Certified assistance dogs</a></li>
+              <li><a href="#dogs-autism-is-not-a-separate">Autism is not a separate category</a></li>
+            </ul>
+          </details>
         </li>
-        <li><a href="#activities"><svg class="ico" aria-hidden="true"><use href="#icon-activities"></use></svg>Activities</a>
-          <ul>
-            <li><a href="#activities-quiet-hours-in-shops">Quiet hours in shops</a></li>
-            <li><a href="#activities-sport">Sport</a></li>
-            <li><a href="#activities-rehabilitation-holidays">Rehabilitation holidays</a></li>
-            <li><a href="#activities-holiday-and-respite-stays">Holiday and respite stays</a></li>
-          </ul>
+        <li>
+          <details name="topics">
+            <summary><svg class="ico" aria-hidden="true"><use href="#icon-activities"></use></svg>Activities<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
+            <ul>
+              <li><a href="#activities">Whole page</a></li>
+              <li><a href="#activities-quiet-hours-in-shops">Quiet hours in shops</a></li>
+              <li><a href="#activities-sport">Sport</a></li>
+              <li><a href="#activities-rehabilitation-holidays">Rehabilitation holidays</a></li>
+              <li><a href="#activities-holiday-and-respite-stays">Holiday and respite stays</a></li>
+            </ul>
+          </details>
         </li>
-        <li><a href="#places"><svg class="ico" aria-hidden="true"><use href="#icon-places"></use></svg>Places</a>
+        <li>
+          <a href="#places"><svg class="ico" aria-hidden="true"><use href="#icon-places"></use></svg>Places</a>
         </li>
-        <li><a href="#research"><svg class="ico" aria-hidden="true"><use href="#icon-research"></use></svg>Research</a>
-          <ul>
-            <li><a href="#research-what-is-autism">What is autism?</a></li>
-            <li><a href="#research-how-common-is-it">How common is it?</a></li>
-            <li><a href="#research-what-causes-it">What causes it?</a></li>
-            <li><a href="#research-do-vaccines-cause-it">Do vaccines cause it?</a></li>
-            <li><a href="#research-which-early-support-works">Which early support works?</a></li>
-          </ul>
+        <li>
+          <details name="topics">
+            <summary><svg class="ico" aria-hidden="true"><use href="#icon-research"></use></svg>Research<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
+            <ul>
+              <li><a href="#research">Whole page</a></li>
+              <li><a href="#research-what-is-autism">What is autism?</a></li>
+              <li><a href="#research-how-common-is-it">How common is it?</a></li>
+              <li><a href="#research-what-causes-it">What causes it?</a></li>
+              <li><a href="#research-do-vaccines-cause-it">Do vaccines cause it?</a></li>
+              <li><a href="#research-which-early-support-works">Which early support works?</a></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details name="topics">
+            <summary><svg class="ico" aria-hidden="true"><use href="#icon-about"></use></svg>About<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
+            <ul>
+              <li><a href="#about">Whole page</a></li>
+              <li><a href="#about-who">Who it is for</a></li>
+              <li><a href="#about-sources">Where the facts come from</a></li>
+              <li><a href="#about-places">How places are chosen</a></li>
+              <li><a href="#about-advice">Before you act</a></li>
+              <li><a href="#about-privacy">Your privacy</a></li>
+              <li><a href="#about-reuse">Reuse and credits</a></li>
+              <li><a href="#about-missing">What is still missing</a></li>
+            </ul>
+          </details>
         </li>
       </ul>
     </nav>
@@ -682,7 +732,7 @@
           </div>
           <div class="map" data-map></div>
         </div>
-        <p class="lead">Every entry was checked against the organization's own website or an official register. The list is not complete, and a listing is not a recommendation.</p>
+        <p class="lead">The list is not complete, and a listing is not a recommendation. See <a href="#about-places">how places are chosen</a>.</p>
         <div class="sheet needs-js">
           <div class="tools">
             <label class="field" for="f-type">Type<select id="f-type"></select></label>
@@ -762,6 +812,87 @@
         </div>
         <nav class="pn" aria-label="Previous and next topic">
           <a href="#places"><span>Previous</span>Places</a>
+          <a class="nx" href="#about"><span>Next</span>About</a>
+        </nav>
+      </section>
+      <section id="about" class="view" data-search="contact licence sources method credits cookies photos">
+        <div class="head">
+          <div class="title">
+            <svg class="ico" aria-hidden="true"><use href="#icon-about"></use></svg>
+            <h2 tabindex="-1">About expectrumnum</h2>
+            <p>Who it is for, where the facts come from and what is still missing</p>
+          </div>
+          <ul class="facts">
+            <li><b>Sources linked</b> next to the facts they support</li>
+            <li><b>Independent</b> of every organization named here</li>
+            <li><b>26 December 2026</b> is when it was last checked</li>
+          </ul>
+        </div>
+        <div class="sheet">
+          <div class="block" id="about-who">
+            <h3>Who it is for</h3>
+            <div>
+              <p>Parents, autistic people and anyone who supports them in Poland. It brings rules, benefits, services and research into one place, in plain English, with the Polish terms you will meet.</p>
+              <p>The site is independent. It is not run by, or connected to, any organization named here.</p>
+            </div>
+          </div>
+          <div class="block" id="about-sources">
+            <h3>Where the facts come from</h3>
+            <div>
+              <ul>
+                <li><b>Rights and benefits:</b> Polish law, government pages and the National Health Fund.</li>
+                <li><b>Research:</b> the World Health Organization and peer-reviewed studies listed in PubMed, read mainly as abstracts.</li>
+                <li><b>Sources stay visible:</b> they are linked next to the facts they support, so you can check them yourself.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="block" id="about-places">
+            <h3>How places are chosen</h3>
+            <div>
+              <p>Each entry was checked on the organization's own website, in an official register, or in the directory of the national network Porozumienie Autyzm-Polska.</p>
+              <p>The list is not complete, and a listing is not a recommendation. Phone first to confirm fees, waiting times and who can apply.</p>
+              <p><a class="btn" href="#places">Browse the places</a></p>
+            </div>
+          </div>
+          <div class="block" id="about-advice">
+            <h3>Before you act</h3>
+            <div>
+              <p>This is general information, not medical or legal advice. Rules and amounts change, so confirm them with the office or clinic.</p>
+              <p>In an emergency, see <a href="#urgent">urgent help</a>.</p>
+            </div>
+          </div>
+          <div class="block" id="about-privacy">
+            <h3>Your privacy</h3>
+            <div>
+              <p>The site has no accounts, cookies, adverts or visitor tracking. What you search for and choose stays in your browser.</p>
+            </div>
+          </div>
+          <div class="block" id="about-reuse">
+            <h3>Reuse and credits</h3>
+            <div>
+              <ul>
+                <li><b>Text and directory:</b> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. You may share, translate and adapt them with credit to expectrumnum.</li>
+                <li><b>Photos:</b> <a href="https://unsplash.com/photos/person-holding-child-walking-on-pathway-Cc1RmGnf20E">Krzysztof Kowalik</a>, <a href="https://unsplash.com/photos/person-playing-wooden-stackables-F3JJWKDSrno">Rashid Sadykov</a>, <a href="https://unsplash.com/photos/man-beside-dog-walking-in-pathway-surrounded-by-trees-Z-M1sKVktGM">Julia Vivcharyk</a> and <a href="https://unsplash.com/photos/person-walking-on-a-path-through-green-foliage-At27um37jSo">Erik Cid</a> on Unsplash.</li>
+                <li><b>Logo symbol and icons:</b> <a href="https://phosphoricons.com/">Phosphor</a> (MIT).</li>
+                <li><b>Typeface:</b> Atkinson Hyperlegible Next (SIL Open Font License).</li>
+                <li><b>Map:</b> <a href="https://github.com/ppatrzyk/polska-geojson">polska-geojson</a> (MIT), from the state register of borders.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="note" id="about-missing">
+            <h3>What is still missing</h3>
+            <div>
+              <ul>
+                <li>No Polish lawyer, clinician or autistic person has reviewed the site yet.</li>
+                <li>We found no official assessment route for adults, and no official source on which benefits can be combined.</li>
+                <li>The care allowance amount comes from an official page last updated in January 2024.</li>
+                <li>The site is only in English.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <nav class="pn" aria-label="Previous and next topic">
+          <a href="#research"><span>Previous</span>Research</a>
           <a class="nx" href="#start"><span>Back to</span>All topics</a>
         </nav>
       </section>
@@ -771,13 +902,7 @@
     <div class="in">
       <h2 id="urgent">Urgent help</h2>
       <p><b>In immediate danger, call <a href="tel:112">112</a>.</b> Support lines open day and night: <a href="tel:800702222">800 70 2222</a>, and <a href="tel:116111">116 111</a> for children and teenagers. Support lines as listed by <a href="https://jim.org/kontakt/">Fundacja JiM</a>.</p>
-      <h2>About this page</h2>
-      <div class="about">
-        <p>Last checked on 26 December 2026. This page gives general information, not medical or legal advice. Rules and amounts change, so confirm them with the office or clinic before you act.</p>
-        <p>Benefits and rights come from Polish law and government pages. Research comes from the World Health Organization and peer-reviewed studies, read mainly as abstracts. The page is independent and not connected to any organization named here.</p>
-        <p>It has not yet been reviewed by a Polish lawyer, a clinician or autistic people. It doesn't collect any personal data.</p>
-        <p>Text: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Photos: <a href="https://unsplash.com/photos/person-holding-child-walking-on-pathway-Cc1RmGnf20E">Krzysztof Kowalik</a>, <a href="https://unsplash.com/photos/person-playing-wooden-stackables-F3JJWKDSrno">Rashid Sadykov</a>, <a href="https://unsplash.com/photos/man-beside-dog-walking-in-pathway-surrounded-by-trees-Z-M1sKVktGM">Julia Vivcharyk</a> and <a href="https://unsplash.com/photos/person-walking-on-a-path-through-green-foliage-At27um37jSo">Erik Cid</a> on Unsplash. Logo symbol and icons: <a href="https://phosphoricons.com/">Phosphor</a> (MIT). Typeface: Atkinson Hyperlegible Next (SIL Open Font License). Map: <a href="https://github.com/ppatrzyk/polska-geojson">polska-geojson</a> (MIT), from the state register of borders.</p>
-      </div>
+      <p class="end"><span>General information, not medical or legal advice.</span> <a href="#about">About this site</a> <a href="#about-reuse">Reuse and credits</a></p>
     </div>
   </footer>
   <script src="data.js"></script>

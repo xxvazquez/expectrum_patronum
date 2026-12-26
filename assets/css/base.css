@@ -52,8 +52,22 @@ li::marker {
 
 a {
   color: var(--act);
+  text-decoration: none;
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-line: underline;
+}
+
+/* Links inside running text keep a light underline, so colour is not the only cue. */
+:is(p,.block li,.note li)>a:not(.btn) {
+  text-decoration-line: underline;
+}
+
+:is(p,.block li,.note li)>a:not(:hover) {
+  text-decoration-color: color-mix(in oklab,currentcolor 40%,transparent);
 }
 
 button,select,input {
