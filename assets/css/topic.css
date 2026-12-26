@@ -1,0 +1,263 @@
+/* Topic screens: header with key facts, question rows, notes and the directory */
+
+.view {
+  padding: var(--gap) var(--side) 0;
+}
+
+.view>*+* {
+  margin-top: var(--gap);
+}
+
+.head {
+  padding: var(--pad);
+  border-radius: var(--r);
+  background: var(--deep);
+  color: var(--ondeep);
+}
+
+.title .ico {
+  font-size: 46px;
+  color: var(--accent);
+}
+
+.title h2 {
+  margin-top: 10px;
+  font-size: var(--t-xxl);
+}
+
+.title p {
+  margin-top: 8px;
+  font-size: 20px;
+  line-height: 1.35;
+  color: var(--ondeep2);
+}
+
+.facts {
+  display: grid;
+  gap: 0 32px;
+  list-style: none;
+  margin-top: 26px;
+  padding: 0;
+}
+
+.facts li {
+  margin: 0;
+  padding-block: 14px;
+  border-top: 1px solid color-mix(in oklab,var(--ondeep) 35%,var(--deep));
+  line-height: 1.35;
+  color: var(--ondeep2);
+}
+
+.facts b {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 26px;
+  line-height: 1.15;
+  letter-spacing: -.015em;
+  color: var(--accent);
+}
+
+.head .map {
+  --map: color-mix(in oklab,var(--ondeep) 14%,var(--deep));
+  --map-has: color-mix(in oklab,var(--ondeep) 60%,var(--deep));
+  --map-line: var(--deep);
+  max-width: 400px;
+  margin: 24px auto 0;
+}
+
+.stat {
+  display: grid;
+  gap: 24px 40px;
+  align-items: center;
+  margin-top: 28px;
+}
+
+.stat p {
+  font-size: 20px;
+  line-height: 1.35;
+  color: var(--ondeep2);
+}
+
+.stat b {
+  display: block;
+  font-size: var(--t-xl);
+  line-height: 1.15;
+  color: var(--ondeep);
+}
+
+.lead {
+  padding-inline: var(--pad);
+  font-size: clamp(19px,1.7vw,21px);
+  line-height: 1.45;
+}
+
+.block,.note {
+  display: grid;
+  gap: 10px 32px;
+  padding-block: 28px;
+}
+
+.block+.block,.sheet>.src {
+  border-top: 1px solid var(--line);
+}
+
+:is(.block,.note)>div>*+* {
+  margin-top: 12px;
+}
+
+.block>h3 {
+  color: var(--act);
+}
+
+.note {
+  margin-inline: calc(-1*var(--pad));
+  padding-inline: var(--pad);
+  background: var(--alert-bg);
+}
+
+.note:last-child {
+  border-radius: 0 0 var(--r) var(--r);
+}
+
+.note h3 {
+  color: var(--alert);
+}
+
+.note .src {
+  color: inherit;
+}
+
+:is(.block,.note):target>h3 {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+.num {
+  list-style: none;
+  padding: 0;
+  counter-reset: n;
+}
+
+.num>li {
+  counter-increment: n;
+  position: relative;
+  padding-left: 36px;
+}
+
+.num>li+li {
+  margin-top: 12px;
+}
+
+.num>li::before {
+  content: counter(n);
+  position: absolute;
+  left: 0;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--act);
+}
+
+.pn {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px var(--pad);
+}
+
+.pn a {
+  font-size: var(--t-l);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--act);
+}
+
+.pn span {
+  display: block;
+  font-size: var(--t-s);
+  font-weight: 400;
+  color: var(--soft);
+}
+
+.pn .nx {
+  text-align: right;
+}
+
+.tools {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%,190px),1fr));
+  gap: 14px 16px;
+  padding-top: var(--pad);
+}
+
+.found {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-block: 16px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.entry {
+  display: grid;
+  gap: 2px 32px;
+  margin: 0;
+  padding-block: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.entry h3 {
+  font-size: 20px;
+}
+
+.entry span {
+  display: block;
+  font-size: var(--t-s);
+  color: var(--soft);
+}
+
+.entry:target {
+  margin-inline: calc(-1*var(--pad));
+  padding-inline: var(--pad);
+  background: var(--tint);
+}
+
+@media(min-width:600px) {
+  .facts {
+    grid-template-columns: repeat(3,1fr);
+  }
+  .stat {
+    grid-template-columns: 1.3fr 1fr;
+  }
+  .entry {
+    grid-template-columns: 1fr 220px;
+  }
+}
+
+@media(min-width:900px) {
+  .view {
+    padding: 0;
+  }
+}
+
+@media(min-width:1120px) {
+  .head.split {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    align-items: center;
+    gap: 32px;
+  }
+  .head .map {
+    width: 100%;
+    margin: 0;
+  }
+  .block,.note {
+    grid-template-columns: 230px minmax(0,1fr);
+  }
+}

@@ -7,14 +7,14 @@
 }
 
 html {
-  scroll-padding-top: calc(var(--bar) + 16px);
+  scroll-padding-top: calc(var(--bar) + 20px);
   -webkit-text-size-adjust: 100%;
 }
 
 body {
   background: var(--bg);
   color: var(--ink);
-  font: var(--t-m)/1.55 Figtree,system-ui,sans-serif;
+  font: var(--t-m)/1.5 Atkinson,system-ui,sans-serif;
   overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
@@ -22,7 +22,8 @@ body {
 h1,h2,h3 {
   font-weight: 700;
   line-height: 1.15;
-  letter-spacing: -.02em;
+  letter-spacing: -.015em;
+  text-wrap: balance;
 }
 
 h1 {
@@ -94,7 +95,7 @@ html:not(.js) .needs-js {
 :focus-visible {
   outline: 3px solid var(--act);
   outline-offset: 3px;
-  border-radius: var(--r);
+  border-radius: var(--r2);
 }
 
 @media(prefers-reduced-motion:reduce) {

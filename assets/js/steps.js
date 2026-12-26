@@ -1,6 +1,6 @@
 // Lists the next steps for the chosen age and diagnosis.
 (() => {
-  const finder = byId("steps-box");
+  const finder = byId("finder");
   const list = byId("steps");
   const chosen = (name) => finder.querySelector(`[name=${name}]:checked`).value;
 

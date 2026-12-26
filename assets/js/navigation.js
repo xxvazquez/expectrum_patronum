@@ -3,7 +3,7 @@
   const menu = byId("menu");
   const links = byId("links");
   const main = byId("main");
-  const topicLinks = [...links.querySelectorAll("a")];
+  const topicLinks = [...links.querySelectorAll(":scope > ul > li > a")];
   const views = [...document.querySelectorAll(".view")];
   const homeTitle = document.title;
   const positions = new Map();
@@ -12,7 +12,7 @@
   const setMenu = (open) => {
     links.classList.toggle("open", open);
     menu.setAttribute("aria-expanded", open);
-    menu.textContent = open ? "Close" : "Menu";
+    menu.textContent = open ? "Close" : "Topics";
   };
 
   const showView = (current) => {

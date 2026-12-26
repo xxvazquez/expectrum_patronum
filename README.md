@@ -19,8 +19,9 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 | `index.html` | Sends visitors to the Poland page |
 | `poland/index.html` | Text and structure of the Poland page |
 | `poland/data.js` | Step finder answers and directory entries for Poland |
-| `assets/css/` | Shared styles: `tokens`, `base`, `layout`, `components`, `home` |
-| `assets/js/` | Shared scripts: search, navigation, step finder, directory filters, dot chart |
+| `poland/map.js` | Outlines of the 16 regions for the map |
+| `assets/css/` | Shared styles: `tokens`, `base`, `layout`, `components`, `home`, `topic` |
+| `assets/js/` | Shared scripts: search, navigation, step finder, directory filters and map, dot chart |
 | `assets/fonts/`, `assets/img/` | Typeface, logo and photos |
 | `licenses/` | Licences of third-party assets |
 
@@ -28,7 +29,8 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 
 - **Text, amounts and sources:** edit `poland/index.html`, and update the date under "About this page" and in the table above.
 - **Directory entries and next steps:** edit `poland/data.js`.
-- **Search:** it reads the page and the directory, so new sections and entries appear by themselves. A new section needs an `id` on its block and a link under "On this page". Extra search words for a topic go in its `data-search`.
+- **Search:** it reads the page and the directory, so new sections and entries appear by themselves. A new section needs an `id` on its block and a link under its topic in the side menu. Extra search words for a topic go in its `data-search`.
+- **Key facts:** the figures at the top of each topic and on the start page tiles repeat amounts and deadlines from the text, so change them together.
 - **Colours, spacing and type sizes:** edit `assets/css/tokens.css`. Orange-brown is kept for warnings and deadlines.
 
 ## Known gaps
@@ -44,5 +46,6 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 | Code | [MIT](LICENSE) |
 | Text and directory | [CC BY 4.0](LICENSE-CONTENT.txt): reuse and translate it with credit to expectrumnum |
 | Logo symbol and icons, [Phosphor](https://phosphoricons.com/) | [MIT](licenses/phosphor-MIT.txt) |
-| Typeface, [Figtree](https://github.com/erikdkennedy/figtree) | [SIL Open Font License 1.1](licenses/figtree-OFL.txt) |
+| Typeface, [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next) | [SIL Open Font License 1.1](licenses/atkinson-OFL.txt) |
+| Region map, simplified from [polska-geojson](https://github.com/ppatrzyk/polska-geojson) | [MIT](licenses/polska-geojson-MIT.txt) |
 | Photos from Unsplash, listed with links in the page footer | [Unsplash License](https://unsplash.com/license) |

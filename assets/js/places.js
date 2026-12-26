@@ -1,4 +1,4 @@
-// Filters the directory by type, region and text.
+// Filters the directory by type, region, map and text.
 (() => {
   const type = byId("f-type");
   const region = byId("f-reg");
@@ -23,26 +23,56 @@
         plain(`${place.name} ${place.town}`).includes(words),
     );
     count.textContent = summary(matches.length);
+    document.querySelectorAll(".map .has").forEach((shape) => {
+      shape.classList.toggle("on", shape.dataset.region === region.value);
+    });
     list.replaceChildren(
       ...matches.map((place) => {
-        const entry = create(
-          "li",
-          "block entry",
+        const about = create(
+          "div",
+          "",
           create("h3", "", createLink(place.url, place.name)),
-          create("span", "", `${place.town}, ${place.region} · ${place.type}`),
           create("p", "", place.info),
         );
+        const where = create("div", "", place.town, create("span", "", place.region), create("span", "", place.type));
+        const entry = create("li", "entry", about, where);
         entry.id = placeId(place);
         return entry;
       }),
     );
   };
 
-  const setType = (value) => {
-    type.value = value;
-    region.value = "";
+  const setFilters = (newType, newRegion) => {
+    type.value = newType;
+    region.value = newRegion;
     query.value = "";
     render();
+  };
+
+  // The region menu offers the same choice to keyboard and screen reader users.
+  const drawMap = (holder) => {
+    const make = (tag, attributes) => {
+      const element = document.createElementNS("http://www.w3.org/2000/svg", tag);
+      Object.entries(attributes).forEach(([name, value]) => element.setAttribute(name, value));
+      return element;
+    };
+    const svg = make("svg", { viewBox: countryMap.viewBox, "aria-hidden": "true" });
+    countryMap.regions.forEach(({ name, path }) => {
+      const total = country.places.filter((place) => place.region === name).length;
+      const shape = make("path", { d: path, "data-region": name, class: total ? "has" : "" });
+      const title = make("title", {});
+      title.textContent = total ? `${name}: ${total}` : `${name}: none listed yet`;
+      shape.append(title);
+      svg.append(shape);
+    });
+    svg.addEventListener("click", (event) => {
+      const shape = event.target.closest(".has");
+      if (!shape) return;
+      const isChosen = shape.dataset.region === region.value && location.hash === "#places";
+      setFilters("", isChosen ? "" : shape.dataset.region);
+      if (!holder.closest("#places")) location.hash = "#places";
+    });
+    holder.append(svg);
   };
 
   const regions = [...new Set(country.places.map((place) => place.region))];
@@ -52,10 +82,11 @@
   type.addEventListener("change", render);
   region.addEventListener("change", render);
   query.addEventListener("input", render);
-  byId("reset").addEventListener("click", () => setType(""));
+  byId("reset").addEventListener("click", () => setFilters("", ""));
   document.addEventListener("click", (event) => {
     const link = event.target.closest("[data-place-type]");
-    if (link) setType(link.dataset.placeType);
+    if (link) setFilters(link.dataset.placeType, "");
   });
+  document.querySelectorAll("[data-map]").forEach(drawMap);
   render();
 })();
