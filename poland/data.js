@@ -66,6 +66,9 @@ window.country = {
 
   placeTypes: ["Assessment and therapy", "Preschool or school", "Adult support", "Advice and helplines", "Assistance dogs"],
 
+  // Leave "ages" out when the source doesn't state them.
+  ages: ["Children", "Adults"],
+
   // "maps" is a Google Maps search that finds a private clinic's reviews.
   places: [
     {
@@ -74,6 +77,7 @@ window.country = {
       town: "Warszawa",
       region: "Mazowieckie",
       info: "Children and adults. Phone 22 825 87 30",
+      ages: ["Children", "Adults"],
       url: "https://synapsis.org.pl/kontakt/",
     },
     {
@@ -90,6 +94,7 @@ window.country = {
       town: "Wilcza Góra",
       region: "Mazowieckie",
       info: "Training home and work for autistic adults. Phone 512 345 163",
+      ages: ["Adults"],
       url: "https://synapsis.org.pl/kontakt/",
     },
     {
@@ -98,6 +103,7 @@ window.country = {
       town: "Łódź",
       region: "Łódzkie",
       info: "Assessment and therapy, children and adults. Ask about fees",
+      ages: ["Children", "Adults"],
       url: "https://klinika.jim.org/",
     },
     {
@@ -106,6 +112,7 @@ window.country = {
       town: "Warszawa",
       region: "Mazowieckie",
       info: "Assessment and therapy, children and adults. Ask about fees",
+      ages: ["Children", "Adults"],
       url: "https://klinika.jim.org/",
     },
     {
@@ -114,6 +121,7 @@ window.country = {
       town: "Łódź",
       region: "Łódzkie",
       info: "School for neurodivergent children and teenagers. No tuition fee",
+      ages: ["Children"],
       url: "https://jim.org/szkola-lodz/",
     },
     {
@@ -122,6 +130,7 @@ window.country = {
       town: "Warszawa",
       region: "Mazowieckie",
       info: "School for neurodivergent children and teenagers. No tuition fee",
+      ages: ["Children"],
       url: "https://jim.org/szkola-jim-warszawa/",
     },
     {
@@ -130,6 +139,7 @@ window.country = {
       town: "Łódź",
       region: "Łódzkie",
       info: "Therapeutic preschool, open all year",
+      ages: ["Children"],
       url: "https://jim.org/przedszkole-jim-lodz/",
     },
     {
@@ -138,6 +148,7 @@ window.country = {
       town: "Warszawa",
       region: "Mazowieckie",
       info: "Therapeutic preschool",
+      ages: ["Children"],
       url: "https://jim.org/przedszkole-jim-warszawa/",
     },
     {
@@ -154,6 +165,7 @@ window.country = {
       town: "Kraków",
       region: "Małopolskie",
       info: "Publicly funded children’s clinic, referral needed. Phone 12 357 40 51",
+      ages: ["Children"],
       url: "https://autyzm.krakow.pl/oferta/poradnia-dla-dzieci-z-autyzmem/",
     },
     {
@@ -162,6 +174,7 @@ window.country = {
       town: "Łódź",
       region: "Łódzkie",
       info: "Publicly funded children’s autism clinic, referral needed. Phone 42 652 96 39",
+      ages: ["Children"],
       url: "https://www.nfz-lodz.pl/rzecznik-prasowy/komunikaty-prasowe/10029-nowe-poradnie-dla-dzieci-z-autyzmem",
     },
     {
@@ -170,6 +183,7 @@ window.country = {
       town: "Wrocław",
       region: "Dolnośląskie",
       info: "Adult psychotherapy, courses for parents, private assessments. Phone 71 726 66 99",
+      ages: ["Adults"],
       url: "https://prodeste.pl/kontakt/",
     },
     {
@@ -178,6 +192,7 @@ window.country = {
       town: "Lublin",
       region: "Lubelskie",
       info: "Team assessments, psychiatric consultations and therapy. Phone 500 605 661",
+      ages: ["Children", "Adults"],
       url: "https://www.autyzmlublin.pl/kontakt/",
     },
     {
@@ -186,6 +201,7 @@ window.country = {
       town: "Biała Podlaska",
       region: "Lubelskie",
       info: "Assessment and therapy for children and teenagers. Phone 509 846 511",
+      ages: ["Children"],
       url: "https://wspolnyswiat.org/osrodek-terapii-i-diagnostyki/",
     },
     {
@@ -194,6 +210,7 @@ window.country = {
       town: "Biała Podlaska",
       region: "Lubelskie",
       info: "Special preschool for autistic children",
+      ages: ["Children"],
       url: "https://wspolnyswiat.org/przedszkole/",
     },
     {
@@ -202,6 +219,7 @@ window.country = {
       town: "Biała Podlaska",
       region: "Lubelskie",
       info: "Special primary school, classes of 3 or 4 pupils",
+      ages: ["Children"],
       url: "https://wspolnyswiat.org/szkola-podstawowa/",
     },
     {
@@ -218,6 +236,7 @@ window.country = {
       town: "Zielona Góra",
       region: "Lubuskie",
       info: "Preschool with groups for autistic children, and early support. Phone 503 789 765",
+      ages: ["Children"],
       url: "https://przedszkole.dalejrazem.pl/kontakt/",
     },
     {
@@ -226,6 +245,7 @@ window.country = {
       town: "Zielona Góra",
       region: "Lubuskie",
       info: "Primary school for autistic children, classes of 3 to 6 pupils. Phone 503 789 765",
+      ages: ["Children"],
       url: "https://szkola.dalejrazem.pl/",
     },
     {
@@ -234,6 +254,7 @@ window.country = {
       town: "Rzeszów",
       region: "Podkarpackie",
       info: "Therapy for autistic children. Phone 691 587 945",
+      ages: ["Children"],
       url: "https://solisradius.pl/kontakt/",
     },
     {
@@ -242,6 +263,7 @@ window.country = {
       town: "Rzeszów",
       region: "Podkarpackie",
       info: "Special preschool. Phone 505 805 884",
+      ages: ["Children"],
       url: "https://solisradius.pl/kontakt/",
     },
     {
@@ -250,6 +272,7 @@ window.country = {
       town: "Rzeszów",
       region: "Podkarpackie",
       info: "Special primary school. Phone 572 381 791",
+      ages: ["Children"],
       url: "https://solisradius.pl/kontakt/",
     },
     {
@@ -258,6 +281,7 @@ window.country = {
       town: "Białystok",
       region: "Podlaskie",
       info: "Assessment of children, teenagers and adults, and therapy. Phone 85 719 48 91",
+      ages: ["Children", "Adults"],
       url: "https://kta.bialystok.pl/kontakt/",
     },
     {
@@ -266,6 +290,7 @@ window.country = {
       town: "Białystok",
       region: "Podlaskie",
       info: "Preschool, primary school and work-preparation school for autistic pupils",
+      ages: ["Children"],
       url: "https://kta.bialystok.pl/osto/informacje-ogolne/",
     },
     {
@@ -274,6 +299,7 @@ window.country = {
       town: "Białystok",
       region: "Podlaskie",
       info: "Day centre for autistic adults, and therapy for all ages",
+      ages: ["Children", "Adults"],
       url: "https://oswoicswiat.pl/",
     },
     {
@@ -282,6 +308,7 @@ window.country = {
       town: "Kielce",
       region: "Świętokrzyskie",
       info: "Publicly funded assessments, with a waiting list. Phone 508 318 661",
+      ages: ["Children", "Adults"],
       url: "https://ktakielce.pl/rejestracja",
     },
     {
@@ -290,6 +317,7 @@ window.country = {
       town: "Kielce",
       region: "Świętokrzyskie",
       info: "Słowicza Ferajna preschool and Droga do sukcesu primary school. Phone 41 366 08 56",
+      ages: ["Children"],
       url: "https://ktakielce.pl/o-nas",
     },
     {
@@ -298,6 +326,7 @@ window.country = {
       town: "Kielce",
       region: "Świętokrzyskie",
       info: "Weekday centre and supported housing for autistic adults. Phone 41 366 08 56",
+      ages: ["Adults"],
       url: "https://ktakielce.pl/o-nas",
     },
     {
@@ -306,6 +335,7 @@ window.country = {
       town: "Olsztyn",
       region: "Warmińsko-Mazurskie",
       info: "Publicly funded children’s autism centre. Phone 89 539 32 32",
+      ages: ["Children"],
       url: "https://www.wssd.olsztyn.pl/poradnia-diagnozy-i-terapii-autyzmu/",
     },
     {
@@ -378,6 +408,7 @@ window.country = {
       town: "Legnica",
       region: "Dolnośląskie",
       info: "Publicly funded children’s autism clinic. Phone 76 866 06 86",
+      ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
     },
     {
@@ -466,6 +497,7 @@ window.country = {
       town: "Skierniewice",
       region: "Łódzkie",
       info: "Publicly funded children’s autism clinic. Phone 501 664 258",
+      ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
     },
     {
@@ -498,6 +530,7 @@ window.country = {
       town: "Wilcza Góra",
       region: "Mazowieckie",
       info: "Publicly funded autism clinic for adults. Phone 22 825 87 42",
+      ages: ["Adults"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
     },
     {
@@ -554,6 +587,7 @@ window.country = {
       town: "Warszawa",
       region: "Mazowieckie",
       info: "Publicly funded children’s autism clinic. Phone 22 458 26 11",
+      ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
     },
     {
@@ -626,6 +660,7 @@ window.country = {
       town: "Warszawa",
       region: "Mazowieckie",
       info: "Publicly funded children’s autism clinic. Phone 22 884 43 30",
+      ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
     },
     {
@@ -690,6 +725,7 @@ window.country = {
       town: "Rzeszów",
       region: "Podkarpackie",
       info: "Publicly funded children’s autism clinic. Phone 17 853 52 81",
+      ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
     },
     {
@@ -698,6 +734,7 @@ window.country = {
       town: "Białystok",
       region: "Podlaskie",
       info: "Publicly funded children’s autism clinic. Phone 791 261 171",
+      ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
     },
     {
@@ -778,6 +815,7 @@ window.country = {
       town: "Kielce",
       region: "Świętokrzyskie",
       info: "Publicly funded children’s autism clinic. Phone 41 341 52 57",
+      ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
     },
     {
@@ -786,6 +824,7 @@ window.country = {
       town: "Elbląg",
       region: "Warmińsko-Mazurskie",
       info: "Publicly funded children’s autism clinic. Phone 55 232 74 50",
+      ages: ["Children"],
       url: "https://gsl.nfz.gov.pl/GSL/GSL/TerminyLeczenia",
     },
     {
@@ -826,6 +865,7 @@ window.country = {
       town: "Szczecin",
       region: "Zachodniopomorskie",
       info: "Private autism tests for children and adults, for a psychiatrist to use. Phone 535 002 917",
+      ages: ["Children", "Adults"],
       url: "https://www.kta.szczecin.pl/nasza-placowka/cennik/",
       maps: "Krajowe Towarzystwo Autyzmu, Montwiłła 2, Szczecin",
     },
@@ -835,6 +875,7 @@ window.country = {
       town: "Poznań",
       region: "Wielkopolskie",
       info: "Autism assessments for adults. Ask about fees. Phone 61 250 48 06",
+      ages: ["Adults"],
       url: "https://poradniapraxis.pl/diagnoza-spektrum-autyzmu-u-doroslych/",
       maps: "Poradnia Praxis, Sczanieckiej 5, Poznań",
     },
@@ -844,6 +885,7 @@ window.country = {
       town: "Katowice",
       region: "Śląskie",
       info: "Autism assessments for adults, teenagers and children. Ask about fees. Phone 730 617 622",
+      ages: ["Children", "Adults"],
       url: "https://poradniafocus.pl/diagnoza-autyzmu-u-doroslych-katowice/",
       maps: "Poradnia FOCUS, Wincentego Pola 9, Katowice",
     },
@@ -853,6 +895,7 @@ window.country = {
       town: "Bydgoszcz",
       region: "Kujawsko-Pomorskie",
       info: "Autism assessments for adults. Ask about fees. Phone 790 219 220",
+      ages: ["Adults"],
       url: "https://pro-psyche.pl/diagnoza-spektrum-autyzmu-u-doroslych",
       maps: "Centrum Medyczne Propsyche, Lenartowicza 33, Bydgoszcz",
     },
@@ -862,6 +905,7 @@ window.country = {
       town: "Opole",
       region: "Opolskie",
       info: "Autism assessments for children, teenagers and adults. Ask about fees. Phone 77 446 19 10",
+      ages: ["Children", "Adults"],
       url: "https://miedzymyslami.opole.pl/diagnoza/",
       maps: "między myślami, Opole",
     },
@@ -871,6 +915,7 @@ window.country = {
       town: "Gdańsk",
       region: "Pomorskie",
       info: "Autism assessments for adults. Ask about fees. Phone 58 341 44 41",
+      ages: ["Adults"],
       url: "https://poradnia.iwrd.pl/diagnoza-autyzmu-u-doroslych/",
       maps: "Instytut Wspomagania Rozwoju Dziecka, Gdańsk",
     },
@@ -880,6 +925,7 @@ window.country = {
       town: "Wrocław",
       region: "Dolnośląskie",
       info: "Autism assessments for children, teenagers and adults. Ask about fees. Phone 71 332 36 70",
+      ages: ["Children", "Adults"],
       url: "https://dcp.wroclaw.pl/pracownia/77/pracownia-diagnozy-autyzmu",
       maps: "Dolnośląskie Centrum Psychoterapii, Powstańców Śląskich 28, Wrocław",
     },
@@ -889,6 +935,7 @@ window.country = {
       town: "Olsztyn",
       region: "Warmińsko-Mazurskie",
       info: "Private autism assessments for children, teenagers and adults. Phone 576 081 786",
+      ages: ["Children", "Adults"],
       url: "https://wcp.com.pl/diagnostyka-ados-2/",
       maps: "Warmińskie Centrum Psychoterapii, Prosta 38, Olsztyn",
     },
@@ -898,6 +945,7 @@ window.country = {
       town: "Kraków",
       region: "Małopolskie",
       info: "Private autism assessments for children and adults, and psychiatric consultations. Phone 12 357 40 51",
+      ages: ["Children", "Adults"],
       url: "https://autyzm.krakow.pl/oferta/poradnia-zdrowia-psychicznego/",
       maps: "Effatha, Olszańska 5, Kraków",
     },
@@ -906,7 +954,8 @@ window.country = {
       name: "CDT Spektrum",
       town: "Warszawa",
       region: "Mazowieckie",
-      info: "Private autism and ADHD assessments and therapy, in English too. Psychiatrists see patients elsewhere. Phone 668 407 686",
+      info: "Private autism assessments for children, teenagers and adults, in English too. Psychiatrists see patients elsewhere. Phone 668 407 686",
+      ages: ["Children", "Adults"],
       url: "https://cdt-spektrum.pl/en/home",
       maps: "CDT Spektrum, Skwer Wyszyńskiego 5, Warszawa",
     },
@@ -916,6 +965,7 @@ window.country = {
       town: "Warszawa",
       region: "Mazowieckie",
       info: "Private autism assessments for children and adults, and psychiatrists. English spoken in Gocław. Phone 501 334 928",
+      ages: ["Children", "Adults"],
       url: "https://centrumindygo.pl/en/",
       maps: "Centrum Terapii i Rozwoju Indygo, Ostrobramska 95, Warszawa",
     },
@@ -925,6 +975,7 @@ window.country = {
       town: "Warszawa",
       region: "Mazowieckie",
       info: "Private autism assessments for adults, ending with a psychiatrist. Phone 797 462 002",
+      ages: ["Adults"],
       url: "https://inmed.waw.pl/en/offer/autism-diagnosis-warsaw/",
       maps: "IN-MED, Pełczyńskiego 5, Warszawa",
     },
@@ -934,6 +985,7 @@ window.country = {
       town: "Warszawa",
       region: "Mazowieckie",
       info: "Private autism assessments for children, teenagers and adults, in Polish or English. Phone 530 333 112",
+      ages: ["Children", "Adults"],
       url: "https://holisens.pl/diagnoza-autyzmu-i-zespolu-aspergera-warszawa/",
       maps: "Holisens, Filtrowa 30, Warszawa",
     },
@@ -943,6 +995,7 @@ window.country = {
       town: "Warszawa",
       region: "Mazowieckie",
       info: "Private autism assessments for children and adults, with a psychiatrist on the team. Phone 731 003 147",
+      ages: ["Children", "Adults"],
       url: "https://centrum-terapii.pl/diagnoza-autyzmu-warszawa/",
       maps: "Centrum Terapii PROMITIS, Garibaldiego 4, Warszawa",
     },
@@ -952,6 +1005,7 @@ window.country = {
       town: "Kraków",
       region: "Małopolskie",
       info: "Private autism assessments for children, also in Warszawa and Piaseczno. Phone 577 585 321",
+      ages: ["Children"],
       url: "https://www.kidly-academy.pl/en/diagnozy/autism-spectrum-en/",
       maps: "Kidly Academy, Klimeckiego 1, Kraków",
     },
@@ -961,6 +1015,7 @@ window.country = {
       town: "Kraków",
       region: "Małopolskie",
       info: "Private autism assessments for adults. Phone 793 793 890",
+      ages: ["Adults"],
       url: "https://empatia-krakow.com.pl/diagnostyka-w-kierunku-spektrum-autyzmu-dorosli/",
       maps: "Centrum Medyczne Empatia, Szlak 8A, Kraków",
     },
@@ -970,6 +1025,7 @@ window.country = {
       town: "Kraków",
       region: "Małopolskie",
       info: "Private autism assessments for adults and children, and psychiatrists. Phone 12 265 11 71",
+      ages: ["Children", "Adults"],
       url: "https://insmind.pl/diagnozy-psychologiczne/diagnoza-ados-2-u-doroslych/",
       maps: "INSMIND, Wielicka 72, Kraków",
     },
@@ -979,6 +1035,7 @@ window.country = {
       town: "Łódź",
       region: "Łódzkie",
       info: "Private autism assessments for adults and children. Phone 694 777 579",
+      ages: ["Children", "Adults"],
       url: "http://ksztaltemocji.pl/diagnoza-autyzmu-u-doroslych",
       maps: "Kształt Emocji, Janosika 41, Łódź",
     },
@@ -988,6 +1045,7 @@ window.country = {
       town: "Kielce",
       region: "Świętokrzyskie",
       info: "Private autism assessments for children and adults. Phone 609 824 276",
+      ages: ["Children", "Adults"],
       url: "https://psychoterapiaserenity.pl/terapia-psychologiczna-dzieci-i-mlodziezy/diagnoza-asd-kielce-profesjonalne-badanie-spektrum-autyzmu/",
       maps: "Serenity Centrum Psychoterapii i Rozwoju, Lotnicza 6, Kielce",
     },
@@ -997,6 +1055,7 @@ window.country = {
       town: "Gorzów Wielkopolski",
       region: "Lubuskie",
       info: "Private autism assessments for adults. Phone 791 865 180",
+      ages: ["Adults"],
       url: "https://niebnakraina.pl/produkt/diagnoza-spektrum-autyzmu-doroslych/",
       maps: "Niebna Kraina, Górczyńska 21, Gorzów Wielkopolski",
     },

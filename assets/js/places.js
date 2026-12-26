@@ -1,7 +1,8 @@
-// Filters the directory by type, region, map and text.
+// Filters the directory by type, region, age, map and text.
 (() => {
   const type = byId("f-type");
   const region = byId("f-reg");
+  const age = byId("f-age");
   const query = byId("f-q");
   const count = byId("count");
   const list = byId("list");
@@ -9,20 +10,29 @@
   const fill = (select, allLabel, values) =>
     select.append(new Option(allLabel, ""), ...values.map((value) => new Option(value, value)));
 
-  const summary = (total) => {
-    if (!total) return "No results. Clear the filters or use the national map below.";
-    return `${total} ${total === 1 ? "result" : "results"}`;
+  const NOT_STATED = "Not stated";
+
+  const summary = (total, unstated) => {
+    const more = unstated
+      ? ` ${unstated} more ${unstated === 1 ? "doesn’t" : "don’t"} state ages: choose “${NOT_STATED}” to see ${unstated === 1 ? "it" : "them"}.`
+      : "";
+    if (!total) return more ? `No results.${more}` : "No results. Clear the filters or use the national map below.";
+    return `${total} ${total === 1 ? "result" : "results"}${more && `.${more}`}`;
   };
 
   const render = () => {
     const words = plain(query.value);
-    const matches = country.places.filter(
+    const found = country.places.filter(
       (place) =>
         (!type.value || place.type === type.value) &&
         (!region.value || place.region === region.value) &&
         plain(`${place.name} ${place.town}`).includes(words),
     );
-    count.textContent = summary(matches.length);
+    const unstated = found.filter((place) => !place.ages);
+    const isAge = country.ages.includes(age.value);
+    const byAge = isAge ? found.filter((place) => place.ages?.includes(age.value)) : unstated;
+    const matches = age.value ? byAge : found;
+    count.textContent = summary(matches.length, isAge ? unstated.length : 0);
     document.querySelectorAll(".map .has").forEach((shape) => {
       shape.classList.toggle("on", shape.dataset.region === region.value);
     });
@@ -53,6 +63,7 @@
   const setFilters = (newType, newRegion) => {
     type.value = newType;
     region.value = newRegion;
+    age.value = "";
     query.value = "";
     render();
   };
@@ -86,9 +97,11 @@
   const regions = [...new Set(country.places.map((place) => place.region))];
   fill(type, "All types", country.placeTypes);
   fill(region, country.allRegions, regions.sort((a, b) => a.localeCompare(b, country.locale)));
+  fill(age, "All ages", [...country.ages, NOT_STATED]);
 
   type.addEventListener("change", render);
   region.addEventListener("change", render);
+  age.addEventListener("change", render);
   query.addEventListener("input", render);
   byId("reset").addEventListener("click", () => setFilters("", ""));
   document.addEventListener("click", (event) => {
