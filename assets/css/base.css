@@ -46,6 +46,13 @@ li+li {
   margin-top: 8px;
 }
 
+/* Explanatory text fills the line on both sides. Titles, labels and directory entries stay left-aligned. */
+:is(p,.block li,.note li):not(.title p,.stat p,.entry p,.hits p) {
+  text-align: justify;
+  hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+}
+
 li::marker {
   color: var(--soft);
 }
