@@ -1,0 +1,56 @@
+/* Typeface, colours, spacing and type scale */
+
+@font-face {
+  font-family: Figtree;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url(../fonts/figtree-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA,U+1E00-1E9F,U+20A0-20C0;
+}
+
+@font-face {
+  font-family: Figtree;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url(../fonts/figtree-latin.woff2) format("woff2");
+  unicode-range: U+0000-00FF,U+2000-206F,U+2122,U+2212;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f8f1e1,#102a2e);
+  --card: light-dark(#fffcf5,#183a3f);
+  --ink: light-dark(#17363b,#f4ecd9);
+  --soft: light-dark(#4b6265,#bccbc6);
+  --act: light-dark(#1c5f68,#f0c976);
+  --onact: light-dark(#fff,#17363b);
+  --line: light-dark(#e2d6bb,#2f565b);
+  --deep: #17474e;
+  --ondeep: #fdf6e6;
+  --ondeep2:#d5e3dc;
+  --sky: light-dark(#c9e0dc,#1f5058);
+  --gold: light-dark(#f3d98f,#5c4d1d);
+  --peach: light-dark(#f6cfb2,#633f2c);
+  --sage: light-dark(#d8dfae,#3f4f2b);
+  --shadow: 0 1px 2px rgb(23 54 59/.05),0 10px 30px rgb(23 54 59/.07);
+  --gap: clamp(10px,1.4vw,16px);
+  --pad: clamp(16px,2.2vw,26px);
+  --side: clamp(20px,4vw,40px);
+  --section: clamp(28px,3.4vw,44px);
+  --r: 20px;
+  --ctl: 40px;
+  --bar: 64px;
+  --t-s: 15px;
+  --t-m: 17px;
+  --t-l: 20px;
+  --t-xl: clamp(24px,2.6vw,32px);
+  --t-xxl: clamp(28px,4vw,48px);
+}
+
+:root[data-theme=light] {
+  color-scheme: light;
+}
+
+:root[data-theme=dark] {
+  color-scheme: dark;
+}
