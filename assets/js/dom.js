@@ -14,6 +14,16 @@ const createLink = (href, ...children) => {
   return link;
 };
 
+// Icons are the symbols at the top of the page.
+const createIcon = (name) => {
+  const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  const use = document.createElementNS("http://www.w3.org/2000/svg", "use");
+  use.setAttribute("href", `#icon-${name}`);
+  icon.setAttribute("aria-hidden", "true");
+  icon.append(use);
+  return icon;
+};
+
 // Lets "swiadczenie" match "świadczenie".
 const plain = (text) =>
   text

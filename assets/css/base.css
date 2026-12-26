@@ -7,35 +7,49 @@
 }
 
 html {
-  scroll-padding-top: calc(var(--bar) + 20px);
+  scroll-padding-top: var(--s3);
   -webkit-text-size-adjust: 100%;
 }
 
 body {
-  background: var(--bg);
+  background: var(--paper);
   color: var(--ink);
-  font: var(--t-m)/1.5 Atkinson,system-ui,sans-serif;
+  font: var(--t-m)/1.6 var(--sans);
   overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
 h1,h2,h3 {
-  font-weight: 700;
+  font-family: var(--serif);
+  font-weight: 600;
   line-height: 1.15;
-  letter-spacing: -.015em;
   text-wrap: balance;
 }
 
 h1 {
-  font-size: var(--t-xxl);
+  font-size: var(--t-h1);
+  line-height: 1.05;
+  letter-spacing: -.01em;
 }
 
 h2 {
-  font-size: var(--t-xl);
+  font-size: var(--t-h2);
 }
 
 h3 {
-  font-size: var(--t-l);
+  font-size: var(--t-h3);
+}
+
+/* Polish terms stand out by typeface instead of slanted letters. */
+i[lang] {
+  font-family: var(--serif);
+  font-style: normal;
+  font-weight: 500;
+  font-size: 1.06em;
+}
+
+b {
+  font-weight: 650;
 }
 
 ul,ol {
@@ -43,14 +57,12 @@ ul,ol {
 }
 
 li+li {
-  margin-top: 8px;
+  margin-top: var(--s1);
 }
 
 /* Explanatory text fills the line on both sides. Titles, labels and directory entries stay left-aligned. */
-:is(p,.block li,.note li):not(.title p,.stat p,.entry p,.hits p) {
+:is(.block,.note)>div :is(p,li),.lead {
   text-align: justify;
-  hyphens: auto;
-  hyphenate-limit-chars: 7 3 3;
 }
 
 li::marker {
@@ -60,21 +72,18 @@ li::marker {
 a {
   color: var(--act);
   text-decoration: none;
-  text-underline-offset: 3px;
+  text-underline-offset: .2em;
   text-decoration-thickness: 1px;
 }
 
 a:hover {
   text-decoration-line: underline;
+  text-decoration-thickness: 2px;
 }
 
-/* Links inside running text keep a light underline, so colour is not the only cue. */
+/* Links inside running text are heavier, so colour is not the only cue. The underline appears on hover. */
 :is(p,.block li,.note li)>a:not(.btn) {
-  text-decoration-line: underline;
-}
-
-:is(p,.block li,.note li)>a:not(:hover) {
-  text-decoration-color: color-mix(in oklab,currentcolor 40%,transparent);
+  font-weight: 600;
 }
 
 button,select,input {
@@ -106,7 +115,7 @@ figure {
 
 [hidden],
 html:not(.js) .needs-js {
-  display: none;
+  display: none!important;
 }
 
 [tabindex="-1"]:focus {
@@ -116,7 +125,13 @@ html:not(.js) .needs-js {
 :focus-visible {
   outline: 3px solid var(--act);
   outline-offset: 3px;
-  border-radius: var(--r2);
+  border-radius: 2px;
+}
+
+@media(min-width:62.5em) {
+  html {
+    scroll-padding-top: calc(var(--bar) + var(--s3));
+  }
 }
 
 @media(prefers-reduced-motion:reduce) {

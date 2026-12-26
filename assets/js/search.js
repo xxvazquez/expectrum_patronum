@@ -1,11 +1,12 @@
 // Searches topics, their sections and the directory.
 (() => {
-  const LIMIT = 12;
+  const LIMIT = 8;
   const form = byId("search");
   const input = byId("search-text");
   const panel = byId("hits");
   const count = byId("hits-count");
   const list = byId("hits-list");
+  let showAll = false;
 
   const entry = (id, title, label, text, isPlace) => ({
     id,
@@ -17,13 +18,13 @@
   });
 
   const entries = [...document.querySelectorAll(".view")].flatMap((view) => {
-    const topic = view.querySelector("h2").textContent;
+    const topic = view.querySelector("h1").textContent;
     const about = view.querySelector(".title p").textContent;
     const parts = [...view.querySelectorAll(":is(.block,.note)[id]")];
     return [
       entry(view.id, topic, about, `${about} ${view.dataset.search}`),
       ...parts.map((part) =>
-        entry(part.id, part.querySelector("h3").textContent, topic, part.textContent),
+        entry(part.id, part.querySelector("h2").textContent, topic, part.textContent),
       ),
     ];
   });
@@ -42,7 +43,6 @@
 
   const summary = (total) => {
     if (!total) return "No results. Try another word, or a Polish term.";
-    if (total > LIMIT) return `First ${LIMIT} of ${total} results`;
     return `${total} ${total === 1 ? "result" : "results"}`;
   };
 
@@ -50,20 +50,50 @@
     panel.hidden = true;
   };
 
+  const createHit = (item) =>
+    create("li", "", createLink(`#${item.id}`, item.title, create("span", "", item.label)));
+
+  const createMore = (total) => {
+    const button = create("button", "link", `Show all ${total}`);
+    button.type = "button";
+    button.addEventListener("click", () => {
+      const place = [...list.querySelectorAll("a,button")].indexOf(button);
+      showAll = true;
+      render();
+      list.querySelectorAll("a")[place].focus();
+    });
+    return button;
+  };
+
   const render = () => {
     const found = find(input.value);
     panel.hidden = plain(input.value).length < 2;
     count.textContent = panel.hidden ? "" : summary(found.length);
+    const groups = [
+      ["Topics", found.filter((item) => !item.isPlace)],
+      ["Places", found.filter((item) => item.isPlace)],
+    ].filter(([, items]) => items.length);
+    // The group with the best match comes first.
+    if (found[0]?.isPlace) groups.reverse();
     list.replaceChildren(
-      ...found.slice(0, LIMIT).map((item) => {
-        const link = createLink(`#${item.id}`, item.title, create("span", "", item.label));
-        if (item.isPlace) link.dataset.placeType = "";
-        return create("li", "", link);
-      }),
+      ...groups.flatMap(([title, items]) => [
+        create("h2", "", title, create("span", "", String(items.length))),
+        create("ul", "", ...(showAll ? items : items.slice(0, LIMIT)).map(createHit)),
+        ...(showAll || items.length <= LIMIT ? [] : [createMore(items.length)]),
+      ]),
     );
   };
 
-  input.addEventListener("input", render);
+  const moveFocus = (step) => {
+    const stops = [input, ...list.querySelectorAll("a,button")];
+    const next = stops[stops.indexOf(document.activeElement) + step];
+    if (next) next.focus();
+  };
+
+  input.addEventListener("input", () => {
+    showAll = false;
+    render();
+  });
   input.addEventListener("focus", render);
   form.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -73,14 +103,20 @@
     else input.focus();
   });
   form.addEventListener("keydown", (event) => {
-    if (event.key !== "Escape" || panel.hidden) return;
-    input.focus();
-    close();
+    if (panel.hidden) return;
+    if (event.key === "Escape") {
+      input.focus();
+      close();
+    }
+    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      event.preventDefault();
+      moveFocus(event.key === "ArrowDown" ? 1 : -1);
+    }
   });
   form.addEventListener("focusout", (event) => {
     if (event.relatedTarget && !form.contains(event.relatedTarget)) close();
   });
   document.addEventListener("click", (event) => {
-    if (!form.contains(event.target) || event.target.closest("#hits a")) close();
+    if (!event.composedPath().includes(form) || event.target.closest("#hits a")) close();
   });
 })();

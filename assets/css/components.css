@@ -1,39 +1,38 @@
-/* Panels, buttons, fields, choices, search, map and dot chart shared by every screen */
-
-.sheet {
-  border-radius: var(--r);
-  background: var(--surface);
-  padding-inline: var(--pad);
-}
-
-.src {
-  font-size: var(--t-s);
-  line-height: 1.45;
-  color: var(--soft);
-}
-
-.sheet>.src {
-  padding-block: 20px;
-}
+/* Buttons, fields, choices, search, map and dot chart shared by every screen */
 
 .btn {
-  display: inline-grid;
-  place-items: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   min-height: var(--ctl);
   padding: 10px 20px;
-  border: 0;
-  border-radius: var(--r2);
+  border: 1px solid var(--act);
+  border-radius: var(--r);
   background: var(--act);
   color: var(--onact);
-  font-size: 17px;
   font-weight: 600;
   line-height: 1.2;
   text-align: center;
   cursor: pointer;
+  transition: background .15s;
+}
+
+.btn:hover {
+  background: color-mix(in oklab,var(--act) 86%,var(--ink));
+  text-decoration: none;
+}
+
+.btn.plain {
+  background: none;
+  color: var(--act);
+}
+
+.btn.plain:hover {
+  background: var(--sage);
 }
 
 .link {
-  padding: 4px 0;
+  padding: 6px 0;
   border: 0;
   background: none;
   color: var(--act);
@@ -42,37 +41,64 @@
 }
 
 .link:hover {
-  text-decoration: underline;
+  text-decoration: underline 2px;
+  text-underline-offset: .2em;
+}
+
+.src {
+  font-size: var(--t-s);
+  line-height: 1.45;
+  color: var(--soft);
 }
 
 .field {
   display: block;
+  font-size: var(--t-s);
   font-weight: 600;
 }
 
-.field>*,.search input {
+.field :is(select,input),.search input {
   display: block;
   width: 100%;
   height: var(--ctl);
   padding: 0 14px;
   border: 1px solid var(--soft);
-  border-radius: var(--r2);
+  border-radius: var(--r);
   background: var(--surface);
-  font-size: 17px;
+  font-size: 1rem;
   font-weight: 400;
 }
 
-.field>* {
-  margin-top: 6px;
+.field>:is(input,.select) {
+  margin-top: 4px;
 }
 
-.field>select {
+.select {
+  position: relative;
+  display: block;
+}
+
+.select select {
   appearance: none;
   padding-right: 38px;
-  background-image: linear-gradient(45deg,transparent 50%,var(--act) 50%),linear-gradient(-45deg,transparent 50%,var(--act) 50%);
-  background-size: 7px 7px;
-  background-position: calc(100% - 21px) 50%,calc(100% - 14px) 50%;
-  background-repeat: no-repeat;
+}
+
+.select svg {
+  position: absolute;
+  top: calc(50% - 8px);
+  right: 12px;
+  font-size: 16px;
+  color: var(--act);
+  pointer-events: none;
+}
+
+:is(.field,.search) :is(select,input):hover {
+  border-color: var(--act);
+}
+
+:is(.field,.search) :is(select,input):focus-visible {
+  border-radius: var(--r);
+  outline-offset: 0;
 }
 
 fieldset {
@@ -82,40 +108,40 @@ fieldset {
 
 legend {
   padding: 0;
-  margin-bottom: 8px;
-  font-weight: 600;
+  margin-bottom: var(--s1);
+  font-weight: 650;
 }
 
 .choices {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 8px;
+  gap: var(--s1);
 }
 
 .choice {
-  position: relative;
-  display: grid;
-  place-items: center;
-  min-height: 54px;
-  padding: 6px 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--ctl);
+  padding: 6px 12px;
   border: 1px solid var(--soft);
-  border-radius: var(--r2);
-  font-size: 17px;
-  font-weight: 600;
+  border-radius: var(--r);
+  background: var(--surface);
+  font-size: 1rem;
   line-height: 1.2;
-  text-align: center;
-  text-wrap: balance;
+  cursor: pointer;
 }
 
 .choice:hover {
   border-color: var(--act);
-  box-shadow: inset 0 0 0 1px var(--act);
+  background: var(--sage);
 }
 
 .choice:has(:checked) {
   border-color: var(--act);
-  background: var(--act);
-  color: var(--onact);
+  background: var(--sage);
+  box-shadow: inset 0 0 0 1px var(--act);
+  font-weight: 600;
 }
 
 .choice:has(:focus-visible) {
@@ -124,75 +150,103 @@ legend {
 }
 
 .choice input {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  cursor: pointer;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  accent-color: var(--act);
+  outline: 0;
 }
 
 .search {
-  position: relative;
   display: flex;
 }
 
 .search input {
   border-right: 0;
-  border-radius: var(--r2) 0 0 var(--r2);
+  border-radius: var(--r) 0 0 var(--r);
 }
 
 .search .btn {
-  border-radius: 0 var(--r2) var(--r2) 0;
+  border-radius: 0 var(--r) var(--r) 0;
   padding: 0 14px;
-  font-size: 22px;
+  font-size: 18px;
 }
 
 .hits {
   position: absolute;
   z-index: 1;
-  top: calc(100% + 6px);
+  top: calc(100% + 8px);
   left: 0;
   right: 0;
-  max-height: min(70vh,520px);
+  max-height: min(70vh,560px);
   overflow: auto;
-  padding: 14px 18px;
+  padding: var(--s1);
   border: 1px solid var(--line);
-  border-radius: var(--r2);
+  border-radius: var(--r);
   background: var(--surface);
-  box-shadow: 0 16px 40px rgb(16 40 30/.25);
+  box-shadow: 0 12px 32px rgb(20 40 30/.18);
 }
 
-.hits p,.hits span {
-  font-size: var(--t-s);
+.hits p {
+  padding: var(--s1) 12px;
+}
+
+/* With results on screen each group shows its own count; this one is for screen readers. */
+.hits p:has(+div>*) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.hits h2 {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--s1) 12px;
+  font: 600 var(--t-s)/1.4 var(--sans);
   color: var(--soft);
 }
 
+.hits ul+h2 {
+  margin-top: var(--s1);
+  padding-top: var(--s2);
+  border-top: 1px solid var(--line);
+}
+
 .hits ul {
-  list-style: none;
   padding: 0;
+  list-style: none;
 }
 
 .hits li {
   margin: 0;
-  border-top: 1px solid var(--line);
-}
-
-.hits p+ul:not(:empty) {
-  margin-top: 8px;
 }
 
 .hits a {
   display: block;
-  padding: 10px 0;
+  padding: var(--s1) 12px;
+  border-radius: 4px;
   font-weight: 600;
   line-height: 1.35;
-  color: var(--ink);
 }
 
-.hits span {
+.hits a:is(:hover,:focus-visible) {
+  background: var(--sage);
+  text-decoration: none;
+  outline-offset: -3px;
+}
+
+.hits a span {
   display: block;
+  font-size: var(--t-s);
   font-weight: 400;
+  color: var(--soft);
+}
+
+.hits .link {
+  padding: var(--s1) 12px;
 }
 
 .map svg {
@@ -201,34 +255,46 @@ legend {
 }
 
 .map path {
-  fill: var(--map,color-mix(in oklab,var(--act) 18%,var(--surface)));
-  stroke: var(--map-line,var(--surface));
+  fill: color-mix(in oklab,var(--act) 16%,var(--surface));
+  stroke: var(--map-line,var(--paper));
   stroke-width: 1.5;
 }
 
 .map .has {
-  fill: var(--map-has,color-mix(in oklab,var(--act) 60%,var(--surface)));
+  fill: color-mix(in oklab,var(--act) 48%,var(--surface));
   cursor: pointer;
+  transition: fill .15s;
 }
 
-.map .has:hover,.map .on {
-  fill: var(--accent);
+.map .has:hover {
+  fill: var(--act);
+}
+
+.map .has.on {
+  fill: var(--mark);
+}
+
+.map p {
+  min-height: 1.6em;
+  margin-top: var(--s1);
+  text-align: center;
+  font-weight: 600;
 }
 
 .dots {
   display: grid;
-  grid-template-columns: repeat(auto-fill,minmax(15px,1fr));
+  grid-template-columns: repeat(auto-fill,minmax(13px,1fr));
   gap: 7px;
 }
 
 .dots i {
   aspect-ratio: 1;
   border-radius: 50%;
-  background: color-mix(in oklab,currentcolor 28%,transparent);
+  background: color-mix(in oklab,var(--mark) 30%,var(--tint));
 }
 
 .dots i.on {
-  background: var(--accent);
-  outline: 2px solid var(--accent);
+  background: var(--mark);
+  outline: 2px solid var(--mark);
   outline-offset: 2px;
 }

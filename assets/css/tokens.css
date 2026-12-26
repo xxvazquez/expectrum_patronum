@@ -1,4 +1,5 @@
-/* Typeface, colours, spacing and type scale */
+/* Typefaces, colours, spacing and type scale.
+   Breakpoints are in em, so larger browser text gets the simpler layout: 40, 47.5, 62.5 and 73.75. */
 
 @font-face {
   font-family: Atkinson;
@@ -16,40 +17,72 @@
   unicode-range: U+0020-00FF,U+2009-203A,U+20AC,U+2122,U+2212;
 }
 
+@font-face {
+  font-family: Brygada;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/brygada-latin-ext.woff2) format("woff2");
+  unicode-range: U+0100-02BA,U+1E00-1E9F,U+20B9,U+2113;
+}
+
+@font-face {
+  font-family: Brygada;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(../fonts/brygada-latin.woff2) format("woff2");
+  unicode-range: U+0020-00FF,U+2009-203A,U+20AC,U+2122,U+2212;
+}
+
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#e9ede6,#111d19);
-  --surface: light-dark(#fffefb,#1a2a25);
-  --tint: light-dark(#d5e1d8,#28403a);
-  --ink: light-dark(#15291f,#f1efe4);
-  --soft: light-dark(#4a5d53,#b9c8bf);
-  --line: light-dark(#dbe0d6,#30463f);
-  --act: light-dark(#1f5a48,#a5d3c0);
-  --onact: light-dark(#fff,#111d19);
-  --alert: light-dark(#8a3b1c,#efb798);
-  --deep: #1d4438;
-  --ondeep: #faf7ec;
-  --ondeep2: #d0ddd4;
-  --accent: #e8bd6a;
-  --gap: clamp(16px,2vw,24px);
-  --pad: clamp(20px,2.6vw,34px);
-  --side: clamp(16px,3.4vw,40px);
-  --section: clamp(40px,5vw,72px);
-  --r: 18px;
-  --r2: 10px;
-  --ctl: 48px;
-  --bar: 76px;
-  --t-s: 16px;
-  --t-m: 18px;
-  --t-l: 22px;
-  --t-xl: clamp(28px,3vw,38px);
-  --t-xxl: clamp(34px,3.6vw,48px);
-}
 
-:root[data-theme=light] {
-  color-scheme: light;
-}
+  /* Page and text */
+  --paper: light-dark(#f8f7f1,#161e1a);
+  --surface: light-dark(#fffefb,#1f2924);
+  --ink: light-dark(#21302a,#ecebe1);
+  --soft: light-dark(#4e5e56,#b5c1b8);
+  --line: light-dark(#d6d9cb,#38453e);
 
-:root[data-theme=dark] {
-  color-scheme: dark;
+  /* Links, buttons and selected controls */
+  --act: light-dark(#2b5f4b,#a6d0b6);
+  --onact: light-dark(#fffefb,#16211b);
+
+  /* One tint per group of topics */
+  --sage: light-dark(#dbe6d6,#26372e);
+  --straw: light-dark(#f1e7cb,#38331f);
+  --heather: light-dark(#ebe1ea,#352c37);
+
+  /* The marked item: chosen region, highlighted dot, step numbers */
+  --mark: light-dark(#83527a,#d9acd0);
+  --alert: light-dark(#8f3f26,#f0b497);
+
+  /* Notes and footer */
+  --deep: light-dark(#264a3d,#223a30);
+  --ondeep: #f6f4e9;
+  --ondeep2: #cfddd2;
+  --glow: #efdca6;
+
+  --serif: Brygada,Georgia,serif;
+  --sans: Atkinson,system-ui,sans-serif;
+  --t-s: .875rem;
+  --t-m: 1rem;
+  --t-l: 1.125rem;
+  --t-h3: 1.1875rem;
+  --t-h2: clamp(1.375rem,1.25rem + .5vw,1.625rem);
+  --t-h1: clamp(1.75rem,1.45rem + 1.2vw,2.375rem);
+  --t-xxl: clamp(2.125rem,1.6rem + 1.9vw,3rem);
+
+  --s1: 8px;
+  --s2: 16px;
+  --s3: 24px;
+  --s4: 32px;
+  --s5: clamp(36px,4.4vw,56px);
+  --side: clamp(20px,3.4vw,40px);
+  --wide: 1140px;
+  --aside: 196px;
+  --gap: 48px;
+  --r: 6px;
+  --ctl: 44px;
+  --mast: 68px;
+  --bar: 46px;
 }

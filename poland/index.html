@@ -9,8 +9,8 @@
   <meta property="og:site_name" content="expectrumnum">
   <meta property="og:title" content="Autism support in Poland">
   <meta property="og:description" content="Autism support in Poland: assessment, school, disability rulings, benefits, therapists, assistance dogs, activities and organizations, with official sources.">
-  <meta name="theme-color" content="#fffefb" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1a2a25" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f8f7f1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161e1a" media="(prefers-color-scheme: dark)">
   <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
   <link rel="stylesheet" href="../assets/css/tokens.css">
   <link rel="stylesheet" href="../assets/css/base.css">
@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="../assets/css/components.css">
   <link rel="stylesheet" href="../assets/css/home.css">
   <link rel="stylesheet" href="../assets/css/topic.css">
+  <link rel="stylesheet" href="../assets/css/places.css">
   <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -37,299 +38,223 @@
     <symbol id="icon-search" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,215.51,185,168a92.12,92.12,0,1,0-17,17l47.53,47.54a12,12,0,0,0,17-17ZM44,112a68,68,0,1,1,68,68A68.07,68.07,0,0,1,44,112Z"/></symbol>
   </svg>
   <header class="top">
-    <div class="in">
+    <div class="in mast">
       <a class="brand" href="#start"><img src="../assets/img/logo.svg" alt="" width="40" height="40">expectrumnum</a>
       <form id="search" class="search needs-js" role="search">
         <input id="search-text" type="search" autocomplete="off" aria-label="Search" placeholder="Search this site">
         <button class="btn" type="submit" aria-label="Search"><svg aria-hidden="true"><use href="#icon-search"></use></svg></button>
         <div id="hits" class="hits" hidden>
           <p id="hits-count" role="status"></p>
-          <ul id="hits-list"></ul>
+          <div id="hits-list"></div>
         </div>
       </form>
       <a class="urgent" href="#urgent">Urgent help</a>
       <button id="menu" class="btn needs-js" type="button" aria-expanded="false" aria-controls="links">Topics</button>
     </div>
-  </header>
-  <div class="page">
     <nav id="links" aria-label="Topics">
-      <ul>
-        <li>
-          <details name="topics">
-            <summary><svg class="ico" aria-hidden="true"><use href="#icon-assessment"></use></svg>Assessment<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
-            <ul>
-              <li><a href="#assessment">Whole page</a></li>
-              <li><a href="#assessment-for-a-child">For a child</a></li>
-              <li><a href="#assessment-for-a-teenager-or-adult">For a teenager or adult</a></li>
-              <li><a href="#assessment-clinics">Find a clinic</a></li>
-              <li><a href="#assessment-private-psychiatrist">Find a private psychiatrist</a></li>
-            </ul>
-          </details>
-        </li>
-        <li>
-          <details name="topics">
-            <summary><svg class="ico" aria-hidden="true"><use href="#icon-school"></use></svg>School<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
-            <ul>
-              <li><a href="#school">Whole page</a></li>
-              <li><a href="#school-before-school-early-support">Before school: early support</a></li>
-              <li><a href="#school-preschool-and-school-special-education">Preschool and school: special education ruling</a></li>
-              <li><a href="#school-what-to-take">What to take</a></li>
-              <li><a href="#school-where-and-how-long">Where and how long</a></li>
-              <li><a href="#school-in-the-classroom">In the classroom</a></li>
-              <li><a href="#school-types-of-preschool-and-school">Types of preschool and school</a></li>
-              <li><a href="#school-if-you-disagree-with-the">If you disagree with the ruling</a></li>
-            </ul>
-          </details>
-        </li>
-        <li>
-          <details name="topics">
-            <summary><svg class="ico" aria-hidden="true"><use href="#icon-disability"></use></svg>Disability ruling<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
-            <ul>
-              <li><a href="#disability">Whole page</a></li>
-              <li><a href="#disability-under-16">Under 16</a></li>
-              <li><a href="#disability-from-16">From 16</a></li>
-              <li><a href="#disability-how-to-apply">How to apply</a></li>
-              <li><a href="#disability-the-decision">The decision</a></li>
-              <li><a href="#disability-if-you-disagree-with-the">If you disagree with the ruling</a></li>
-            </ul>
-          </details>
-        </li>
-        <li>
-          <details name="topics">
-            <summary><svg class="ico" aria-hidden="true"><use href="#icon-money"></use></svg>Money<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
-            <ul>
-              <li><a href="#money">Whole page</a></li>
-              <li><a href="#money-carer-benefit">Carer benefit: for a child under 18</a></li>
-              <li><a href="#money-care-allowance">Care allowance: for a disabled child or some adults</a></li>
-              <li><a href="#money-support-benefit">Support benefit: for a disabled adult, from 18</a></li>
-              <li><a href="#money-personal-assistance-not-open-yet">Personal assistance: not open yet</a></li>
-              <li><a href="#money-ask-before-you-apply-for">Ask before you apply for more than one</a></li>
-            </ul>
-          </details>
-        </li>
-        <li>
-          <details name="topics">
-            <summary><svg class="ico" aria-hidden="true"><use href="#icon-therapists"></use></svg>Therapists<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
-            <ul>
-              <li><a href="#therapists">Whole page</a></li>
-              <li><a href="#therapists-psychiatrist-or-other-doctor">Psychiatrist or other doctor</a></li>
-              <li><a href="#therapists-psychologist">Psychologist</a></li>
-              <li><a href="#therapists-cognitive-behavioural-therapist">Cognitive behavioural therapist</a></li>
-              <li><a href="#therapists-other-psychotherapists">Other psychotherapists</a></li>
-              <li><a href="#therapists-questions-to-ask">Questions to ask</a></li>
-            </ul>
-          </details>
-        </li>
-        <li>
-          <details name="topics">
-            <summary><svg class="ico" aria-hidden="true"><use href="#icon-dogs"></use></svg>Dogs<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
-            <ul>
-              <li><a href="#dogs">Whole page</a></li>
-              <li><a href="#dogs-what-studies-show">What studies show</a></li>
-              <li><a href="#dogs-certified-assistance-dogs">Certified assistance dogs</a></li>
-              <li><a href="#dogs-autism-is-not-a-separate">Autism is not a separate category</a></li>
-            </ul>
-          </details>
-        </li>
-        <li>
-          <details name="topics">
-            <summary><svg class="ico" aria-hidden="true"><use href="#icon-activities"></use></svg>Activities<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
-            <ul>
-              <li><a href="#activities">Whole page</a></li>
-              <li><a href="#activities-quiet-hours-in-shops">Quiet hours in shops</a></li>
-              <li><a href="#activities-sport">Sport</a></li>
-              <li><a href="#activities-rehabilitation-holidays">Rehabilitation holidays</a></li>
-              <li><a href="#activities-holiday-and-respite-stays">Holiday and respite stays</a></li>
-            </ul>
-          </details>
-        </li>
-        <li>
-          <a href="#places"><svg class="ico" aria-hidden="true"><use href="#icon-places"></use></svg>Places</a>
-        </li>
-        <li>
-          <details name="topics">
-            <summary><svg class="ico" aria-hidden="true"><use href="#icon-research"></use></svg>Research<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
-            <ul>
-              <li><a href="#research">Whole page</a></li>
-              <li><a href="#research-what-is-autism">What is autism?</a></li>
-              <li><a href="#research-how-common-is-it">How common is it?</a></li>
-              <li><a href="#research-what-causes-it">What causes it?</a></li>
-              <li><a href="#research-do-vaccines-cause-it">Do vaccines cause it?</a></li>
-              <li><a href="#research-which-early-support-works">Which early support works?</a></li>
-            </ul>
-          </details>
-        </li>
-        <li>
-          <details name="topics">
-            <summary><svg class="ico" aria-hidden="true"><use href="#icon-about"></use></svg>About<svg class="caret" aria-hidden="true"><use href="#icon-open"></use></svg></summary>
-            <ul>
-              <li><a href="#about">Whole page</a></li>
-              <li><a href="#about-who">Who it is for</a></li>
-              <li><a href="#about-sources">Where the facts come from</a></li>
-              <li><a href="#about-places">How places are chosen</a></li>
-              <li><a href="#about-advice">Before you act</a></li>
-              <li><a href="#about-privacy">Your privacy</a></li>
-              <li><a href="#about-report">Report a mistake</a></li>
-              <li><a href="#about-reuse">Reuse and credits</a></li>
-              <li><a href="#about-missing">What is still missing</a></li>
-            </ul>
-          </details>
-        </li>
+      <ul class="in">
+        <li class="rulings"><a href="#assessment"><svg class="ico" aria-hidden="true"><use href="#icon-assessment"></use></svg>Assessment</a></li>
+        <li class="rulings"><a href="#school"><svg class="ico" aria-hidden="true"><use href="#icon-school"></use></svg>School</a></li>
+        <li class="rulings"><a href="#disability"><svg class="ico" aria-hidden="true"><use href="#icon-disability"></use></svg>Disability ruling</a></li>
+        <li class="rulings"><a href="#money"><svg class="ico" aria-hidden="true"><use href="#icon-money"></use></svg>Money</a></li>
+        <li class="support"><a href="#therapists"><svg class="ico" aria-hidden="true"><use href="#icon-therapists"></use></svg>Therapists</a></li>
+        <li class="support"><a href="#dogs"><svg class="ico" aria-hidden="true"><use href="#icon-dogs"></use></svg>Dogs</a></li>
+        <li class="support"><a href="#activities"><svg class="ico" aria-hidden="true"><use href="#icon-activities"></use></svg>Activities</a></li>
+        <li class="support"><a href="#places"><svg class="ico" aria-hidden="true"><use href="#icon-places"></use></svg>Places</a></li>
+        <li class="background"><a href="#research"><svg class="ico" aria-hidden="true"><use href="#icon-research"></use></svg>Research</a></li>
+        <li class="background"><a href="#about"><svg class="ico" aria-hidden="true"><use href="#icon-about"></use></svg>About</a></li>
       </ul>
     </nav>
-    <main id="main" tabindex="-1">
-      <div id="start">
-        <div class="hero">
-          <figure><img alt="An adult and a child walk hand in hand down a tree-lined path in autumn" src="../assets/img/autumn-walk.jpg" width="1800" height="1350" fetchpriority="high"></figure>
-          <div class="in">
-            <div class="ask">
-              <h1>Autism support in Poland</h1>
-              <p>Assessment, school, benefits, therapy and activities, based on Polish law, official registers and published research.</p>
-              <div id="finder" class="needs-js">
-                <fieldset>
-                  <legend>How old is the person?</legend>
-                  <div class="choices">
-                    <label class="choice"><input type="radio" name="age" value="0" checked>Before school</label>
-                    <label class="choice"><input type="radio" name="age" value="1">At school, under 16</label>
-                    <label class="choice"><input type="radio" name="age" value="2">16 or 17</label>
-                    <label class="choice"><input type="radio" name="age" value="3">18 or older</label>
-                  </div>
-                </fieldset>
-                <fieldset>
-                  <legend>Is there an autism diagnosis?</legend>
-                  <div class="choices two">
-                    <label class="choice"><input type="radio" name="diagnosis" value="undiagnosed" checked>No, or not yet</label>
-                    <label class="choice"><input type="radio" name="diagnosis" value="diagnosed">Yes</label>
-                  </div>
-                </fieldset>
-                <a class="btn" href="#steps-box">Show the next steps</a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="next needs-js" id="steps-box">
-          <div class="in">
-            <h2>Next steps</h2>
-            <ol id="steps" class="steps" aria-live="polite"></ol>
-          </div>
-        </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="start">
+      <div class="hero rulings">
         <div class="in">
-          <h2>All topics</h2>
-          <div class="tiles">
-          <a class="tile wide lead-tile photo" href="#assessment">
-            <img alt="" src="../assets/img/assessment.jpg" width="1240" height="760" loading="lazy">
-            <span class="cap"><b>Assessment</b><span>How to get a diagnosis, for children and adults</span></span>
-          </a>
-          <a class="tile info" href="#school">
-            <svg class="ico" aria-hidden="true"><use href="#icon-school"></use></svg>
-            <span class="cap"><b>School</b><strong>30 days</strong><span>usual limit for a school ruling</span></span>
-          </a>
-          <a class="tile info" href="#disability">
-            <svg class="ico" aria-hidden="true"><use href="#icon-disability"></use></svg>
-            <span class="cap"><b>Disability ruling</b><strong>14 days</strong><span>to appeal if you disagree</span></span>
-          </a>
-          <a class="tile info strong" href="#money">
-            <svg class="ico" aria-hidden="true"><use href="#icon-money"></use></svg>
-            <span class="cap"><b>Money</b><strong>3,386 zł</strong><span>a month: carer benefit</span></span>
-          </a>
-          <a class="tile info" href="#therapists">
-            <svg class="ico" aria-hidden="true"><use href="#icon-therapists"></use></svg>
-            <span class="cap"><b>Therapists</b><strong>4 questions</strong><span>to ask before you start</span></span>
-          </a>
-          <a class="tile photo" href="#dogs">
-            <img alt="" src="../assets/img/dogs.jpg" width="1240" height="760" loading="lazy">
-            <span class="cap"><b>Dogs</b><span>Evidence, access rights and registered trainers</span></span>
-          </a>
-          <a class="tile photo" href="#activities">
-            <img alt="" src="../assets/img/activities.jpg" width="1240" height="760" loading="lazy">
-            <span class="cap"><b>Activities</b><span>Sport, quiet hours and supported holidays</span></span>
-          </a>
-          <a class="tile wide tint" href="#research">
-            <span class="dots" data-total="127" data-marked="59"></span>
-            <span class="cap"><b>Research</b><strong>About 1 in 127 people</strong><span>are autistic. See what studies say about causes, vaccines and early support.</span></span>
-          </a>
-          <div class="tile full">
-            <div class="cap">
-              <svg class="ico" aria-hidden="true"><use href="#icon-places"></use></svg>
-              <b>Places near you</b>
-              <span>Choose a region on the map, or start with what you need.</span>
-              <ul class="links">
-                <li><a href="#places" data-place-type="Assessment and therapy">Assessment and therapy</a></li>
-                <li><a href="#places" data-place-type="Preschool or school">Preschool or school</a></li>
-                <li><a href="#places" data-place-type="Adult support">Adult support</a></li>
-                <li><a href="#places" data-place-type="Advice and helplines">Advice and helplines</a></li>
-                <li><a href="#places" data-place-type="Assistance dogs">Assistance dogs</a></li>
-              </ul>
-            </div>
-            <div class="map" data-map></div>
-          </div>
-          </div>
-          <h2>What applies at each age</h2>
-          <div class="sheet">
-            <table class="ages" role="table">
-            <thead role="rowgroup">
-              <tr role="row">
-                <td role="cell"></td>
-                <th scope="col" role="columnheader">Before school</th>
-                <th scope="col" role="columnheader">Under 16</th>
-                <th scope="col" role="columnheader">16–17</th>
-                <th scope="col" role="columnheader">18+</th>
-              </tr>
-            </thead>
-            <tbody role="rowgroup">
-              <tr role="row">
-                <th scope="row" role="rowheader"><a href="#school">Early support</a></th>
-                <td role="cell" class="y">Until school starts</td>
-                <td role="cell">–</td>
-                <td role="cell">–</td>
-                <td role="cell">–</td>
-              </tr>
-              <tr role="row">
-                <th scope="row" role="rowheader"><a href="#school">Special education ruling</a></th>
-                <td role="cell" class="y">Preschool</td>
-                <td role="cell" class="y">School</td>
-                <td role="cell" class="y">School</td>
-                <td role="cell" class="y">If still at school</td>
-              </tr>
-              <tr role="row">
-                <th scope="row" role="rowheader"><a href="#disability">Child disability ruling</a></th>
-                <td role="cell" class="y">Yes</td>
-                <td role="cell" class="y">Until 16</td>
-                <td role="cell">–</td>
-                <td role="cell">–</td>
-              </tr>
-              <tr role="row">
-                <th scope="row" role="rowheader"><a href="#disability">Degree of disability ruling</a></th>
-                <td role="cell">–</td>
-                <td role="cell">–</td>
-                <td role="cell" class="y">Yes</td>
-                <td role="cell" class="y">Yes</td>
-              </tr>
-              <tr role="row">
-                <th scope="row" role="rowheader"><a href="#money">Carer benefit</a></th>
-                <td role="cell" class="y">Yes</td>
-                <td role="cell" class="y">Yes</td>
-                <td role="cell" class="y">Until 18</td>
-                <td role="cell">–</td>
-              </tr>
-              <tr role="row">
-                <th scope="row" role="rowheader"><a href="#money">Support benefit</a></th>
-                <td role="cell">–</td>
-                <td role="cell">–</td>
-                <td role="cell">–</td>
-                <td role="cell" class="y">Yes</td>
-              </tr>
-            </tbody>
-          </table>
-            <p class="src">Each one has its own conditions, listed under School, Disability ruling and Money.</p>
-          </div>
+          <h1>Autism support in Poland</h1>
+          <p class="intro">Assessment, school, benefits, therapy and activities, based on Polish law, official registers and published research.</p>
+          <p>Independent, with sources linked next to the facts. <a href="#about">About this site</a></p>
         </div>
+        <figure><img alt="An adult and a child walk hand in hand down a tree-lined path in autumn" src="../assets/img/autumn-walk.jpg" width="1800" height="1350" fetchpriority="high"></figure>
       </div>
-      <section id="assessment" class="view" data-search="diagnosis diagnose test psychiatrist diagnoza">
-        <div class="head">
+      <section class="in guide needs-js" aria-labelledby="guide-title">
+        <form id="finder">
+          <h2 id="guide-title">Where to start</h2>
+          <p>Answer two questions to see the usual next steps.</p>
+          <fieldset>
+            <legend>How old is the person?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="age" value="0" checked>Before school</label>
+              <label class="choice"><input type="radio" name="age" value="1">At school, under 16</label>
+              <label class="choice"><input type="radio" name="age" value="2">16 or 17</label>
+              <label class="choice"><input type="radio" name="age" value="3">18 or older</label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Is there an autism diagnosis?</legend>
+            <div class="choices two">
+              <label class="choice"><input type="radio" name="diagnosis" value="undiagnosed" checked>No, or not yet</label>
+              <label class="choice"><input type="radio" name="diagnosis" value="diagnosed">Yes</label>
+            </div>
+          </fieldset>
+          <a class="btn" href="#steps-box">Show the next steps</a>
+        </form>
+        <div id="steps-box">
+          <h2>Next steps</h2>
+          <ol id="steps" class="steps" aria-live="polite"></ol>
+        </div>
+      </section>
+      <section class="in topics" aria-labelledby="topics-title">
+        <h2 id="topics-title">All topics</h2>
+        <div class="group rulings">
+          <h3>Assessment, rulings and money</h3>
+          <figure><img alt="" src="../assets/img/assessment.jpg" width="1240" height="760" loading="lazy"></figure>
+          <ul class="rows">
+            <li><a href="#assessment">
+                <svg class="ico" aria-hidden="true"><use href="#icon-assessment"></use></svg>
+                <span class="name"><b>Assessment</b> How to get a diagnosis, for children and adults</span>
+              </a></li>
+            <li><a href="#school">
+                <svg class="ico" aria-hidden="true"><use href="#icon-school"></use></svg>
+                <span class="name"><b>School</b> Early support, rulings and help in class</span>
+                <span class="figure"><b>30 days</b> usual limit for a school ruling</span>
+              </a></li>
+            <li><a href="#disability">
+                <svg class="ico" aria-hidden="true"><use href="#icon-disability"></use></svg>
+                <span class="name"><b>Disability ruling</b> How to apply and how to appeal</span>
+                <span class="figure"><b>14 days</b> to appeal if you disagree</span>
+              </a></li>
+            <li><a href="#money">
+                <svg class="ico" aria-hidden="true"><use href="#icon-money"></use></svg>
+                <span class="name"><b>Money</b> Benefits, amounts and conditions</span>
+                <span class="figure"><b>3,386 zł</b> a month: carer benefit</span>
+              </a></li>
+          </ul>
+        </div>
+        <div class="group support">
+          <h3>Everyday support</h3>
+          <div class="pair">
+            <figure><img alt="" src="../assets/img/dogs.jpg" width="1240" height="760" loading="lazy"></figure>
+            <figure><img alt="" src="../assets/img/activities.jpg" width="1240" height="760" loading="lazy"></figure>
+          </div>
+          <ul class="rows">
+            <li><a href="#therapists">
+                <svg class="ico" aria-hidden="true"><use href="#icon-therapists"></use></svg>
+                <span class="name"><b>Therapists</b> Check qualifications and find certified people</span>
+                <span class="figure"><b>4 questions</b> to ask before you start</span>
+              </a></li>
+            <li><a href="#dogs">
+                <svg class="ico" aria-hidden="true"><use href="#icon-dogs"></use></svg>
+                <span class="name"><b>Dogs</b> Evidence, access rights and registered trainers</span>
+              </a></li>
+            <li><a href="#activities">
+                <svg class="ico" aria-hidden="true"><use href="#icon-activities"></use></svg>
+                <span class="name"><b>Activities</b> Sport, quiet hours and supported holidays</span>
+              </a></li>
+            <li><a href="#places">
+                <svg class="ico" aria-hidden="true"><use href="#icon-places"></use></svg>
+                <span class="name"><b>Places</b> Clinics, schools and organizations by region</span>
+              </a></li>
+          </ul>
+        </div>
+        <div class="group background">
+          <h3>Background</h3>
+          <a class="count" href="#research">
+            <span class="dots" data-total="127" data-marked="59"></span>
+            <span><b>About 1 in 127 people</b> are autistic</span>
+          </a>
+          <ul class="rows">
+            <li><a href="#research">
+                <svg class="ico" aria-hidden="true"><use href="#icon-research"></use></svg>
+                <span class="name"><b>Research</b> Causes, prevalence, vaccines and early support</span>
+              </a></li>
+            <li><a href="#about">
+                <svg class="ico" aria-hidden="true"><use href="#icon-about"></use></svg>
+                <span class="name"><b>About</b> Who it is for, where the facts come from and what is still missing</span>
+              </a></li>
+          </ul>
+        </div>
+      </section>
+      <section class="in" aria-labelledby="ages-title">
+        <h2 id="ages-title">What applies at each age</h2>
+        <table class="ages" role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <td role="cell"></td>
+              <th scope="col" role="columnheader">Before school</th>
+              <th scope="col" role="columnheader">Under 16</th>
+              <th scope="col" role="columnheader">16–17</th>
+              <th scope="col" role="columnheader">18+</th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader"><a href="#school">Early support</a></th>
+              <td role="cell" class="y">Until school starts</td>
+              <td role="cell">–</td>
+              <td role="cell">–</td>
+              <td role="cell">–</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><a href="#school">Special education ruling</a></th>
+              <td role="cell" class="y">Preschool</td>
+              <td role="cell" class="y">School</td>
+              <td role="cell" class="y">School</td>
+              <td role="cell" class="y">If still at school</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><a href="#disability">Child disability ruling</a></th>
+              <td role="cell" class="y">Yes</td>
+              <td role="cell" class="y">Until 16</td>
+              <td role="cell">–</td>
+              <td role="cell">–</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><a href="#disability">Degree of disability ruling</a></th>
+              <td role="cell">–</td>
+              <td role="cell">–</td>
+              <td role="cell" class="y">Yes</td>
+              <td role="cell" class="y">Yes</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><a href="#money">Carer benefit</a></th>
+              <td role="cell" class="y">Yes</td>
+              <td role="cell" class="y">Yes</td>
+              <td role="cell" class="y">Until 18</td>
+              <td role="cell">–</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader"><a href="#money">Support benefit</a></th>
+              <td role="cell">–</td>
+              <td role="cell">–</td>
+              <td role="cell">–</td>
+              <td role="cell" class="y">Yes</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="src">Each one has its own conditions, listed under School, Disability ruling and Money.</p>
+      </section>
+      <section class="near support" aria-labelledby="near-title">
+        <div class="in">
+          <div>
+            <h2 id="near-title">Places near you</h2>
+            <p>Choose a region on the map, or start with what you need.</p>
+            <ul class="links">
+              <li><a href="#places" data-place-type="Assessment and therapy">Assessment and therapy</a></li>
+              <li><a href="#places" data-place-type="Preschool or school">Preschool or school</a></li>
+              <li><a href="#places" data-place-type="Adult support">Adult support</a></li>
+              <li><a href="#places" data-place-type="Advice and helplines">Advice and helplines</a></li>
+              <li><a href="#places" data-place-type="Assistance dogs">Assistance dogs</a></li>
+            </ul>
+          </div>
+          <div class="map" data-map></div>
+        </div>
+      </section>
+    </div>
+    <section id="assessment" class="view rulings" data-search="diagnosis diagnose test psychiatrist diagnoza">
+      <header class="band">
+        <div class="in">
           <div class="title">
-            <svg class="ico" aria-hidden="true"><use href="#icon-assessment"></use></svg>
-            <h2 tabindex="-1">Getting an assessment</h2>
+            <h1 tabindex="-1">Getting an assessment</h1>
             <p>Referrals, clinics and waiting times</p>
             <p class="basis">Last checked: 26 December 2026. Based on: National Health Fund and patient portal pages.</p>
           </div>
@@ -339,9 +264,11 @@
             <li><b>Any clinic</b> can be chosen; there are no catchment areas</li>
           </ul>
         </div>
-        <div class="sheet">
+      </header>
+      <div class="in cols">
+        <div class="body">
           <div class="block" id="assessment-for-a-child">
-            <h3>For a child</h3>
+            <h2>For a child</h2>
             <div>
               <ol class="num">
                 <li>Ask a family doctor or pediatrician for a referral (<i lang="pl">skierowanie</i>) to a public autism clinic for children: <i lang="pl">poradnia dla dzieci z autyzmem</i>.</li>
@@ -352,15 +279,15 @@
             </div>
           </div>
           <div class="block" id="assessment-for-a-teenager-or-adult">
-            <h3>For a teenager or adult</h3>
+            <h2>For a teenager or adult</h2>
             <div>
               <p>You don't need a referral to see a public psychiatrist or psychologist.</p>
               <p>We found no official page describing an autism assessment route for adults. Before booking, ask the clinic whether it assesses adults.</p>
-              <p class="src">Sources: <a href="https://pacjent.gov.pl/internetowe-konto-pacjenta/eskierowanie">Patient portal, referrals</a> (updated 19 Nov 2026); <a href="https://www.nfz-lodz.pl/rzecznik-prasowy/komunikaty-prasowe/10029-nowe-poradnie-dla-dzieci-z-autyzmem">National Health Fund, Łódź</a> (June 2024).</p>
             </div>
+            <p class="src">Sources: <a href="https://pacjent.gov.pl/internetowe-konto-pacjenta/eskierowanie">Patient portal, referrals</a> (updated 19 Nov 2026); <a href="https://www.nfz-lodz.pl/rzecznik-prasowy/komunikaty-prasowe/10029-nowe-poradnie-dla-dzieci-z-autyzmem">National Health Fund, Łódź</a> (June 2024).</p>
           </div>
           <div class="block" id="assessment-clinics">
-            <h3>Find a clinic</h3>
+            <h2>Find a clinic</h2>
             <div>
               <p>The directory lists publicly funded autism clinics from the National Health Fund's register, and private clinics. Each private clinic links to its website and its Google rating. Filter by region and age.</p>
               <p><a class="btn" href="#places" data-place-type="Assessment and therapy">Show clinics</a></p>
@@ -368,28 +295,63 @@
             </div>
           </div>
           <div class="block" id="assessment-private-psychiatrist">
-            <h3>Find a private psychiatrist</h3>
+            <h2>Find a private psychiatrist</h2>
             <div>
               <p>ZnanyLekarz is a commercial booking site, in Polish, with prices and patient reviews. Choose a city:</p>
-              <ul>
-                <li><b>Autism assessment for adults</b>, by psychiatrists and psychologists: <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/bialystok">Białystok</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/bydgoszcz">Bydgoszcz</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/gdansk">Gdańsk</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/katowice">Katowice</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/kielce">Kielce</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/krakow">Kraków</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/lublin">Lublin</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/lodz">Łódź</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/olsztyn">Olsztyn</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/opole">Opole</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/poznan">Poznań</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/rzeszow">Rzeszów</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/szczecin">Szczecin</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/warszawa">Warszawa</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/wroclaw">Wrocław</a>, <a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/zielona-gora">Zielona Góra</a>.</li>
-                <li><b>Child psychiatrists</b>, not only for autism: <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/bialystok">Białystok</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/bydgoszcz">Bydgoszcz</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/gdansk">Gdańsk</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/katowice">Katowice</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/kielce">Kielce</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/krakow">Kraków</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/lublin">Lublin</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/lodz">Łódź</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/olsztyn">Olsztyn</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/opole">Opole</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/poznan">Poznań</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/rzeszow">Rzeszów</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/szczecin">Szczecin</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/warszawa">Warszawa</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/wroclaw">Wrocław</a>, <a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/zielona-gora">Zielona Góra</a>.</li>
+              <p><b>Autism assessment for adults</b>, by psychiatrists and psychologists:</p>
+              <ul class="cities">
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/bialystok">Białystok</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/bydgoszcz">Bydgoszcz</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/gdansk">Gdańsk</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/katowice">Katowice</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/kielce">Kielce</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/krakow">Kraków</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/lublin">Lublin</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/lodz">Łódź</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/olsztyn">Olsztyn</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/opole">Opole</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/poznan">Poznań</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/rzeszow">Rzeszów</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/szczecin">Szczecin</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/warszawa">Warszawa</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/wroclaw">Wrocław</a></li>
+                <li><a href="https://www.znanylekarz.pl/uslugi-zabiegi/kliniczna-diagnoza-doroslych-w-kierunku-zaburzen-ze-spektrum-autyzmu/zielona-gora">Zielona Góra</a></li>
+              </ul>
+              <p><b>Child psychiatrists</b>, not only for autism:</p>
+              <ul class="cities">
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/bialystok">Białystok</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/bydgoszcz">Bydgoszcz</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/gdansk">Gdańsk</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/katowice">Katowice</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/kielce">Kielce</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/krakow">Kraków</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/lublin">Lublin</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/lodz">Łódź</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/olsztyn">Olsztyn</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/opole">Opole</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/poznan">Poznań</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/rzeszow">Rzeszów</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/szczecin">Szczecin</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/warszawa">Warszawa</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/wroclaw">Wrocław</a></li>
+                <li><a href="https://www.znanylekarz.pl/psychiatra-dzieciecy/zielona-gora">Zielona Góra</a></li>
               </ul>
               <p>Before booking, ask whether they assess autism at this age and whether a psychiatrist signs the certificate. You can <a href="https://rejestr.nil.org.pl/">check a doctor</a> in the national register.</p>
             </div>
           </div>
+          <nav class="pn" aria-label="Previous and next topic">
+            <a href="#start"><span>Back to</span>All topics</a>
+            <a class="nx" href="#school"><span>Next</span>School</a>
+          </nav>
         </div>
-        <nav class="pn" aria-label="Previous and next topic">
-          <a href="#start"><span>Back to</span>All topics</a>
-          <a class="nx" href="#school"><span>Next</span>School</a>
-        </nav>
-      </section>
+      </div>
+    </section>
 
-      <section id="school" class="view" data-search="kindergarten education teacher przedszkole szkoła">
-        <div class="head">
+    <section id="school" class="view rulings" data-search="kindergarten education teacher przedszkole szkoła">
+      <header class="band">
+        <div class="in">
           <div class="title">
-            <svg class="ico" aria-hidden="true"><use href="#icon-school"></use></svg>
-            <h2 tabindex="-1">Preschool and school</h2>
+            <h1 tabindex="-1">Preschool and school</h1>
             <p>Early support, rulings and help in class</p>
             <p class="basis">Last checked: 26 December 2026. Based on: Polish education regulations.</p>
           </div>
@@ -399,25 +361,27 @@
             <li><b>14 days</b> to appeal</li>
           </ul>
         </div>
-        <p class="lead">Both kinds of help start at a public psychological and educational counselling centre: <i lang="pl">poradnia psychologiczno-pedagogiczna</i>. Its assessment team issues the document you need.</p>
-        <div class="sheet">
+      </header>
+      <div class="in cols">
+        <div class="body">
+          <p class="lead">Both kinds of help start at a public psychological and educational counselling centre: <i lang="pl">poradnia psychologiczno-pedagogiczna</i>. Its assessment team issues the document you need.</p>
           <div class="block" id="school-before-school-early-support">
-            <h3>Before school: early support</h3>
+            <h2>Before school: early support</h2>
             <div>
-              <p><i lang="pl">Wczesne wspomaganie rozwoju</i></p>
+              <p class="term"><i lang="pl">Wczesne wspomaganie rozwoju</i></p>
               <p>Sessions for a child from the time a disability is identified until they start school. Usually 4 to 8 hours a month. More is possible if the needs of the child and family justify it and the body that runs the school or centre agrees.</p>
               <p>Ask for an <i lang="pl">opinia o potrzebie wczesnego wspomagania rozwoju</i>.</p>
             </div>
           </div>
           <div class="block" id="school-preschool-and-school-special-education">
-            <h3>Preschool and school: special education ruling</h3>
+            <h2>Preschool and school: special education ruling</h2>
             <div>
-              <p><i lang="pl">Orzeczenie o potrzebie kształcenia specjalnego</i></p>
+              <p class="term"><i lang="pl">Orzeczenie o potrzebie kształcenia specjalnego</i></p>
               <p>It sets out the support your child needs in education. It is issued for the preschool period, a school year or a stage of education.</p>
             </div>
           </div>
           <div class="block" id="school-what-to-take">
-            <h3>What to take</h3>
+            <h2>What to take</h2>
             <div>
               <ul>
                 <li>A written application. Normally both parents sign; if one can't, the centre will ask for a document or statement explaining why.</li>
@@ -427,14 +391,14 @@
             </div>
           </div>
           <div class="block" id="school-where-and-how-long">
-            <h3>Where and how long</h3>
+            <h2>Where and how long</h2>
             <div>
               <p><b>Which centre?</b> The one covering your child's preschool or school. If your child attends neither, the one covering your home.</p>
               <p><b>How long?</b> Up to 30 days from a complete application, or up to 60 in complex cases.</p>
             </div>
           </div>
           <div class="block" id="school-in-the-classroom">
-            <h3>In the classroom</h3>
+            <h2>In the classroom</h2>
             <div>
               <ul>
                 <li>A pupil with a special education ruling gets an individual education and therapy programme (<i lang="pl">IPET</i>). For autistic pupils it must include classes that develop social and communication skills.</li>
@@ -444,7 +408,7 @@
             </div>
           </div>
           <div class="block" id="school-types-of-preschool-and-school">
-            <h3>Types of preschool and school</h3>
+            <h2>Types of preschool and school</h2>
             <div>
               <p>Mainstream (<i lang="pl">ogólnodostępne</i>), integrated (<i lang="pl">integracyjne</i>), mainstream with integrated or special classes, and special (<i lang="pl">specjalne</i>).</p>
               <p><a class="btn" href="https://rspo.gov.pl/">Search the official school register</a></p>
@@ -452,24 +416,25 @@
             </div>
           </div>
           <div class="note" id="school-if-you-disagree-with-the">
-            <h3>If you disagree with the ruling</h3>
+            <h2>If you disagree with the ruling</h2>
             <div>
               <p>You have 14 days from receiving it to appeal. Address the appeal to the education superintendent (<i lang="pl">kurator oświaty</i>) and hand it in through the team that issued the ruling.</p>
             </div>
           </div>
           <p class="src">Sources: <a href="https://api.sejm.gov.pl/eli/acts/DU/2020/1309/text.html">Regulation on educating disabled pupils</a> (Dz.U. 2020 item 1309, §§ 2, 6, 7); <a href="https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20260000428/O/D20260428.pdf">Regulation of 2 March 2026</a> (Dz.U. 2026 item 428, §§ 3, 5, 6, 13, 31); <a href="https://api.sejm.gov.pl/eli/acts/DU/2017/1635/text.html">Regulation on early support</a> (Dz.U. 2017 item 1635, §§ 1, 6).</p>
+          <nav class="pn" aria-label="Previous and next topic">
+            <a href="#assessment"><span>Previous</span>Assessment</a>
+            <a class="nx" href="#disability"><span>Next</span>Disability ruling</a>
+          </nav>
         </div>
-        <nav class="pn" aria-label="Previous and next topic">
-          <a href="#assessment"><span>Previous</span>Assessment</a>
-          <a class="nx" href="#disability"><span>Next</span>Disability ruling</a>
-        </nav>
-      </section>
+      </div>
+    </section>
 
-      <section id="disability" class="view" data-search="certificate appeal application">
-        <div class="head">
+    <section id="disability" class="view rulings" data-search="certificate appeal application">
+      <header class="band">
+        <div class="in">
           <div class="title">
-            <svg class="ico" aria-hidden="true"><use href="#icon-disability"></use></svg>
-            <h2 tabindex="-1">The disability ruling</h2>
+            <h1 tabindex="-1">The disability ruling</h1>
             <p>How to apply and how to appeal</p>
             <p class="basis">Last checked: 26 December 2026. Based on: guidance from the Government Plenipotentiary for Disabled People.</p>
           </div>
@@ -479,10 +444,12 @@
             <li><b>14 days</b> to appeal</li>
           </ul>
         </div>
-        <p class="lead">This is a separate document from the school ruling. It is called <i lang="pl">orzeczenie o niepełnosprawności</i>, and the benefits under <a href="#money">Money</a> depend on it.</p>
-        <div class="sheet">
+      </header>
+      <div class="in cols">
+        <div class="body">
+          <p class="lead">This is a separate document from the school ruling. It is called <i lang="pl">orzeczenie o niepełnosprawności</i>, and the benefits under <a href="#money">Money</a> depend on it.</p>
           <div class="block" id="disability-under-16">
-            <h3>Under 16</h3>
+            <h2>Under 16</h2>
             <div>
               <p>The team looks at how your child's condition affects them, not only at the diagnosis. All three must apply:</p>
               <ul>
@@ -493,14 +460,14 @@
             </div>
           </div>
           <div class="block" id="disability-from-16">
-            <h3>From 16</h3>
+            <h2>From 16</h2>
             <div>
               <p>The ruling gives a degree of disability: significant (<i lang="pl">znaczny</i>), moderate (<i lang="pl">umiarkowany</i>) or light (<i lang="pl">lekki</i>).</p>
               <p>A child's ruling lasts until 16 at the latest, so plan a new application before then.</p>
             </div>
           </div>
           <div class="block" id="disability-how-to-apply">
-            <h3>How to apply</h3>
+            <h2>How to apply</h2>
             <div>
               <ol class="num">
                 <li>Get a free medical certificate about your child's health. <b>Apply within one month</b> of its date.</li>
@@ -510,30 +477,31 @@
             </div>
           </div>
           <div class="block" id="disability-the-decision">
-            <h3>The decision</h3>
+            <h2>The decision</h2>
             <div>
               <p>A decision should take one month, or two in complex cases. On the ruling, code <b>12-C</b> means pervasive developmental disorders (<i lang="pl">całościowe zaburzenia rozwojowe</i>).</p>
             </div>
           </div>
           <div class="note" id="disability-if-you-disagree-with-the">
-            <h3>If you disagree with the ruling</h3>
+            <h2>If you disagree with the ruling</h2>
             <div>
               <p>You have 14 days from receiving it to appeal to the regional team (<i lang="pl">wojewódzki zespół</i>). Hand the appeal in at the team that issued the ruling. After the regional decision, you have 30 days to go to the labour and social insurance court.</p>
             </div>
           </div>
           <p class="src">Sources: Government Plenipotentiary for Disabled People, <a href="https://niepelnosprawni.gov.pl/baza-wiedzy/status-osoby-niepelnosprawnej/instytucje-orzekajace-procedury-orzekania-tryb-i-zasady/">rulings and appeals</a> (updated 15 Nov 2026) and <a href="https://niepelnosprawni.gov.pl/wp-content/uploads/2025/02/Symbole-przyczyn-niepelnosprawnosci.pdf">list of codes</a>.</p>
+          <nav class="pn" aria-label="Previous and next topic">
+            <a href="#school"><span>Previous</span>School</a>
+            <a class="nx" href="#money"><span>Next</span>Money</a>
+          </nav>
         </div>
-        <nav class="pn" aria-label="Previous and next topic">
-          <a href="#school"><span>Previous</span>School</a>
-          <a class="nx" href="#money"><span>Next</span>Money</a>
-        </nav>
-      </section>
+      </div>
+    </section>
 
-      <section id="money" class="view" data-search="benefits allowance payment ZUS">
-        <div class="head">
+    <section id="money" class="view rulings" data-search="benefits allowance payment ZUS">
+      <header class="band">
+        <div class="in">
           <div class="title">
-            <svg class="ico" aria-hidden="true"><use href="#icon-money"></use></svg>
-            <h2 tabindex="-1">Financial help</h2>
+            <h1 tabindex="-1">Financial help</h1>
             <p>Benefits, amounts and conditions</p>
             <p class="basis">Last checked: 26 December 2026. Based on: Family ministry and Government Plenipotentiary for Disabled People pages.</p>
           </div>
@@ -543,37 +511,39 @@
             <li><b>792 to 4,353 zł</b> a month: support benefit, estimated</li>
           </ul>
         </div>
-        <div class="sheet">
+      </header>
+      <div class="in cols">
+        <div class="body">
           <div class="block" id="money-carer-benefit">
-            <h3>Carer benefit: for a child under 18</h3>
+            <h2>Carer benefit: for a child under 18</h2>
             <div>
-              <p><b>3,386 zł a month</b></p>
+              <p class="amount">3,386 zł a month</p>
               <p><i lang="pl">Świadczenie pielęgnacyjne</i>, amount from 1 January 2026. You can work and still receive it.</p>
               <p>The disability ruling must state, in points 7 and 8, that your child needs constant care and your constant involvement (<i lang="pl">wymaga</i>), or show a significant degree of disability.</p>
               <p>Apply at your municipality, often through its social welfare centre, or online through <a href="https://empatia.gov.pl/">Emp@tia</a>.</p>
-              <p class="src"><a href="https://www.gov.pl/web/rodzina/swiadczenie-pielegnacyjne-od-1-stycznia-2024-r---nowe-zasady3">Family ministry, carer benefit</a></p>
             </div>
+            <p class="src">Source: <a href="https://www.gov.pl/web/rodzina/swiadczenie-pielegnacyjne-od-1-stycznia-2024-r---nowe-zasady3">Family ministry, carer benefit</a></p>
           </div>
           <div class="block" id="money-care-allowance">
-            <h3>Care allowance: for a disabled child or some adults</h3>
+            <h2>Care allowance: for a disabled child or some adults</h2>
             <div>
-              <p><b>215.84 zł a month</b></p>
+              <p class="amount">215.84 zł a month</p>
               <p><i lang="pl">Zasiłek pielęgnacyjny</i>. For a child with a disability ruling. From 16, it requires a significant degree, or a moderate degree if the disability began before 21.</p>
               <p><b>Check the amount:</b> the official page was last updated in January 2024. Your municipality can confirm the current figure.</p>
-              <p class="src"><a href="https://www.gov.pl/web/rodzina/zasilek-pielegnacyjny">Family ministry, care allowance</a></p>
             </div>
+            <p class="src">Source: <a href="https://www.gov.pl/web/rodzina/zasilek-pielegnacyjny">Family ministry, care allowance</a></p>
           </div>
           <div class="block" id="money-support-benefit">
-            <h3>Support benefit: for a disabled adult, from 18</h3>
+            <h2>Support benefit: for a disabled adult, from 18</h2>
             <div>
-              <p><b>About 792 to 4,353 zł a month</b></p>
+              <p class="amount">About 792 to 4,353 zł a month</p>
               <p><i lang="pl">Świadczenie wspierające</i>, official estimates for 2026. It goes to the disabled person and doesn't depend on income. The amount depends on the support needs score, not on the diagnosis.</p>
               <p>First get a disability ruling. Then ask the regional team to assess support needs; 70 to 100 points are required. Once that decision is final, apply online to the social insurance institution (ZUS).</p>
-              <p class="src"><a href="https://niepelnosprawni.gov.pl/nasze-dzialania/swiadczenie-wspierajace/">Government Plenipotentiary, support benefit</a> (updated 2 Dec 2026)</p>
             </div>
+            <p class="src">Source: <a href="https://niepelnosprawni.gov.pl/nasze-dzialania/swiadczenie-wspierajace/">Government Plenipotentiary, support benefit</a> (updated 2 Dec 2026)</p>
           </div>
           <div class="block" id="money-personal-assistance-not-open-yet">
-            <h3>Personal assistance: not open yet</h3>
+            <h2>Personal assistance: not open yet</h2>
             <div>
               <p>A new law on personal assistance (<i lang="pl">asystencja osobista</i>) was signed in November 2026. It starts in stages. Help begins some months after applications open, and only once a final decision grants it.</p>
               <ul>
@@ -582,27 +552,28 @@
                 <li><b>Adults with at least 80 points:</b> apply from 1 September 2028, help from 1 January 2029 at the earliest.</li>
                 <li><b>Ages 13 to 17, and people staying in certain care facilities:</b> apply from 1 May 2029, help from 1 January 2030 at the earliest.</li>
               </ul>
-              <p class="src"><a href="https://niepelnosprawni.gov.pl/asystencja-osobista/">Government Plenipotentiary, personal assistance</a></p>
             </div>
+            <p class="src">Source: <a href="https://niepelnosprawni.gov.pl/asystencja-osobista/">Government Plenipotentiary, personal assistance</a></p>
           </div>
           <div class="note" id="money-ask-before-you-apply-for">
-            <h3>Ask before you apply for more than one</h3>
+            <h2>Ask before you apply for more than one</h2>
             <div>
               <p>We couldn't confirm in an official source which of these can be combined.</p>
             </div>
           </div>
+          <nav class="pn" aria-label="Previous and next topic">
+            <a href="#disability"><span>Previous</span>Disability ruling</a>
+            <a class="nx" href="#therapists"><span>Next</span>Therapists</a>
+          </nav>
         </div>
-        <nav class="pn" aria-label="Previous and next topic">
-          <a href="#disability"><span>Previous</span>Disability ruling</a>
-          <a class="nx" href="#therapists"><span>Next</span>Therapists</a>
-        </nav>
-      </section>
+      </div>
+    </section>
 
-      <section id="therapists" class="view" data-search="psychologist psychiatrist therapy terapeuta">
-        <div class="head">
+    <section id="therapists" class="view support" data-search="psychologist psychiatrist therapy terapeuta">
+      <header class="band">
+        <div class="in">
           <div class="title">
-            <svg class="ico" aria-hidden="true"><use href="#icon-therapists"></use></svg>
-            <h2 tabindex="-1">Finding a therapist</h2>
+            <h1 tabindex="-1">Finding a therapist</h1>
             <p>Check qualifications and find certified people</p>
             <p class="basis">Last checked: 26 December 2026. Based on: Family ministry guidance, the national register of doctors and professional associations.</p>
           </div>
@@ -612,10 +583,12 @@
             <li><b>Psychotherapists</b> can be found on lists kept by their associations</li>
           </ul>
         </div>
-        <p class="lead">This page doesn't recommend individual therapists. These are ways to check a person's qualifications.</p>
-        <div class="sheet">
+      </header>
+      <div class="in cols">
+        <div class="body">
+          <p class="lead">This page doesn't recommend individual therapists. These are ways to check a person's qualifications.</p>
           <div class="block" id="therapists-psychiatrist-or-other-doctor">
-            <h3>Psychiatrist or other doctor</h3>
+            <h2>Psychiatrist or other doctor</h2>
             <div>
               <p>Look the doctor up by name in the national register of doctors, run by the Supreme Medical Chamber.</p>
               <p><a class="btn" href="https://rejestr.nil.org.pl/">Check a doctor</a></p>
@@ -623,30 +596,30 @@
             </div>
           </div>
           <div class="block" id="therapists-psychologist">
-            <h3>Psychologist</h3>
+            <h2>Psychologist</h2>
             <div>
               <p>There is no official public register yet. The new law on the profession takes general effect on 19 May 2028. Until then, ask to see a master's degree in psychology.</p>
-              <p class="src"><a href="https://www.gov.pl/web/rodzina/zawod-psycholog">Family ministry, psychologists</a></p>
             </div>
+            <p class="src">Source: <a href="https://www.gov.pl/web/rodzina/zawod-psycholog">Family ministry, psychologists</a></p>
           </div>
           <div class="block" id="therapists-cognitive-behavioural-therapist">
-            <h3>Cognitive behavioural therapist</h3>
+            <h2>Cognitive behavioural therapist</h2>
             <div>
               <p>The Polish association for this therapy (PTTPB) has a map of its members and certified therapists. Filter by town and choose certified.</p>
               <p><a class="btn" href="https://pttpb.pl/dla-pacjenta/mapa-terapeutow">Open the therapist map</a></p>
             </div>
           </div>
           <div class="block" id="therapists-other-psychotherapists">
-            <h3>Other psychotherapists</h3>
+            <h2>Other psychotherapists</h2>
             <div>
               <p>The Polish Psychological Association publishes its certified psychotherapists with their city and certificate dates.</p>
               <p><a class="btn" href="https://psych.org.pl/certyfikaty-i-rekomendacje/certyfikaty-psychoterapeutyczne/lista-certyfikowanych-psychoterapeutow-i-superwizorow-psychoterapii-polskiego-towarzystwa-psychologicznego">Open the list</a></p>
             </div>
           </div>
           <div class="block" id="therapists-questions-to-ask">
-            <h3>Questions to ask</h3>
+            <h2>Questions to ask</h2>
             <div>
-              <ul class="split">
+              <ul>
                 <li>What training do you have, and how much of your work is with autistic people of this age?</li>
                 <li>What is the goal, and how will we know if it is working?</li>
                 <li>What evidence supports this method, and what are its possible harms?</li>
@@ -655,18 +628,19 @@
               <p>A certificate shows training. It doesn't show experience with autism, so ask about both.</p>
             </div>
           </div>
+          <nav class="pn" aria-label="Previous and next topic">
+            <a href="#money"><span>Previous</span>Money</a>
+            <a class="nx" href="#dogs"><span>Next</span>Dogs</a>
+          </nav>
         </div>
-        <nav class="pn" aria-label="Previous and next topic">
-          <a href="#money"><span>Previous</span>Money</a>
-          <a class="nx" href="#dogs"><span>Next</span>Dogs</a>
-        </nav>
-      </section>
+      </div>
+    </section>
 
-      <section id="dogs" class="view" data-search="assistance dog therapy animal pies">
-        <div class="head">
+    <section id="dogs" class="view support" data-search="assistance dog therapy animal pies">
+      <header class="band">
+        <div class="in">
           <div class="title">
-            <svg class="ico" aria-hidden="true"><use href="#icon-dogs"></use></svg>
-            <h2 tabindex="-1">Dogs</h2>
+            <h1 tabindex="-1">Dogs</h1>
             <p>Evidence, access rights and registered trainers</p>
             <p class="basis">Last checked: 26 December 2026. Based on: Polish law, the Family ministry register and a 2025 research review.</p>
           </div>
@@ -676,44 +650,47 @@
             <li><b>No category</b> for autism in the official register</li>
           </ul>
         </div>
-        <div class="sheet">
+      </header>
+      <div class="in cols">
+        <div class="body">
           <div class="block" id="dogs-what-studies-show">
-            <h3>What studies show</h3>
+            <h2>What studies show</h2>
             <div>
               <p>A 2025 review found some signs of benefit from assistance dogs, but the studies were few and of poor quality. The effects were similar to those of a companion dog.</p>
               <p>Parents reported many benefits. Some were unprepared for the demands of having the dog.</p>
-              <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/40239907/">Mulraney and colleagues</a>, Neuroscience and Biobehavioral Reviews, 2025</p>
             </div>
+            <p class="src">Source: <a href="https://pubmed.ncbi.nlm.nih.gov/40239907/">Mulraney and colleagues</a>, Neuroscience and Biobehavioral Reviews, 2025</p>
           </div>
           <div class="block" id="dogs-certified-assistance-dogs">
-            <h3>Certified assistance dogs</h3>
+            <h2>Certified assistance dogs</h2>
             <div>
               <p>A disabled person with a certified dog may enter public buildings, shops, restaurants, schools, health facilities, national parks and beaches, and use public transport.</p>
               <p>The dog must wear a harness. Carry its certificate and vaccination record. A muzzle and lead are not required. The person remains liable for damage the dog causes.</p>
-              <p class="src"><a href="https://api.sejm.gov.pl/eli/acts/DU/2026/884/text.pdf">Act on rehabilitation of disabled people</a> (Dz.U. 2026 item 884, art. 20a)</p>
             </div>
+            <p class="src">Source: <a href="https://api.sejm.gov.pl/eli/acts/DU/2026/884/text.pdf">Act on rehabilitation of disabled people</a> (Dz.U. 2026 item 884, art. 20a)</p>
           </div>
           <div class="note" id="dogs-autism-is-not-a-separate">
-            <h3>Autism is not a separate category</h3>
+            <h2>Autism is not a separate category</h2>
             <div>
               <p>The official register lists dogs for blind people, people with motor disabilities, deaf people, and dogs that signal an attack of illness. Before paying or signing, ask the organization whether it can train and certify a dog for an autistic person, and in which category.</p>
               <p><a class="btn" href="#places" data-place-type="Assistance dogs">Show registered dog organizations</a></p>
               <p>A therapy dog that visits sessions, or a family pet, doesn't have these access rights without a certificate.</p>
-              <p class="src">Register: <a href="https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego">Family ministry</a>, updated 21 July 2026</p>
             </div>
+            <p class="src">Register: <a href="https://www.gov.pl/web/rodzina/rejestr-podmiotow-uprawnionych-do-wydawania-certyfikatow-potwierdzajacych-status-psa-asystujacego">Family ministry</a>, updated 21 July 2026</p>
           </div>
+          <nav class="pn" aria-label="Previous and next topic">
+            <a href="#therapists"><span>Previous</span>Therapists</a>
+            <a class="nx" href="#activities"><span>Next</span>Activities</a>
+          </nav>
         </div>
-        <nav class="pn" aria-label="Previous and next topic">
-          <a href="#therapists"><span>Previous</span>Therapists</a>
-          <a class="nx" href="#activities"><span>Next</span>Activities</a>
-        </nav>
-      </section>
+      </div>
+    </section>
 
-      <section id="activities" class="view" data-search="sport holidays shops leisure">
-        <div class="head">
+    <section id="activities" class="view support" data-search="sport holidays shops leisure">
+      <header class="band">
+        <div class="in">
           <div class="title">
-            <svg class="ico" aria-hidden="true"><use href="#icon-activities"></use></svg>
-            <h2 tabindex="-1">Free time and activities</h2>
+            <h1 tabindex="-1">Free time and activities</h1>
             <p>Sport, quiet hours and supported holidays</p>
             <p class="basis">Last checked: 26 December 2026. Based on: the State Fund for Rehabilitation (PFRON) and the organizers’ own websites.</p>
           </div>
@@ -723,84 +700,92 @@
             <li><b>Part funding</b> for rehabilitation holidays, subject to income</li>
           </ul>
         </div>
-        <div class="sheet">
+      </header>
+      <div class="in cols">
+        <div class="body">
           <div class="block" id="activities-quiet-hours-in-shops">
-            <h3>Quiet hours in shops</h3>
+            <h2>Quiet hours in shops</h2>
             <div>
               <p><i lang="pl">Ciche Godziny</i>: some shops lower noise and light at set times. Listed examples are Lidl on Fridays, 8:00 to 10:00, and Kaufland on Tuesdays, 9:00 to 12:00. Check with your local shop.</p>
-              <p class="src"><a href="https://jim.org/ciche-godziny/">Fundacja JiM</a></p>
             </div>
+            <p class="src">Source: <a href="https://jim.org/ciche-godziny/">Fundacja JiM</a></p>
           </div>
           <div class="block" id="activities-sport">
-            <h3>Sport</h3>
+            <h2>Sport</h2>
             <div>
               <p>Special Olympics Poland runs regular training and competitions for children and adults with an intellectual disability.</p>
-              <p class="src"><a href="https://www.olimpiadyspecjalne.pl/">Olimpiady Specjalne Polska</a></p>
             </div>
+            <p class="src">Source: <a href="https://www.olimpiadyspecjalne.pl/">Olimpiady Specjalne Polska</a></p>
           </div>
           <div class="block" id="activities-rehabilitation-holidays">
-            <h3>Rehabilitation holidays</h3>
+            <h2>Rehabilitation holidays</h2>
             <div>
               <p><i lang="pl">Turnusy rehabilitacyjne</i> combine rehabilitation and rest. People with a disability ruling can apply for part funding, subject to income. Take a doctor's referral, the ruling and an income statement to the county family support centre (<i lang="pl">PCPR</i>). Funding depends on the local authority.</p>
-              <p class="src"><a href="https://www.pfron.gov.pl/osoby-niepelnosprawne/rehabilitacja/turnusy-rehabilitacyjne/">State Fund for Rehabilitation (PFRON)</a>, January 2024</p>
             </div>
+            <p class="src">Source: <a href="https://www.pfron.gov.pl/osoby-niepelnosprawne/rehabilitacja/turnusy-rehabilitacyjne/">State Fund for Rehabilitation (PFRON)</a>, January 2024</p>
           </div>
           <div class="block" id="activities-holiday-and-respite-stays">
-            <h3>Holiday and respite stays</h3>
+            <h2>Holiday and respite stays</h2>
             <div>
               <p>Fundacja Prodeste in Wrocław ran summer stays in 2026 for ages 7 to 10 and 12 to 17. Ask for current dates and prices.</p>
-              <p class="src"><a href="https://prodeste.pl/">Fundacja Prodeste</a></p>
             </div>
+            <p class="src">Source: <a href="https://prodeste.pl/">Fundacja Prodeste</a></p>
           </div>
+          <nav class="pn" aria-label="Previous and next topic">
+            <a href="#dogs"><span>Previous</span>Dogs</a>
+            <a class="nx" href="#places"><span>Next</span>Places</a>
+          </nav>
         </div>
-        <nav class="pn" aria-label="Previous and next topic">
-          <a href="#dogs"><span>Previous</span>Dogs</a>
-          <a class="nx" href="#places"><span>Next</span>Places</a>
-        </nav>
-      </section>
+      </div>
+    </section>
 
-      <section id="places" class="view" data-search="organizations foundations associations institutions clinics map">
-        <div class="head split">
+    <section id="places" class="view support" data-search="organizations foundations associations institutions clinics map">
+      <header class="band">
+        <div class="in">
           <div class="title">
-            <svg class="ico" aria-hidden="true"><use href="#icon-places"></use></svg>
-            <h2 tabindex="-1">Places and organizations</h2>
+            <h1 tabindex="-1">Places and organizations</h1>
             <p>Clinics, schools and organizations by region</p>
             <p class="basis">Last checked: shown on each entry. Based on: official registers, the organizations’ own websites and a national network’s directory.</p>
           </div>
-          <div class="map" data-map></div>
         </div>
-        <p class="lead">The list is not complete, and a listing is not a recommendation. See <a href="#about-places">how places are chosen</a>.</p>
-        <div class="sheet needs-js">
-          <div class="tools">
-            <label class="field" for="f-type">Type<select id="f-type"></select></label>
-            <label class="field" for="f-reg">Region<select id="f-reg"></select></label>
-            <label class="field" for="f-age">Age<select id="f-age"></select></label>
+      </header>
+      <div class="in cols directory">
+        <div class="tools needs-js">
+          <h2>Choose a region</h2>
+          <div class="map" data-map></div>
+          <div class="fields">
+            <label class="field" for="f-reg">Region<span class="select"><select id="f-reg"></select><svg aria-hidden="true"><use href="#icon-open"></use></svg></span></label>
+            <label class="field" for="f-type">Type<span class="select"><select id="f-type"></select><svg aria-hidden="true"><use href="#icon-open"></use></svg></span></label>
+            <label class="field" for="f-age">Age<span class="select"><select id="f-age"></select><svg aria-hidden="true"><use href="#icon-open"></use></svg></span></label>
             <label class="field" for="f-q">Name or town<input id="f-q" type="search" autocomplete="off"></label>
           </div>
-          <div class="found"><span id="count" role="status"></span><button id="reset" class="link" type="button">Clear filters</button></div>
-          <ul id="list" class="list"></ul>
         </div>
-        <noscript><p>The directory needs JavaScript. The national map below lists organizations too.</p></noscript>
-        <div class="sheet">
+        <div class="body">
+          <p class="lead">The list is not complete, and a listing is not a recommendation. See <a href="#about-places">how places are chosen</a>.</p>
+          <noscript><p>The directory needs JavaScript. The national map below lists organizations too.</p></noscript>
+          <div class="found needs-js"><h2><span id="count" role="status"></span></h2><button id="reset" class="link" type="button">Clear filters</button></div>
+          <ul id="list" class="list"></ul>
+          <button id="more" class="btn plain needs-js" type="button"></button>
           <div class="block" id="places-more-near-you">
-            <h3>More near you</h3>
+            <h2>More near you</h2>
             <div>
               <p>Porozumienie Autyzm-Polska is a network of 58 organizations. Its map filters by region, age and type of support, including schools, therapy, work and housing.</p>
               <p><a class="btn" href="https://autyzmpolska.org.pl/organizacje-czlonkowskie/">Open the national map</a></p>
             </div>
           </div>
+          <nav class="pn" aria-label="Previous and next topic">
+            <a href="#activities"><span>Previous</span>Activities</a>
+            <a class="nx" href="#research"><span>Next</span>Research</a>
+          </nav>
         </div>
-        <nav class="pn" aria-label="Previous and next topic">
-          <a href="#activities"><span>Previous</span>Activities</a>
-          <a class="nx" href="#research"><span>Next</span>Research</a>
-        </nav>
-      </section>
+      </div>
+    </section>
 
-      <section id="research" class="view" data-search="studies science causes vaccines definition">
-        <div class="head">
+    <section id="research" class="view background" data-search="studies science causes vaccines definition">
+      <header class="band">
+        <div class="in">
           <div class="title">
-            <svg class="ico" aria-hidden="true"><use href="#icon-research"></use></svg>
-            <h2 tabindex="-1">Research</h2>
+            <h1 tabindex="-1">Research</h1>
             <p>Causes, prevalence, vaccines and early support</p>
             <p class="basis">Last checked: 26 December 2026. Based on: the World Health Organization and peer-reviewed studies.</p>
           </div>
@@ -809,56 +794,60 @@
             <p><b>About 1 in 127 people</b> worldwide were autistic in 2021, according to a modelled average.</p>
           </div>
         </div>
-        <p class="lead">Each answer says where it comes from and how far it goes.</p>
-        <div class="sheet">
+      </header>
+      <div class="in cols">
+        <div class="body">
+          <p class="lead">Each answer says where it comes from and how far it goes.</p>
           <div class="block" id="research-what-is-autism">
-            <h3>What is autism?</h3>
+            <h2>What is autism?</h2>
             <div>
               <p>A diverse group of conditions related to how the brain develops. They involve some difficulty with social interaction and communication. They can also include difficulty moving between activities, a focus on details and unusual reactions to sensations. Abilities and needs vary widely and can change over time.</p>
-              <p class="src"><a href="https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders">World Health Organization</a>, 17 Sep 2025</p>
             </div>
+            <p class="src">Source: <a href="https://www.who.int/news-room/fact-sheets/detail/autism-spectrum-disorders">World Health Organization</a>, 17 Sep 2025</p>
           </div>
           <div class="block" id="research-how-common-is-it">
-            <h3>How common is it?</h3>
+            <h2>How common is it?</h2>
             <div>
               <p>The global estimate for 2021 is 61.8 million people, or 1 in 127. Results differ a lot between studies, and some well-controlled ones found higher figures.</p>
-              <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/39709974/">Global Burden of Disease 2021</a>, Lancet Psychiatry, 2025; WHO, 2025</p>
             </div>
+            <p class="src">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/39709974/">Global Burden of Disease 2021</a>, Lancet Psychiatry, 2025; WHO, 2025</p>
           </div>
           <div class="block" id="research-what-causes-it">
-            <h3>What causes it?</h3>
+            <h2>What causes it?</h2>
             <div>
               <p>There is no single known cause. Genetic and environmental factors both appear to play a part, and more research is needed.</p>
               <p>A study of about 2 million children in five countries estimated that around 80% of the differences in who is autistic across the population are linked to inherited genes. This describes a population, not the chance for one child, and country estimates ranged from 51% to 87%.</p>
-              <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/31314057/">Bai and colleagues</a>, JAMA Psychiatry, 2019; WHO, 2025</p>
             </div>
+            <p class="src">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/31314057/">Bai and colleagues</a>, JAMA Psychiatry, 2019; WHO, 2025</p>
           </div>
           <div class="block" id="research-do-vaccines-cause-it">
-            <h3>Do vaccines cause it?</h3>
+            <h2>Do vaccines cause it?</h2>
             <div>
               <p>No. A Danish study followed 657,461 children and found no increased risk of autism after the measles, mumps and rubella vaccine. The World Health Organization reaches the same conclusion for childhood vaccines from many years of research.</p>
-              <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/30831578/">Hviid and colleagues</a>, Annals of Internal Medicine, 2019; WHO, 2025</p>
             </div>
+            <p class="src">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/30831578/">Hviid and colleagues</a>, Annals of Internal Medicine, 2019; WHO, 2025</p>
           </div>
           <div class="block" id="research-which-early-support-works">
-            <h3>Which early support works?</h3>
+            <h2>Which early support works?</h2>
             <div>
               <p>A review of 252 studies with 13,304 children under 8 found some benefits, mainly for social communication, from developmental approaches and from approaches that build learning into play and everyday routines (known as naturalistic developmental behavioral interventions).</p>
               <p>The evidence has real limits. When the review kept only the most reliable measurements, just one benefit remained. Harms were poorly tracked, so benefits can't be properly weighed against them. Ask any provider about both.</p>
-              <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/37963634/">Sandbank and colleagues</a>, BMJ, 2023. A <a href="https://pubmed.ncbi.nlm.nih.gov/42114897/">2026 correction</a> completed the reference details in two supplementary tables.</p>
             </div>
+            <p class="src">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/37963634/">Sandbank and colleagues</a>, BMJ, 2023. A <a href="https://pubmed.ncbi.nlm.nih.gov/42114897/">2026 correction</a> completed the reference details in two supplementary tables.</p>
           </div>
+          <nav class="pn" aria-label="Previous and next topic">
+            <a href="#places"><span>Previous</span>Places</a>
+            <a class="nx" href="#about"><span>Next</span>About</a>
+          </nav>
         </div>
-        <nav class="pn" aria-label="Previous and next topic">
-          <a href="#places"><span>Previous</span>Places</a>
-          <a class="nx" href="#about"><span>Next</span>About</a>
-        </nav>
-      </section>
-      <section id="about" class="view" data-search="contact licence sources method credits cookies photos">
-        <div class="head">
+      </div>
+    </section>
+
+    <section id="about" class="view background" data-search="contact licence sources method credits cookies photos">
+      <header class="band">
+        <div class="in">
           <div class="title">
-            <svg class="ico" aria-hidden="true"><use href="#icon-about"></use></svg>
-            <h2 tabindex="-1">About expectrumnum</h2>
+            <h1 tabindex="-1">About expectrumnum</h1>
             <p>Who it is for, where the facts come from and what is still missing</p>
           </div>
           <ul class="facts">
@@ -867,16 +856,18 @@
             <li><b>26 December 2026</b> is when it was last checked</li>
           </ul>
         </div>
-        <div class="sheet">
+      </header>
+      <div class="in cols">
+        <div class="body">
           <div class="block" id="about-who">
-            <h3>Who it is for</h3>
+            <h2>Who it is for</h2>
             <div>
               <p>Parents, autistic people and anyone who supports them in Poland. It brings rules, benefits, services and research into one place, in plain English, with the Polish terms you will meet.</p>
               <p>The site is independent. It is not run by, or connected to, any organization named here.</p>
             </div>
           </div>
           <div class="block" id="about-sources">
-            <h3>Where the facts come from</h3>
+            <h2>Where the facts come from</h2>
             <div>
               <ul>
                 <li><b>Rights and benefits:</b> Polish law, government pages and the National Health Fund.</li>
@@ -886,7 +877,7 @@
             </div>
           </div>
           <div class="block" id="about-places">
-            <h3>How places are chosen</h3>
+            <h2>How places are chosen</h2>
             <div>
               <p>Each entry comes from the organization's own website, an official register, or the directory of the national network Porozumienie Autyzm-Polska. The entry names its source.</p>
               <p><b>Last checked</b> is the day we confirmed the entry's name and phone number in that source, or its description if no number is given. "Not recorded" means we have no confirmed date, so check those details first.</p>
@@ -895,20 +886,20 @@
             </div>
           </div>
           <div class="block" id="about-advice">
-            <h3>Before you act</h3>
+            <h2>Before you act</h2>
             <div>
               <p>This is general information, not medical or legal advice. Rules and amounts change, so confirm them with the office or clinic.</p>
               <p>In an emergency, see <a href="#urgent">urgent help</a>.</p>
             </div>
           </div>
           <div class="block" id="about-privacy">
-            <h3>Your privacy</h3>
+            <h2>Your privacy</h2>
             <div>
               <p>The site has no accounts, cookies, adverts or visitor tracking. What you search for and choose stays in your browser.</p>
             </div>
           </div>
           <div class="block" id="about-report">
-            <h3>Report a mistake</h3>
+            <h2>Report a mistake</h2>
             <div>
               <p>Tell us on GitHub what is wrong and, if you can, link to a source that shows the correct information. You need a free GitHub account.</p>
               <p><b>Reports are public.</b> Leave out names, health details and anything else private about you or your child.</p>
@@ -916,19 +907,19 @@
             </div>
           </div>
           <div class="block" id="about-reuse">
-            <h3>Reuse and credits</h3>
+            <h2>Reuse and credits</h2>
             <div>
               <ul>
                 <li><b>Text and directory:</b> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. You may share, translate and adapt them with credit to expectrumnum.</li>
                 <li><b>Photos:</b> <a href="https://unsplash.com/photos/person-holding-child-walking-on-pathway-Cc1RmGnf20E">Krzysztof Kowalik</a>, <a href="https://unsplash.com/photos/person-playing-wooden-stackables-F3JJWKDSrno">Rashid Sadykov</a>, <a href="https://unsplash.com/photos/man-beside-dog-walking-in-pathway-surrounded-by-trees-Z-M1sKVktGM">Julia Vivcharyk</a> and <a href="https://unsplash.com/photos/person-walking-on-a-path-through-green-foliage-At27um37jSo">Erik Cid</a> on Unsplash.</li>
                 <li><b>Logo symbol and icons:</b> <a href="https://phosphoricons.com/">Phosphor</a> (MIT).</li>
-                <li><b>Typeface:</b> Atkinson Hyperlegible Next (SIL Open Font License).</li>
+                <li><b>Typefaces:</b> Atkinson Hyperlegible Next and Brygada 1918 (SIL Open Font License).</li>
                 <li><b>Map:</b> <a href="https://github.com/ppatrzyk/polska-geojson">polska-geojson</a> (MIT), from the state register of borders.</li>
               </ul>
             </div>
           </div>
           <div class="note" id="about-missing">
-            <h3>What is still missing</h3>
+            <h2>What is still missing</h2>
             <div>
               <ul>
                 <li>No Polish lawyer, clinician or autistic person has reviewed the site yet.</li>
@@ -938,18 +929,23 @@
               </ul>
             </div>
           </div>
+          <nav class="pn" aria-label="Previous and next topic">
+            <a href="#research"><span>Previous</span>Research</a>
+            <a class="nx" href="#start"><span>Back to</span>All topics</a>
+          </nav>
         </div>
-        <nav class="pn" aria-label="Previous and next topic">
-          <a href="#research"><span>Previous</span>Research</a>
-          <a class="nx" href="#start"><span>Back to</span>All topics</a>
-        </nav>
-      </section>
-    </main>
-  </div>
+      </div>
+    </section>
+  </main>
   <footer>
     <div class="in">
       <h2 id="urgent">Urgent help</h2>
-      <p><b>In immediate danger, call <a href="tel:112">112</a>.</b> Support lines open day and night: <a href="tel:800702222">800 70 2222</a>, and <a href="tel:116111">116 111</a> for children and teenagers. Support lines as listed by <a href="https://jim.org/kontakt/">Fundacja JiM</a>.</p>
+      <ul class="lines">
+        <li><a href="tel:112">112</a> In immediate danger</li>
+        <li><a href="tel:800702222">800 70 2222</a> Support line, open day and night</li>
+        <li><a href="tel:116111">116 111</a> Support line for children and teenagers, open day and night</li>
+      </ul>
+      <p>Support lines as listed by <a href="https://jim.org/kontakt/">Fundacja JiM</a>.</p>
       <p class="end"><span>General information, not medical or legal advice.</span> <a href="#about">About this site</a> <a href="#about-report">Report a mistake</a> <a href="#about-reuse">Reuse and credits</a></p>
     </div>
   </footer>
@@ -960,6 +956,7 @@
   <script src="../assets/js/places.js"></script>
   <script src="../assets/js/dots.js"></script>
   <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/contents.js"></script>
   <script src="../assets/js/navigation.js"></script>
 </body>
 </html>

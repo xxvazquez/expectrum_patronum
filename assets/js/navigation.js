@@ -18,12 +18,10 @@
   const showView = (current) => {
     views.forEach((view) => view.classList.toggle("on", view === current));
     document.documentElement.classList.toggle("topic", Boolean(current));
-    document.title = current ? `${current.querySelector("h2").textContent} | expectrumnum` : homeTitle;
+    document.title = current ? `${current.querySelector("h1").textContent} | expectrumnum` : homeTitle;
     topicLinks.forEach((link) => {
       if (current && link.hash === `#${current.id}`) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
-      const dropdown = link.closest("details");
-      if (dropdown) dropdown.open = link.hasAttribute("aria-current");
     });
   };
 
@@ -34,11 +32,11 @@
     const view = target?.closest(".view");
     const isScreen = !target || target === view || target.id === "start";
     showView(view);
-    if (!followedLink) scrollTo(0, positions.get(location.hash) ?? 0);
+    if (!followedLink && positions.has(location.hash)) scrollTo(0, positions.get(location.hash));
     else if (isScreen) scrollTo(0, 0);
     else target.scrollIntoView();
     followedLink = false;
-    const focus = isScreen ? view?.querySelector("h2") : target;
+    const focus = isScreen ? view?.querySelector("h1") : target;
     if (!focus) return;
     focus.tabIndex = -1;
     focus.focus({ preventScroll: true });
