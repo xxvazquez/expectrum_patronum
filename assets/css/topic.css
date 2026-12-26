@@ -3,7 +3,7 @@
 .band .in {
   display: grid;
   gap: var(--s2) var(--gap);
-  padding-block: var(--s4);
+  padding-block: var(--s3);
 }
 
 .title p {
@@ -19,28 +19,19 @@
 }
 
 .facts {
-  margin-top: var(--s2);
   padding: 0;
   list-style: none;
   line-height: 1.4;
 }
 
-.facts li {
-  margin: 0;
-  padding-block: 12px;
-  border-top: 1px solid color-mix(in oklab,var(--ink) 25%,transparent);
-}
-
-.facts li:last-child {
-  border-bottom: 1px solid color-mix(in oklab,var(--ink) 25%,transparent);
+.facts li+li {
+  margin-top: 4px;
 }
 
 .facts b {
-  display: block;
   font-family: var(--serif);
-  font-size: var(--t-h3);
+  font-size: var(--t-l);
   font-weight: 600;
-  line-height: 1.2;
 }
 
 .stat {
@@ -120,8 +111,8 @@
 
 .block,.note {
   display: grid;
-  gap: 12px;
-  padding-block: var(--s3);
+  gap: 10px;
+  padding-block: 20px;
 }
 
 .block+.block,.list+.block {
@@ -129,7 +120,7 @@
 }
 
 :is(.block,.note)>div>*+* {
-  margin-top: 14px;
+  margin-top: 12px;
 }
 
 .block .amount {
@@ -254,9 +245,9 @@
 @media(min-width:40em) {
   .facts li {
     display: grid;
-    grid-template-columns: 10.5rem 1fr;
+    grid-template-columns: 9.5rem 1fr;
     align-items: baseline;
-    gap: var(--s2);
+    gap: 12px;
   }
 }
 
@@ -269,9 +260,6 @@
   .band .in:has(.facts,.stat) {
     grid-template-columns: 1fr 1fr;
     align-items: center;
-  }
-  .facts {
-    margin-top: 0;
   }
   .toc {
     position: sticky;

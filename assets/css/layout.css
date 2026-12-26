@@ -163,13 +163,13 @@
 }
 
 footer {
-  padding-block: var(--s4);
+  padding-block: var(--s3);
   background: var(--deep);
   color: var(--ondeep2);
 }
 
 footer h2 {
-  margin-bottom: var(--s3);
+  margin-bottom: var(--s2);
   color: var(--ondeep);
 }
 
@@ -183,22 +183,24 @@ footer :focus-visible {
 
 .lines {
   display: grid;
-  gap: var(--s3) var(--gap);
-  margin-bottom: var(--s3);
+  gap: 12px var(--gap);
+  margin-bottom: var(--s2);
   padding: 0;
   list-style: none;
   line-height: 1.4;
 }
 
 .lines li {
+  display: grid;
+  grid-template-columns: 10.5rem 1fr;
+  align-items: baseline;
   margin: 0;
-  padding-top: var(--s2);
+  padding-top: 10px;
   border-top: 1px solid color-mix(in oklab,var(--ondeep) 30%,var(--deep));
 }
 
 .lines a {
   display: block;
-  width: max-content;
   font-family: var(--serif);
   font-size: 1.625rem;
   font-weight: 600;
@@ -213,7 +215,7 @@ footer p {
   display: flex;
   flex-wrap: wrap;
   gap: var(--s1) var(--s3);
-  margin-top: var(--s4);
+  margin-top: var(--s2);
   padding-top: var(--s2);
   border-top: 1px solid color-mix(in oklab,var(--ondeep) 30%,var(--deep));
 }
@@ -229,6 +231,9 @@ footer p {
 @media(min-width:40em) {
   .lines {
     grid-template-columns: 1fr 1.3fr 2.2fr;
+  }
+  .lines li {
+    display: block;
   }
 }
 

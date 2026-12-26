@@ -1,12 +1,12 @@
 /* Directory: map and filters beside the list of places */
 
 .tools {
-  padding-top: var(--s4);
+  padding-top: var(--s3);
 }
 
 .tools .map {
-  max-width: 300px;
-  margin: var(--s2) auto 0;
+  max-width: 240px;
+  margin: var(--s1) auto 0;
 }
 
 .fields {
@@ -40,9 +40,9 @@
 
 .entry {
   display: grid;
-  gap: var(--s1) 32px;
+  gap: 2px 32px;
   margin: 0;
-  padding-block: 18px;
+  padding-block: 12px;
   border-top: 1px solid var(--line);
   line-height: 1.45;
 }
@@ -58,9 +58,12 @@
 }
 
 .entry span {
-  display: block;
   font-size: var(--t-s);
   color: var(--soft);
+}
+
+.entry span::before {
+  content: " · ";
 }
 
 .entry:target {
@@ -81,6 +84,12 @@
 @media(min-width:40em) {
   .entry {
     grid-template-columns: 1fr 200px;
+  }
+  .entry span {
+    display: block;
+  }
+  .entry span::before {
+    content: none;
   }
 }
 

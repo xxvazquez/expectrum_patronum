@@ -21,7 +21,7 @@
 }
 
 .hero figure {
-  height: clamp(180px,48vw,320px);
+  height: clamp(180px,34vw,260px);
 }
 
 .hero img {
@@ -57,9 +57,9 @@
 .steps li {
   counter-increment: n;
   display: grid;
-  grid-template-columns: 48px 1fr;
+  grid-template-columns: 36px 1fr;
   margin: 0;
-  padding-block: 14px;
+  padding-block: 10px;
   border-top: 1px solid var(--line);
 }
 
@@ -100,7 +100,7 @@
 }
 
 .group figure {
-  height: 200px;
+  height: 120px;
   border-radius: var(--r);
 }
 
@@ -134,7 +134,7 @@
   grid-template-columns: 32px 1fr;
   align-items: center;
   gap: 4px var(--s2);
-  padding: 14px 0;
+  padding: 10px 0;
   line-height: 1.4;
   color: var(--ink);
   transition: background .15s;
@@ -147,7 +147,7 @@
 
 .rows .ico {
   align-self: start;
-  margin-top: 6px;
+  margin-top: 4px;
   font-size: 26px;
   color: var(--act);
 }
@@ -186,7 +186,7 @@
 .count {
   display: grid;
   gap: var(--s2);
-  padding: 20px;
+  padding: var(--s2);
   border-radius: var(--r);
   background: var(--tint);
   line-height: 1.45;
@@ -194,8 +194,8 @@
 }
 
 .count .dots {
-  grid-template-columns: repeat(auto-fill,minmax(9px,1fr));
-  gap: 6px;
+  grid-template-columns: repeat(auto-fill,minmax(8px,1fr));
+  gap: 5px;
 }
 
 .count b {
@@ -222,7 +222,7 @@
 }
 
 .ages :is(td,th) {
-  padding: 12px 8px;
+  padding: 9px 8px;
   border-bottom: 1px solid var(--line);
   text-align: center;
   font-size: var(--t-s);
@@ -267,13 +267,19 @@
   margin-top: var(--s1);
 }
 
+.near .map {
+  width: 100%;
+  max-width: 280px;
+  margin-inline: auto;
+}
+
 .links {
-  margin-top: var(--s3);
+  margin-top: var(--s2);
 }
 
 .links a {
   display: block;
-  padding: 12px 0;
+  padding: 9px 0;
   font-weight: 600;
 }
 
@@ -292,7 +298,7 @@
   .ages :is(td,th) {
     display: grid;
     place-items: center;
-    padding: 8px 4px;
+    padding: 6px 4px;
     border: 0;
     font-size: .9375rem;
   }
@@ -302,15 +308,22 @@
   .ages tbody th {
     grid-column: 1/-1;
     place-items: center start;
-    padding-top: 12px;
+    padding-top: 8px;
   }
   .ages tbody td {
-    min-height: 48px;
-    margin-bottom: 12px;
+    min-height: 32px;
+    margin-bottom: 8px;
   }
 }
 
 @media(min-width:40em) {
+  .group figure {
+    height: 200px;
+  }
+  .near .in {
+    grid-template-columns: 5fr 6fr;
+    align-items: center;
+  }
   .rows a {
     grid-template-columns: 32px 1fr 190px;
   }
@@ -333,7 +346,7 @@
     min-height: clamp(300px,24vw,380px);
   }
   .hero .in>* {
-    max-width: 540px;
+    max-width: min(540px,52vw - 2*var(--side));
   }
   .hero figure {
     position: absolute;
@@ -348,13 +361,8 @@
   .guide #finder>.btn {
     display: none;
   }
-  /* Room for the longest answer, so choosing never moves the page below. */
   #steps-box {
-    min-height: 524px;
     margin-top: 0;
-  }
-  #start>.guide+section {
-    margin-top: var(--s4);
   }
   .group {
     grid-template-columns: 340px 1fr;
@@ -364,29 +372,18 @@
   }
   .group .rows {
     grid-area: 1/2/span 2;
-    display: grid;
   }
   .group figure {
     height: 100%;
-    min-height: 220px;
+    min-height: 180px;
   }
   .count {
     align-content: center;
   }
   .near .in {
-    grid-template-columns: 5fr 6fr;
-    align-items: center;
     gap: 72px;
   }
   .near .map {
-    max-width: 480px;
-    width: 100%;
-    margin-inline: auto;
-  }
-}
-
-@media(min-width:73.75em) {
-  #steps-box {
-    min-height: 456px;
+    max-width: 380px;
   }
 }
