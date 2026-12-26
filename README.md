@@ -39,6 +39,10 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 - No official source was found for an adult assessment route, or for which benefits can be combined.
 - The care allowance of 215.84 zł comes from an official page last updated in January 2024.
 
+## Report a mistake
+
+[Open an issue](https://github.com/xxvazquez/expectrum_patronum/issues/new) with a source that shows the correct information. Issues are public, so leave out private details. The About page links to the same form.
+
 ## Licences
 
 | What | Licence |
