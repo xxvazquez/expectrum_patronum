@@ -305,6 +305,7 @@ window.country = {
       ages: ["Children"],
       url: "https://solisradius.pl/kontakt/",
       source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -315,6 +316,7 @@ window.country = {
       ages: ["Children"],
       url: "https://solisradius.pl/kontakt/",
       source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -325,6 +327,7 @@ window.country = {
       ages: ["Children"],
       url: "https://solisradius.pl/kontakt/",
       source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -368,6 +371,7 @@ window.country = {
       ages: ["Children", "Adults"],
       url: "https://ktakielce.pl/rejestracja",
       source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Preschool or school",
@@ -378,6 +382,7 @@ window.country = {
       ages: ["Children"],
       url: "https://ktakielce.pl/o-nas",
       source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Adult support",
@@ -388,6 +393,7 @@ window.country = {
       ages: ["Adults"],
       url: "https://ktakielce.pl/o-nas",
       source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
@@ -408,6 +414,7 @@ window.country = {
       info: "Support for autistic people, families and carers. Phone 668 745 046",
       url: "https://autyzmpolska.org.pl/organizacje/spoa-olsztyn/",
       source: "network",
+      checked: "2026-12-26",
     },
     {
       type: "Advice and helplines",
@@ -417,6 +424,7 @@ window.country = {
       info: "Parents’ association: family support, therapy and activities. Contact by email",
       url: "http://impuls.elk.pl/o-nas",
       source: "website",
+      checked: "2026-12-26",
     },
     {
       type: "Assessment and therapy",
