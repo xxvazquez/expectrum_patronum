@@ -104,20 +104,27 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 28px;
-  min-height: 210px;
-  padding: clamp(16px,2vw,26px);
+  gap: 20px;
+  padding: clamp(16px,2vw,24px);
   border-radius: var(--r);
   overflow: hidden;
   background: var(--surface);
   color: var(--ink);
 }
 
-.tile:is(.wide,.full) {
+.tile:is(.wide,.full,.info,.photo) {
   grid-column: 1/-1;
 }
 
+.tile.info {
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+  gap: 16px;
+}
+
 .tile .ico {
+  flex: none;
   font-size: 42px;
   color: var(--act);
 }
@@ -173,7 +180,7 @@ a.tile:hover .cap>b {
 
 .tile.photo {
   justify-content: end;
-  min-height: 260px;
+  min-height: 200px;
 }
 
 .photo img {
@@ -285,6 +292,9 @@ a.tile:hover .cap>b {
   .steps {
     grid-template-columns: 1fr 1fr;
   }
+  .tile:is(.info,.photo):not(.wide) {
+    grid-column: auto;
+  }
   .ages tr {
     grid-template-columns: minmax(0,1.5fr) repeat(4,minmax(0,1fr));
   }
@@ -333,15 +343,6 @@ a.tile:hover .cap>b {
   .steps span {
     display: block;
   }
-  .tiles {
-    grid-template-columns: repeat(4,minmax(0,1fr));
-  }
-  .tile {
-    min-height: 300px;
-  }
-  .tile.wide {
-    grid-column: span 2;
-  }
   .tile.full {
     display: grid;
     grid-template-columns: 1fr 1.1fr;
@@ -353,5 +354,18 @@ a.tile:hover .cap>b {
     max-width: 480px;
     width: 100%;
     justify-self: center;
+  }
+}
+
+@media(min-width:1200px) {
+  .tiles {
+    grid-template-columns: repeat(4,minmax(0,1fr));
+  }
+  .tile.wide {
+    grid-column: span 2;
+  }
+  .tile.lead-tile {
+    grid-row: span 2;
+    min-height: 300px;
   }
 }
