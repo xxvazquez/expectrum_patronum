@@ -26,6 +26,11 @@ h1,h2,h3 {
   text-wrap: balance;
 }
 
+/* No single word alone on the last line. */
+p,li,td {
+  text-wrap: pretty;
+}
+
 h1 {
   font-size: var(--t-h1);
   font-weight: 750;
@@ -39,20 +44,6 @@ h2 {
 
 h3 {
   font-size: var(--t-h3);
-}
-
-/* Polish words stand out by typeface instead of slanted letters. */
-[lang=pl] {
-  font-family: var(--polish);
-  font-style: normal;
-  font-weight: 500;
-  font-size: 1.06em;
-}
-
-.term {
-  font-size: 1.25rem;
-  line-height: 1.25;
-  color: var(--soft);
 }
 
 b {
@@ -116,7 +107,7 @@ html:not(.js) .needs-js {
 :focus-visible {
   outline: 3px solid var(--act);
   outline-offset: 3px;
-  border-radius: 2px;
+  border-radius: 4px;
 }
 
 @media(min-width:62.5em) {

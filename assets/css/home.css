@@ -1,16 +1,5 @@
 /* Start screen: introduction, step finder, topic index, places form and age table */
 
-.hero {
-  display: grid;
-  gap: var(--s2) var(--gap);
-  padding-block: var(--s4);
-}
-
-.hero .intro {
-  font-size: var(--t-l);
-  line-height: 1.45;
-}
-
 #start>section+section {
   margin-top: var(--s5);
 }
@@ -19,18 +8,16 @@
   padding-bottom: var(--s4);
 }
 
-/* Questions and answer share one frame, so the answer reads as their result.
-   The frame hangs into the margin and its contents line up with the page. */
+/* Questions and answer share one frame, so the answer reads as their result. */
 .guide {
-  --in: 14px;
-  margin-inline: calc(-1*var(--in) - 1px);
+  margin-inline: calc(-1*var(--hang) - 1px);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: var(--r);
   background: var(--field);
 }
 
 #finder,.answer {
-  padding: 20px var(--in);
+  padding: 20px var(--hang);
 }
 
 #finder {
@@ -59,10 +46,6 @@
 
 .answer h3 span::before {
   content: ": ";
-}
-
-#steps span {
-  color: var(--soft);
 }
 
 .topics {
@@ -104,8 +87,7 @@ h2+.topics {
 }
 
 .topics b {
-  margin-right: 6px;
-  font-size: 1.375rem;
+  font-size: var(--t-xl);
   font-weight: 700;
   letter-spacing: -.015em;
   line-height: 1.2;
@@ -116,13 +98,9 @@ h2+.topics {
   text-decoration: underline 2px;
 }
 
-.topics .term {
-  display: inline-block;
-  font-size: 1.125rem;
-}
-
-.topics span:last-child {
+.topics span {
   display: block;
+  margin-top: 3px;
 }
 
 .near {
@@ -172,10 +150,20 @@ h2+.topics {
   font-weight: 600;
 }
 
-/* Neighbouring cells join into one bar across the ages it covers. */
+/* Neighbouring cells join into one bar across the ages it covers, rounded at both ends. */
 .ages .y {
   background: var(--tint);
   color: var(--ink);
+}
+
+.ages :not(.y)+.y {
+  border-start-start-radius: var(--r);
+  border-end-start-radius: var(--r);
+}
+
+.ages .y:not(:has(+.y)) {
+  border-start-end-radius: var(--r);
+  border-end-end-radius: var(--r);
 }
 
 @media(min-width:40em) {
@@ -201,21 +189,9 @@ h2+.topics {
 }
 
 @media(min-width:62.5em) {
-  .hero,.topics {
+  .topics {
     grid-template-columns: var(--third) minmax(0,1fr);
     align-items: baseline;
-  }
-  .hero {
-    padding-top: 40px;
-  }
-  .hero h1 {
-    grid-column: 1/-1;
-  }
-  .hero .intro {
-    grid-area: 2/2;
-  }
-  .guide {
-    --in: 27px;
   }
   #finder,.answer {
     padding-block: var(--s3);

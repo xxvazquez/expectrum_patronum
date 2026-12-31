@@ -150,10 +150,10 @@
     column-gap: var(--gap);
     align-items: baseline;
   }
-  .body>:is(.block,.note)>:not(h2,hgroup) {
+  .body>:is(.block,.note)>:not(h2) {
     grid-column: 2;
   }
-  .body>:is(.block,.note):has(>.src)>:is(h2,hgroup) {
+  .body>:is(.block,.note):has(>.src)>h2 {
     grid-row: 1/span 2;
   }
 }
@@ -204,7 +204,7 @@ footer p {
 }
 
 .lines a {
-  font-size: 1.375rem;
+  font-size: var(--t-xl);
   font-weight: 750;
   letter-spacing: -.02em;
   line-height: 1.2;

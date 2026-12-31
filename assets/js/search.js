@@ -42,7 +42,7 @@
   };
 
   const summary = (total) => {
-    if (!total) return "No results. Try another word, or a Polish term.";
+    if (!total) return "No results. Try another word.";
     return `${total} ${total === 1 ? "result" : "results"}`;
   };
 

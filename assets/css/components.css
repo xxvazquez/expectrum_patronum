@@ -230,7 +230,7 @@ legend {
 .hits a {
   display: block;
   padding: var(--s1) 12px;
-  border-radius: 4px;
+  border-radius: var(--r);
   font-weight: 600;
   line-height: 1.35;
 }
@@ -252,7 +252,8 @@ legend {
   padding: var(--s1) 12px;
 }
 
-/* A process: numbered stops joined by a line. "across" lays the stops side by side on wide screens. */
+/* A process: numbered stops joined by a line, in the accent only where each stop is a link.
+   "across" lays the stops side by side on wide screens. */
 .route {
   padding: 0;
   list-style: none;
@@ -260,11 +261,18 @@ legend {
 }
 
 .route>li {
+  --stop: var(--soft);
+  --onstop: var(--paper);
   counter-increment: stop;
   position: relative;
   margin: 0;
   padding: 2px 0 20px 44px;
   line-height: 1.45;
+}
+
+.route>li:has(>a:first-child) {
+  --stop: var(--act);
+  --onstop: var(--onact);
 }
 
 .route>li:last-child {
@@ -280,8 +288,8 @@ legend {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: var(--act);
-  color: var(--onact);
+  background: var(--stop);
+  color: var(--onstop);
   font-size: var(--t-s);
   font-weight: 700;
   line-height: 28px;
@@ -294,11 +302,12 @@ legend {
   top: 0;
   bottom: 0;
   left: 13px;
-  border-left: 2px solid var(--act);
+  border-left: 2px solid var(--stop);
 }
 
 .route>li>:is(a,b):has(+span) {
   display: block;
+  margin-bottom: 4px;
   font-size: var(--t-l);
   font-weight: 700;
   line-height: 1.25;
@@ -320,7 +329,7 @@ legend {
     bottom: auto;
     left: 0;
     border-left: 0;
-    border-top: 2px solid var(--act);
+    border-top: 2px solid var(--stop);
   }
 }
 

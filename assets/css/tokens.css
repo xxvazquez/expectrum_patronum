@@ -1,4 +1,4 @@
-/* Typefaces, colours, spacing and type scale.
+/* Typeface, colours, spacing and type scale.
    Breakpoints are in em, so larger browser text gets the simpler layout: 40, 47.5 and 62.5. */
 
 @font-face {
@@ -14,22 +14,6 @@
   font-weight: 200 800;
   font-display: swap;
   src: url(../fonts/atkinson-latin.woff2) format("woff2");
-  unicode-range: U+0020-00FF,U+2009-203A,U+20AC,U+2122,U+2212;
-}
-
-@font-face {
-  font-family: Brygada;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url(../fonts/brygada-latin-ext.woff2) format("woff2");
-  unicode-range: U+0100-02BA,U+1E00-1E9F,U+20B9,U+2113;
-}
-
-@font-face {
-  font-family: Brygada;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url(../fonts/brygada-latin.woff2) format("woff2");
   unicode-range: U+0020-00FF,U+2009-203A,U+20AC,U+2122,U+2212;
 }
 
@@ -51,7 +35,7 @@
   --line: light-dark(#e2dcd6,#3d3638);
   --edge: light-dark(#8f8587,#857a7d);
 
-  /* The one accent: links, buttons, route numbers and chosen items */
+  /* The one accent means "you can click this". Its tint means "chosen" or "applies". */
   --act: light-dark(#7a1f4b,#f0a9c6);
   --onact: light-dark(#fff,#2b0f1c);
   --tint: color-mix(in oklab,var(--act) 13%,var(--paper));
@@ -59,13 +43,12 @@
   /* Behind warnings and deadlines */
   --wash: light-dark(#f1ebe4,#2a2526);
 
-  /* The sans carries the English. The serif is only for Polish words. */
   --sans: Atkinson,system-ui,sans-serif;
-  --polish: Brygada,Georgia,serif;
   --name: Borel,var(--sans);
   --t-s: .875rem;
   --t-m: 1rem;
   --t-l: 1.1875rem;
+  --t-xl: 1.375rem;
   --t-h3: 1.1875rem;
   --t-h2: clamp(1.375rem,1.3rem + .35vw,1.5625rem);
   --t-h1: clamp(2.125rem,1.6rem + 2.4vw,3.25rem);
@@ -81,9 +64,18 @@
   /* The page is a grid of thirds: section titles take the first, text the other two. */
   --gap: 48px;
   --third: calc((100% - 2*var(--gap))/3);
+  /* How far a box hangs into the page margin, so its contents line up with the page */
+  --hang: 14px;
   --rule: 1px solid var(--edge);
+  /* Corners of every button, field, box and highlight */
   --r: 8px;
   --ctl: 44px;
   --mast: 68px;
   --bar: 46px;
+}
+
+@media(min-width:62.5em) {
+  :root {
+    --hang: 27px;
+  }
 }

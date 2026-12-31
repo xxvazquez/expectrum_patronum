@@ -6,11 +6,6 @@
   padding-block: var(--s4) var(--s3);
 }
 
-.title .term {
-  margin-top: 6px;
-  font-size: 1.5rem;
-}
-
 .title .about {
   margin-top: var(--s2);
   font-size: var(--t-l);
@@ -51,15 +46,16 @@
   margin-top: 12px;
 }
 
-hgroup .term {
-  margin-top: 4px;
-}
-
 .amount {
-  font-size: 1.625rem;
+  font-size: var(--t-h2);
   font-weight: 750;
   letter-spacing: -.02em;
   line-height: 1.15;
+}
+
+/* The text after a list of steps is not one of them. */
+:is(.block,.note)>div>.route+* {
+  margin-top: 20px;
 }
 
 .key {
@@ -74,14 +70,6 @@ hgroup .term {
 
 .overview h2 {
   margin-bottom: 20px;
-}
-
-.overview .route span>b {
-  color: var(--ink);
-}
-
-.overview .route span {
-  color: var(--soft);
 }
 
 .compare td>b {
@@ -107,13 +95,19 @@ hgroup .term {
 
 /* The one tinted area of a page: what could go wrong. */
 .note {
-  margin-inline: calc(-1*var(--side));
-  padding: var(--s3) var(--side);
+  margin-inline: calc(-1*var(--hang));
+  padding: var(--s3) var(--hang);
+  border-radius: var(--r);
   background: var(--wash);
 }
 
 .body>.src {
   padding-bottom: 24px;
+}
+
+/* A warning box keeps its distance from the lines that follow it. */
+.note+:is(.src,.pn) {
+  margin-top: 24px;
 }
 
 .dots {
@@ -206,22 +200,11 @@ hgroup .term {
 
 @media(min-width:62.5em) {
   .title {
-    grid-template-columns: var(--third) minmax(0,1fr);
+    grid-template-columns: minmax(0,1fr) var(--third);
     align-items: baseline;
     padding-top: 40px;
   }
   .title h1 {
     grid-column: 1/-1;
-  }
-  .title .term {
-    grid-row: 2/span 2;
-  }
-  .title :is(.about,.basis) {
-    grid-column: 2;
-  }
-  .note {
-    margin-inline: -28px;
-    padding: 28px;
-    border-radius: var(--r);
   }
 }
