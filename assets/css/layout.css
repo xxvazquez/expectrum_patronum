@@ -197,10 +197,17 @@ footer p {
 
 .lines li {
   display: grid;
-  grid-template-columns: 9rem 1fr;
+  grid-template-columns: minmax(9rem,max-content) 1fr;
   align-items: baseline;
   column-gap: var(--s2);
   margin: 0;
+}
+
+/* With very large text the number and its description no longer fit side by side. */
+@media(max-width:19.99em) {
+  .lines li {
+    grid-template-columns: 1fr;
+  }
 }
 
 .lines a {
@@ -283,7 +290,9 @@ footer p {
   }
   #links ul {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
+    column-gap: 8px;
     padding-block: 0;
   }
   #links .group {

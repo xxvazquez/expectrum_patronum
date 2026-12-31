@@ -194,8 +194,8 @@ legend {
   padding: var(--s1) 12px;
 }
 
-/* With results on screen each group shows its own count; this one is for screen readers. */
-.hits p:has(+div>*) {
+/* Read out by screen readers. It stays outside the hidden panel, so a change is always announced. */
+#hits-count {
   position: absolute;
   width: 1px;
   height: 1px;

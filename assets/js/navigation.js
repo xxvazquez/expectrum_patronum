@@ -36,8 +36,7 @@
     else if (isScreen) scrollTo(0, 0);
     else target.scrollIntoView();
     followedLink = false;
-    const focus = isScreen ? view?.querySelector("h1") : target;
-    if (!focus) return;
+    const focus = isScreen ? (view ?? byId("start")).querySelector("h1") : target;
     focus.tabIndex = -1;
     focus.focus({ preventScroll: true });
   };
@@ -57,5 +56,6 @@
   });
   addEventListener("hashchange", openHash);
 
-  openHash();
+  // Without a hash the start screen is already showing, and focus stays at the top of the page.
+  if (location.hash) openHash();
 })();

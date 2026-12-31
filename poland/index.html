@@ -39,10 +39,8 @@
       <form id="search" class="search needs-js" role="search">
         <input id="search-text" type="search" autocomplete="off" aria-label="Search" placeholder="Search this site">
         <button class="btn" type="submit" aria-label="Search"><svg aria-hidden="true"><use href="#icon-search"></use></svg></button>
-        <div id="hits" class="hits" hidden>
-          <p id="hits-count" role="status"></p>
-          <div id="hits-list"></div>
-        </div>
+        <p id="hits-count" role="status"></p>
+        <div id="hits" class="hits" hidden></div>
       </form>
       <a class="urgent" href="#urgent">Urgent help</a>
       <button id="menu" class="btn needs-js" type="button" aria-expanded="false" aria-controls="links">Topics</button>
@@ -861,9 +859,9 @@
           <div>
             <p>The goal is WCAG 2.1 level AA, the standard for public websites in the European Union. This is our own check from 31 December 2026, not an independent audit.</p>
             <ul>
-              <li><b>Checked:</b> text contrast in light and dark mode, use on a phone, text at 200% and a layout as narrow as 400% zoom.</li>
+              <li><b>Checked in Chrome:</b> contrast in light and dark mode, use with a keyboard, use on a phone, text at 200%, wider text spacing and a layout as narrow as 400% zoom.</li>
               <li><b>The map</b> works only with a mouse or touch. The region menu beside it offers the same choice to everyone.</li>
-              <li><b>Not tested yet:</b> screen readers, Safari and Firefox.</li>
+              <li><b>Not tested yet:</b> Safari, Firefox and screen readers. The site is built to announce page changes, search results and the number of places found, but nobody has listened to it yet.</li>
             </ul>
             <p>If something doesn’t work for you, <a href="#about-report">report it</a>.</p>
           </div>

@@ -58,14 +58,15 @@
   stroke-width: 1.5;
 }
 
+/* These shades keep 3:1 contrast both with the page and with the chosen region. */
 #map .has {
-  fill: color-mix(in oklab,var(--act) 36%,var(--paper));
+  fill: light-dark(color-mix(in oklab,var(--act) 56%,var(--paper)),color-mix(in oklab,var(--act) 50%,var(--paper)));
   cursor: pointer;
   transition: fill .15s;
 }
 
 #map .has:hover {
-  fill: color-mix(in oklab,var(--act) 65%,var(--paper));
+  fill: color-mix(in oklab,var(--act) 78%,var(--paper));
 }
 
 #map .has.on {

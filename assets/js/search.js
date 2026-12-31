@@ -5,7 +5,6 @@
   const input = byId("search-text");
   const panel = byId("hits");
   const count = byId("hits-count");
-  const list = byId("hits-list");
   let showAll = false;
 
   const entry = (id, title, label, text, isPlace) => ({
@@ -48,6 +47,7 @@
 
   const close = () => {
     panel.hidden = true;
+    count.textContent = "";
   };
 
   const createHit = (item) =>
@@ -57,10 +57,10 @@
     const button = create("button", "link", `Show all ${total}`);
     button.type = "button";
     button.addEventListener("click", () => {
-      const place = [...list.querySelectorAll("a,button")].indexOf(button);
+      const place = [...panel.querySelectorAll("a,button")].indexOf(button);
       showAll = true;
       render();
-      list.querySelectorAll("a")[place].focus();
+      panel.querySelectorAll("a")[place].focus();
     });
     return button;
   };
@@ -75,7 +75,8 @@
     ].filter(([, items]) => items.length);
     // The group with the best match comes first.
     if (found[0]?.isPlace) groups.reverse();
-    list.replaceChildren(
+    panel.replaceChildren(
+      ...(groups.length ? [] : [create("p", "", summary(0))]),
       ...groups.flatMap(([title, items]) => [
         create("h2", "", title, create("span", "", String(items.length))),
         create("ul", "", ...(showAll ? items : items.slice(0, LIMIT)).map(createHit)),
@@ -85,7 +86,7 @@
   };
 
   const moveFocus = (step) => {
-    const stops = [input, ...list.querySelectorAll("a,button")];
+    const stops = [input, ...panel.querySelectorAll("a,button")];
     const next = stops[stops.indexOf(document.activeElement) + step];
     if (next) next.focus();
   };
@@ -98,7 +99,7 @@
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     render();
-    const first = list.querySelector("a");
+    const first = panel.querySelector("a");
     if (first && !panel.hidden) first.click();
     else input.focus();
   });
