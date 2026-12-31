@@ -589,7 +589,7 @@ window.country = {
     },
     {
       type: "Assessment and therapy",
-      name: "SPZOZ Łowicz, autism clinic",
+      name: "SPZOZ Pniewy, clinic in Łowicz",
       town: "Łowicz",
       region: "Łódzkie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 668 647 000",
