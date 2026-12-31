@@ -38,7 +38,7 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 
 | Element | Rule |
 | --- | --- |
-| Typefaces | The sans is for English. The serif is only for Polish words, so readers recognise the terms they will meet on forms. |
+| Typefaces | The sans is for English. The serif is only for Polish words, so readers recognise the terms they will meet on forms. The handwriting is only for the site name in the header, and its font file holds only those letters. |
 | Colour | One accent, plum, for links, buttons, route numbers and chosen items. A beige panel marks warnings and deadlines. |
 | Routes | A process with an order is a numbered line: `<ol class="route">`, plus `across` to lay it out sideways on wide screens. |
 | Grid | The page is split into thirds: section titles in the first, text in the other two. Two short sections of similar length can sit side by side in `pairs`. |
@@ -62,4 +62,5 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 | Logo symbol and icons, [Phosphor](https://phosphoricons.com/) | [MIT](licenses/phosphor-MIT.txt) |
 | Main typeface, [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next) | [SIL Open Font License 1.1](licenses/atkinson-OFL.txt) |
 | Typeface for Polish words, [Brygada 1918](https://fonts.google.com/specimen/Brygada+1918) | [SIL Open Font License 1.1](licenses/brygada-OFL.txt) |
+| Typeface for the name in the header, [Borel](https://fonts.google.com/specimen/Borel) | [SIL Open Font License 1.1](licenses/borel-OFL.txt) |
 | Region map, simplified from [polska-geojson](https://github.com/ppatrzyk/polska-geojson) | [MIT](licenses/polska-geojson-MIT.txt) |
