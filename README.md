@@ -10,7 +10,7 @@ The page is in English only: no Polish words except names of places, organisatio
 
 ## Open it
 
-Download the repository and open `index.html` in a browser. There is nothing to install or build. The page sets no cookies, loads nothing from other sites and collects no data about visitors. GitHub Pages, which hosts it, [logs and stores visitors’ IP addresses](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
+Download the repository and open `index.html` in a browser. There is nothing to install or build. The page sets no cookies, loads nothing from other sites and collects no data about visitors.
 
 ## Folders
 
