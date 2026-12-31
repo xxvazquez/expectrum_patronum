@@ -6,11 +6,11 @@ Autism support in Europe, one country at a time: assessment, school, benefits, t
 | --- | --- | --- |
 | Poland | [poland/index.html](poland/index.html) | 31 December 2026 |
 
-The page is in English only: no Polish words except names of places, organisations and websites. It gives general information, not medical or legal advice.
+The page is in English only: no Polish words except names of places, organisations and websites. It gives general information, not legal, medical or psychological advice.
 
 ## Open it
 
-Download the repository and open `index.html` in a browser. There is nothing to install or build. The page loads nothing from other sites and collects no personal data. GitHub Pages, which hosts it, logs IP addresses.
+Download the repository and open `index.html` in a browser. There is nothing to install or build. The page sets no cookies, loads nothing from other sites and collects no data about visitors. GitHub Pages, which hosts it, [logs and stores visitors’ IP addresses](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection).
 
 ## Folders
 
@@ -59,10 +59,12 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 
 ## Licences
 
+The first two rows cover this project’s own work. The third-party assets below them keep their own licences.
+
 | What | Licence |
 | --- | --- |
 | Code | [MIT](LICENSE) |
-| Text and directory | [CC BY 4.0](LICENSE-CONTENT.txt): reuse and translate it with credit to expectrumnum |
+| Text and directory | [CC BY 4.0](LICENSE-CONTENT.txt): reuse and translate it if you credit expectrumnum, link to the licence and say what you changed |
 | Logo symbol and icons, [Phosphor](https://phosphoricons.com/) | [MIT](licenses/phosphor-MIT.txt) |
 | Typeface, [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next) | [SIL Open Font License 1.1](licenses/atkinson-OFL.txt) |
 | Typeface for the name in the header, [Borel](https://fonts.google.com/specimen/Borel) | [SIL Open Font License 1.1](licenses/borel-OFL.txt) |
