@@ -899,7 +899,7 @@ window.country = {
     },
     {
       type: "Assessment and therapy",
-      name: "Ośrodek Psychoterapii Marzena Lechwar",
+      name: "Ośrodek Psychoterapii, autism clinic",
       town: "Jasło",
       region: "Podkarpackie",
       info: "Publicly funded autism clinic. Ask which ages it sees. Phone 669 056 479",
