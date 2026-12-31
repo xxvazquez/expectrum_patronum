@@ -10,20 +10,20 @@ The page is in English only: no Polish words except names of places, organisatio
 
 ## Open it
 
-Download the repository and open `index.html` in a browser. There is nothing to install or build. The page sets no cookies, loads nothing from other sites and collects no data about visitors.
+Download the repository and open `index.html` in a browser. There is nothing to install or build. The page sets no cookies, loads nothing from other sites and has no visitor tracking. GitHub’s own privacy rules apply when you use the repository.
 
 ## Folders
 
 | Path | Contents |
 | --- | --- |
 | `index.html` | Sends visitors to the Poland page |
-| `404.html` | Shown for an address that does not exist |
+| `404.html` | Shown for an address that does not exist, when the site is published on GitHub Pages |
 | `poland/index.html` | Text and structure of the Poland page |
 | `poland/data.js` | Step finder answers and directory entries for Poland |
 | `poland/map.js` | Outlines of the 16 regions for the map |
 | `assets/css/` | Shared styles: `tokens`, `base`, `layout`, `components`, `home`, `topic`, `places` |
 | `assets/js/` | Shared scripts: search, navigation, step finder, directory filters and map, dot chart |
-| `assets/fonts/`, `assets/img/` | Typefaces, logo, home screen icon and the image for link previews |
+| `assets/fonts/`, `assets/img/` | Typefaces, logo, home screen icon and an unused image for link previews |
 | `licenses/` | Licences of third-party assets |
 
 ## Update the content
@@ -59,7 +59,7 @@ Download the repository and open `index.html` in a browser. There is nothing to 
 
 ## Licences
 
-The first two rows cover this project’s own work. The third-party assets below them keep their own licences.
+The first two rows cover this project’s own work. The third-party assets below them keep their own licences. None of these licences covers linked pages and documents, organisations’ names and logos, or personal data.
 
 | What | Licence |
 | --- | --- |
